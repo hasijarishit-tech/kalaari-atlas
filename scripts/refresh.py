@@ -65,11 +65,11 @@ def youtube():
         out.append(o)
     if not out: raise RuntimeError('empty feed')
     return merge('videos', out)
-def newsletters():
+def substack(sub, name):
+    out = [dict(id=tag(it, 'link'), title=text(tag(it, 'title')), date=day(tag(it, 'pubDate')), source=name, url=tag(it, 'link'), desc=clip(text(tag(it, 'description')), 260)) for it in items(get(f'https://{sub}.substack.com/feed'))]
+    return merge('newsletters', out)
+def medium():
     out = []
-    for s, n in (('kalaari', 'The Kalaari Perspective'), ('kalaarideeptech', 'DeepTech Dispatch')):
-        for it in items(get(f'https://{s}.substack.com/feed')):
-            out.append(dict(id=tag(it, 'link'), title=text(tag(it, 'title')), date=day(tag(it, 'pubDate')), source=n, url=tag(it, 'link'), desc=clip(text(tag(it, 'description')), 260)))
     for it in items(get('https://kalaari.medium.com/feed')):
         u = tag(it, 'link').split('?')[0]; out.append(dict(id=u, title=text(tag(it, 'title')), date=day(tag(it, 'pubDate')), source='Medium', url=u, desc=''))
     return merge('newsletters', out)
@@ -159,8 +159,8 @@ def site():
     return tot, 0
 
 def main():
-    full = '--full' in sys.argv; os.makedirs(ROOT, exist_ok=True); st = load('status', {'sources': {}})
-    jobs = [('Kalaari Podcast', podcast), ('Podcast guest spots', appearances), ('YouTube', youtube), ('Newsletters and blog', newsletters), ('News', lambda: news(full))] + ([('kalaari.com', site)] if full else [])
+    full = '--full' in sys.argv; os.makedirs(ROOT, exist_ok=True); st = load('status', {'sources': {}}); st['sources'].pop('Newsletters and blog', None)
+    jobs = [('Kalaari Podcast', podcast), ('Podcast guest spots', appearances), ('YouTube', youtube), ('Kalaari Perspective', lambda: substack('kalaari', 'The Kalaari Perspective')), ('DeepTech Dispatch', lambda: substack('kalaarideeptech', 'DeepTech Dispatch')), ('Medium', medium), ('News', lambda: news(full))] + ([('kalaari.com', site)] if full else [])
     ok = 0
     for n, f in jobs:
         s = st['sources'].setdefault(n, {})

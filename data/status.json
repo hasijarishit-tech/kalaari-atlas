@@ -1,25 +1,32 @@
 {
-"checked": "2026-12-25T17:46Z",
+"checked": "2026-12-25T17:47Z",
 "sources": {
-"Kalaari Podcast": {
-"ok": "2026-12-25T17:46Z",
-"total": 68
-},
-"News": {
-"ok": "2026-12-25T17:46Z",
-"total": 433
-},
-"Newsletters and blog": {
-"error": "<HTTPError 403: 'Forbidden'>",
-"ok": "2026-12-25T17:45Z",
+"DeepTech Dispatch": {
+"ok": "2026-12-25T17:47Z",
 "total": 47
 },
+"Kalaari Perspective": {
+"ok": "2026-12-25T17:47Z",
+"total": 47
+},
+"Kalaari Podcast": {
+"ok": "2026-12-25T17:47Z",
+"total": 68
+},
+"Medium": {
+"ok": "2026-12-25T17:47Z",
+"total": 47
+},
+"News": {
+"ok": "2026-12-25T17:47Z",
+"total": 434
+},
 "Podcast guest spots": {
-"ok": "2026-12-25T17:46Z",
+"ok": "2026-12-25T17:47Z",
 "total": 13
 },
 "YouTube": {
-"ok": "2026-12-25T17:46Z",
+"ok": "2026-12-25T17:47Z",
 "total": 488
 },
 "kalaari.com": {
