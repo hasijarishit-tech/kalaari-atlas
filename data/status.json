@@ -2,10 +2,12 @@
 "checked": "2026-12-25T17:47Z",
 "sources": {
 "DeepTech Dispatch": {
+"error": "<HTTPError 403: 'Forbidden'>",
 "ok": "2026-12-25T17:47Z",
 "total": 47
 },
 "Kalaari Perspective": {
+"error": "<HTTPError 403: 'Forbidden'>",
 "ok": "2026-12-25T17:47Z",
 "total": 47
 },
