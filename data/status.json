@@ -1,28 +1,29 @@
 {
-"checked": "2026-12-25T17:45Z",
+"checked": "2026-12-25T17:46Z",
 "sources": {
 "Kalaari Podcast": {
-"ok": "2026-12-25T17:45Z",
+"ok": "2026-12-25T17:46Z",
 "total": 68
 },
 "News": {
-"ok": "2026-12-25T17:45Z",
-"total": 425
+"ok": "2026-12-25T17:46Z",
+"total": 433
 },
 "Newsletters and blog": {
+"error": "<HTTPError 403: 'Forbidden'>",
 "ok": "2026-12-25T17:45Z",
 "total": 47
 },
 "Podcast guest spots": {
-"ok": "2026-12-25T17:45Z",
+"ok": "2026-12-25T17:46Z",
 "total": 13
 },
 "YouTube": {
-"ok": "2026-12-25T17:45Z",
+"ok": "2026-12-25T17:46Z",
 "total": 488
 },
 "kalaari.com": {
-"ok": "2026-12-25T17:43Z",
+"ok": "2026-12-25T17:46Z",
 "total": 242
 }
 }
