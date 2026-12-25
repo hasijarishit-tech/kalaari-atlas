@@ -19,15 +19,15 @@ const S = {
     card: x => item(out(x.url, x.name), esc(x.role), para(x.desc) + (x.deals.length ? `<p class="meta">Companies shown on their profile: ${x.deals.map(d => `<a href="#portfolio" data-find="${esc(coName(d))}">${esc(coName(d))}</a>`).join(', ')}</p>` : '') + (x.linkedin ? `<p class="meta">${out(x.linkedin, 'LinkedIn')}</p>` : ''))},
   articles: {name:'Articles', facets:[['Type', x => [x.kind]]], note:'Dates are the ones shown on Kalaari’s site. Many older pieces carry a 2026 date from its redesign.',
     card: x => item(out(x.url, x.title), esc(row(day(x.date), x.kind, x.section)), para(x.desc))},
-  videos: {name:'Videos', facets:[['Format', x => [{short:'Short', live:'Live or premiere'}[x.kind] || 'Video']], ['Year', x => [x.date.slice(0,4) || 'Undated']]], sorts:1,
-    card: x => item(out('https://www.youtube.com/watch?v=' + x.id, x.title), esc(row(day(x.date), mins(x.sec), x.views != null && x.views.toLocaleString('en-IN') + ' views')), para(x.desc))},
+  videos: {name:'Videos', note:'Kalaari’s own channel, plus interviews and talks on other channels.', facets:[['Channel', x => [x.channel || 'Kalaari Capital']], ['Format', x => [{short:'Short', live:'Live or premiere'}[x.kind] || 'Video']], ['Year', x => [x.date.slice(0,4) || 'Undated']]], sorts:1,
+    card: x => item(out('https://www.youtube.com/watch?v=' + x.id, x.title), esc(row(x.channel, day(x.date), mins(x.sec), x.views != null && x.views.toLocaleString('en-IN') + ' views')), para(x.desc))},
   podcast: {name:'Podcast', facets:[], after: () => `<h2>Guest appearances on other shows</h2><ul class="list">${D.appearances.map(x => item(out(x.url, x.title), esc(row(x.show, day(x.date), mins(x.sec))))).join('')}</ul>`,
     card: x => item(out(x.url, x.title), esc(row(day(x.date), mins(x.sec))), para(x.desc))},
   newsletters: {name:'Newsletters', facets:[['Publication', x => [x.source]]], card: x => item(out(x.url, x.title), esc(row(day(x.date), x.source)), para(x.desc))},
   social: {name:'Social', facets:[['Network', x => [x.net]]], note:'A snapshot of public posts taken on 25 December 2026. LinkedIn shows only relative ages, so those dates are approximate.',
     card: x => item(out(x.url, x.net + ' post'), esc((x.approx ? 'About ' : '') + day(x.date)), para(x.text))},
-  news: {name:'News', facets:[['Year', x => [x.date.slice(0,4)]], ['Publisher', x => [x.source]]], note:'Headlines from Google News searches for Kalaari and Vani Kola. Some mention them only in passing.',
-    card: x => item(out(x.url, x.title), esc(row(day(x.date), x.source)))}
+  news: {name:'News', facets:[['Company', x => x.company ? [x.company] : []], ['Year', x => [x.date.slice(0,4)]], ['Publisher', x => [x.source]]], note:'Headlines from Google News searches for Kalaari, Vani Kola and each portfolio company. Some mention them only in passing.',
+    card: x => item(out(x.url, x.title), esc(row(day(x.date), x.source, x.company)))}
 };
 const coName = id => (D.portfolio.find(p => p.id === id) || {}).name || id.replace(/-/g, ' ');
 const hay = x => x._h ??= JSON.stringify(x).toLowerCase();

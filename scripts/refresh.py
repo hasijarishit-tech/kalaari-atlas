@@ -75,6 +75,21 @@ def medium():
     return merge('newsletters', out)
 NEWSQ = ['"Kalaari Capital" when:30d', '"Vani Kola" when:30d']
 NEWSALL = ['"Kalaari Capital" when:1y', '"Vani Kola"', '"Kalaari" CXXO'] + [f'"Kalaari Capital" after:{a} before:{b}' for a, b in (('2024-06-01', '2025-12-31'), ('2023-01-01', '2024-06-01'), ('2021-06-01', '2023-01-01'), ('2019-06-01', '2021-06-01'), ('2017-01-01', '2019-06-01'), ('2010-01-01', '2017-01-01'))]
+# Names that are ordinary words, so a headline must also mention Kalaari.
+VAGUE = {'swift', 'equilibrium', 'aeria', 'yourstory'}
+def company_news(name):
+    b = re.sub(r'\s*\(.*', '', name).strip(); out = []
+    try: found = items(get('https://news.google.com/rss/search?' + urllib.parse.urlencode(dict(q=f'"{b}" "Kalaari"', hl='en-IN', gl='IN', ceid='IN:en'))))
+    except Exception: return out
+    for it in found:
+        src = text(tag(it, 'source')); t = text(tag(it, 'title')); t = t[:-len(src) - 3] if src and t.endswith(' - ' + src) else t
+        firm = re.search(r'kalaari|vani kola', t, re.I); hit = re.search(rf'(?<!\w){re.escape(b)}(?!\w)', t, re.I)
+        if src in ('Tracxn', 'Kalaari Capital', 'yespress.io') or not (hit and b.lower() not in VAGUE or firm): continue
+        k = re.sub(r'\W+', '', t.lower())[:90] + '|' + src
+        x = dict(id=k, title=t, source=src, date=day(tag(it, 'pubDate')), url=tag(it, 'link'))
+        if hit: x['company'] = name
+        out.append(x)
+    return out
 def news(full=False):
     out = {}
     for q in (NEWSALL if full else NEWSQ):
@@ -83,6 +98,10 @@ def news(full=False):
             if src in ('Tracxn', 'Kalaari Capital'): continue
             k = re.sub(r'\W+', '', t.lower())[:90] + '|' + src
             out[k] = dict(id=k, title=t, source=src, date=day(tag(it, 'pubDate')), url=tag(it, 'link'))
+    if full:
+        with cf.ThreadPoolExecutor(6) as ex:
+            for got in ex.map(company_news, [p['name'] for p in load('portfolio', [])]):
+                for x in got: out[x['id']] = {**x, **out.get(x['id'], {})}
     return merge('news', list(out.values()))
 
 # ---------- kalaari.com ----------
