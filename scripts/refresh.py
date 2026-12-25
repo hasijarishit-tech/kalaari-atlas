@@ -1,0 +1,171 @@
+#!/usr/bin/env python3
+"""Refresh public Kalaari Capital data. Standard library only.
+  refresh.py          feeds only (hourly)
+  refresh.py --full   feeds + full crawl of kalaari.com (daily)
+Existing items are kept, new ones merged in. A source that fails leaves old data untouched."""
+import sys, re, json, html, time, os, datetime as dt, urllib.request, urllib.parse, email.utils as eu
+import concurrent.futures as cf
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data')
+NOW = dt.datetime.now(dt.timezone.utc)
+CH = 'UCjsqP6vANGShF_x7r7DVQQA'
+
+def get(u, tries=2):
+    for i in range(tries):
+        try:
+            r = urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0 (compatible; research-reader)', 'Accept-Language': 'en'})
+            return urllib.request.urlopen(r, timeout=25).read().decode('utf-8', 'replace')
+        except Exception:
+            if i == tries - 1: raise
+            time.sleep(2)
+def load(n, d):
+    p = os.path.join(ROOT, n + '.json')
+    return json.load(open(p, encoding='utf-8')) if os.path.exists(p) else d
+def save(n, d):
+    with open(os.path.join(ROOT, n + '.json'), 'w', encoding='utf-8') as f: json.dump(d, f, ensure_ascii=False, indent=0, sort_keys=True)
+def text(h): return re.sub(r'\s+', ' ', html.unescape(re.sub(r'<[^>]+>', ' ', html.unescape(h or '')))).replace('\u200d', '').strip()
+def clip(s, n=240):
+    s = re.sub(r'\s+', ' ', s or '').strip()
+    return s if len(s) <= n else s[:n].rsplit(' ', 1)[0].rstrip(',.;:') + '…'
+def day(s):
+    try: return eu.parsedate_to_datetime(s).strftime('%Y-%m-%d')
+    except Exception: return ''
+def items(x): return re.findall(r'(?s)<item>(.*?)</item>', x)
+def tag(x, k):
+    m = re.search(rf'(?s)<{k}(?:\s[^>]*)?>(.*?)</{k}>', x)
+    return re.sub(r'<!\[CDATA\[|\]\]>', '', m[1]).strip() if m else ''
+def merge(name, new):
+    old = {x['id']: x for x in load(name, [])}; n = 0
+    for x in new:
+        n += x['id'] not in old; old[x['id']] = {**old.get(x['id'], {}), **{k: v for k, v in x.items() if v not in ('', None)}}
+    out = sorted(old.values(), key=lambda x: (x.get('date', ''), x['id']), reverse=True); save(name, out); return len(out), n
+
+# ---------- feeds ----------
+def podcast():
+    out = []
+    for it in items(get('https://feeds.buzzsprout.com/1261856.rss')):
+        g = tag(it, 'guid'); d = tag(it, 'itunes:duration'); m = re.search(r'enclosure url="([^"]+?)(?:\.mp3)?"', it)
+        out.append(dict(id=g, title=text(tag(it, 'title')), date=day(tag(it, 'pubDate')), sec=int(d) if d.isdigit() else 0, desc=clip(text(tag(it, 'description')), 260), url=m[1] if m else 'https://www.buzzsprout.com/1261856'))
+    return merge('podcast', out)
+def appearances():
+    out, seen = [], set()
+    for q in ('vani kola', 'kalaari capital'):
+        for x in json.loads(get('https://itunes.apple.com/search?' + urllib.parse.urlencode(dict(term=q, entity='podcastEpisode', limit=200, country='in'))))['results']:
+            if x.get('collectionName') == 'The Kalaari Podcast' or not re.search(r'kalaari|vani kola', x.get('trackName', ''), re.I): continue
+            k = re.sub(r'\W+', '', x['trackName'].lower())
+            if k in seen: continue
+            seen.add(k)
+            out.append(dict(id=k[:80], title=x['trackName'], show=x['collectionName'], date=x['releaseDate'][:10], sec=x.get('trackTimeMillis', 0) // 1000, url=x['trackViewUrl']))
+    return merge('appearances', out)
+def youtube():
+    x = get(f'https://www.youtube.com/feeds/videos.xml?channel_id={CH}'); out = []
+    for e in re.findall(r'(?s)<entry>(.*?)</entry>', x):
+        i = tag(e, 'yt:videoId'); v = re.search(r'views="(\d+)"', e)
+        o = dict(id=i, title=text(tag(e, 'title')), date=tag(e, 'published')[:10], views=int(v[1]) if v else None, desc=clip(text(tag(e, 'media:description'))))
+        if '/shorts/' in e: o['kind'] = 'short'
+        out.append(o)
+    if not out: raise RuntimeError('empty feed')
+    return merge('videos', out)
+def newsletters():
+    out = []
+    for s, n in (('kalaari', 'The Kalaari Perspective'), ('kalaarideeptech', 'DeepTech Dispatch')):
+        for it in items(get(f'https://{s}.substack.com/feed')):
+            out.append(dict(id=tag(it, 'link'), title=text(tag(it, 'title')), date=day(tag(it, 'pubDate')), source=n, url=tag(it, 'link'), desc=clip(text(tag(it, 'description')), 260)))
+    for it in items(get('https://kalaari.medium.com/feed')):
+        u = tag(it, 'link').split('?')[0]; out.append(dict(id=u, title=text(tag(it, 'title')), date=day(tag(it, 'pubDate')), source='Medium', url=u, desc=''))
+    return merge('newsletters', out)
+NEWSQ = ['"Kalaari Capital" when:30d', '"Vani Kola" when:30d']
+NEWSALL = ['"Kalaari Capital" when:1y', '"Vani Kola"', '"Kalaari" CXXO'] + [f'"Kalaari Capital" after:{a} before:{b}' for a, b in (('2024-06-01', '2025-12-31'), ('2023-01-01', '2024-06-01'), ('2021-06-01', '2023-01-01'), ('2019-06-01', '2021-06-01'), ('2017-01-01', '2019-06-01'), ('2010-01-01', '2017-01-01'))]
+def news(full=False):
+    out = {}
+    for q in (NEWSALL if full else NEWSQ):
+        for it in items(get('https://news.google.com/rss/search?' + urllib.parse.urlencode(dict(q=q, hl='en-IN', gl='IN', ceid='IN:en')))):
+            src = text(tag(it, 'source')); t = text(tag(it, 'title')); t = t[:-len(src) - 3] if src and t.endswith(' - ' + src) else t
+            if src in ('Tracxn', 'Kalaari Capital'): continue
+            k = re.sub(r'\W+', '', t.lower())[:90] + '|' + src
+            out[k] = dict(id=k, title=t, source=src, date=day(tag(it, 'pubDate')), url=tag(it, 'link'))
+    return merge('news', list(out.values()))
+
+# ---------- kalaari.com ----------
+def lines(t):
+    t = re.sub(r'(?s)<(script|style|svg|noscript)[^>]*>.*?</\1>', '', t); t = t[max(0, t.find('<body')):]
+    t = re.sub(r'<img[^>]*src="([^"]*)"[^>]*>', r'\n[IMG \1]\n', t); t = re.sub(r'<a [^>]*href="([^"]*)"[^>]*>', r'\n[A \1]\n', t)
+    return [l.strip() for l in html.unescape(re.sub(r'<[^>]+>', '\n', t)).split('\n') if l.strip() and l.strip() not in ('\u200d', '>')]
+NAMES = {'activeai': 'Active.Ai', 'agnext': 'AgNext', 'articulus': 'Articulus Surgical', 'attero': 'Attero', 'bluestone': 'BlueStone', 'bytexl': 'byteXL', 'cashkaro': 'CashKaro', 'chara-motors': 'Chara Technologies', 'creditvidya-cred': 'CreditVidya (CRED)', 'curefit': 'Cult.fit (Cure.fit)', 'dream11': 'Dream11 (Dream Sports)', 'elasticrun': 'ElasticRun', 'eloelo': 'EloElo', 'healthplix': 'HealthPlix', 'herkey': 'HerKey', 'hirebound': 'HireBound', 'industrybuying': 'IndustryBuying', 'jb-air': 'JB Air', 'lxme': 'LXME', 'matters-ai': 'Matters.AI', 'medplus': 'MedPlus', 'mesh-defend': 'MeshDefend', 'nudgebee': 'NudgeBee', 'pascal-ai-labs': 'Pascal AI', 'pype-ai': 'Pype AI', 'resilience-ai': 'Resilience AI', 'resolve360': 'Resolve360', 'simplicontract': 'SimpliContract', 'skit-ai': 'Skit.ai', 'stanplus-redhealth': 'RED.Health (StanPlus)', 'superbryn': 'SuperBryn', 'swift': 'Swift', 'triple-tap': 'Triple Tap Games', 'werize': 'WeRize', 'yourstory': 'YourStory'}
+JUNK = {'Subscribe to', 'Kalaari Newsletters', 'View previous editions', 'Read More', 'What the', 'No items found.', 'VENTURE FORWARD', 'Linkedin'}
+def p_company(slug, t):
+    N = [l for l in lines(t) if not l.startswith('[IMG')]; i = next((k for k, l in enumerate(N) if "What's Your Piitch" in l), 0); N = N[i + 1:]
+    aft = lambda k: N[N.index(k) + 1] if k in N and N.index(k) + 1 < len(N) else ''
+    st, fy, status = aft('Investing Stage & Year').replace('Pre=Seed', 'Pre-Seed'), aft('Founding Year'), aft('Status')
+    if not re.fullmatch(r'(19|20)\d\d', fy): fy = ''
+    j = N.index('Status') + 1 if 'Status' in N else 0
+    if status not in ('Active', 'Exited', 'Partial Exit', 'Partially Exited'): status = ''
+    else: j += 1
+    e = N.index('Leadership') if 'Leadership' in N else j
+    mid = [x for x in N[j:e] if not x.startswith('[A') and x not in JUNK]
+    tags = [x for x in mid if len(x) < 26 and x != mid[-1]] if mid else []; rest = [x for x in mid if x not in tags]
+    w = next((k for k, x in enumerate(N) if x.startswith('Why Did Kalaari')), None); fo, buf = [], []
+    for x in (N[e + 1:w] if w else N[e + 1:e + 16]) if 'Leadership' in N else []:
+        if x.startswith('[A'):
+            if buf and buf[0] not in JUNK and len(buf[0]) < 45: fo.append(dict(name=buf[0], role=(buf[1] if len(buf) > 1 and len(buf[1]) < 60 else '')))
+            buf = []
+        elif x not in JUNK: buf.append(x)
+        elif x in ('Subscribe to', 'What the', 'Read More'): break
+    why = []
+    for x in (N[w + 1:] if w else []):
+        if x.startswith('[A') or x in JUNK: break
+        why.append(x)
+    web = next((x[3:-1] for x in N if x.startswith('[A http') and not re.search(r'kalaari|linkedin|//x\.com|twitter|webflow|instagram|youtube|peppersquare', x)), '')
+    if rest and rest[-1] in ('ConsumerTech', 'DeepTech', 'B2B', 'AI/SaaS'): tags, rest = tags + rest[-1:], rest[:-1]
+    seen = set(); tg = []
+    for x in tags:
+        x = {'AI/Saas': 'AI/SaaS', 'Coversational AI': 'Conversational AI', 'Fintech': 'FinTech', 'Edtech': 'EdTech', 'e-commerce': 'E-commerce', 'e-Commerce': 'E-commerce', 'Enterprise tech': 'Enterprise Tech'}.get(x, x)
+        if x not in seen: seen.add(x); tg.append(x)
+    return dict(id=slug, name=NAMES.get(slug, slug.replace('-', ' ').title()), stage=st, founded=fy, status=status.replace('Partially Exited', 'Partial Exit'), tags=tg, line=clip(rest[0], 130) if rest else '', desc=clip(rest[-1], 260) if rest else '', founders=fo, why=clip(' '.join(why), 300), web=web, url='https://kalaari.com/portfolio/' + slug)
+def p_article(slug, t):
+    N = [l for l in lines(t) if not l.startswith('[IMG')]; ti = re.search(r'<title>([^<]*)', t)
+    d = next((x for x in N if re.fullmatch(r'[A-Z][a-z]+ \d{1,2}, 20\d\d', x)), ''); k = N.index(d) if d else 0
+    kind = next((x for x in N[max(0, k - 4):k] if x in ('BLOG', 'PODCAST', 'REPORT', 'NEWSLETTER', 'NEWS', 'VIDEO', 'EVENT')), 'BLOG'); sec = next((x for x in N[max(0, k - 4):k] if x in ('PERSPECTIVE', 'CONVERSATIONS', 'EDITIONS', 'COMMUNITY')), '')
+    m = re.search(r'(?s)blog-rich-text[^>]*>(.*?)</div>', t); b = text(m[1]) if m else ''
+    return dict(id=slug, title=html.unescape(ti[1]).split('|')[0].strip() if ti else slug, date=dt.datetime.strptime(d, '%B %d, %Y').strftime('%Y-%m-%d') if d else '', kind=kind.title(), section=sec.title(), desc=clip(b, 260), url='https://kalaari.com/insights-from-the-frontlines/' + slug)
+def p_person(slug, t):
+    N = [l for l in lines(t) if not l.startswith('[IMG')]; o = dict(id=slug, url='https://kalaari.com/teams/' + slug)
+    if 'Philosophy' in N: k = N.index('Philosophy'); o['name'], o['role'] = re.sub(r'\s+', ' ', N[k - 2]), N[k - 1]
+    def sec(a):
+        r = []
+        for x in N[N.index(a) + 1:] if a in N else []:
+            if x.startswith('[A') or x in ('Philosophy', 'Journey', 'Perspective', 'Lesson from my journey', 'GET IN TOUCH', 'Get in touch', 'Key'): break
+            r.append(x)
+        return ' '.join(r)
+    o['desc'] = clip(sec('Journey') or sec('Philosophy'), 260); L = [x[3:-1] for x in N if re.match(r'\[A https://(www\.)?linkedin\.com/in/', x)]; o['linkedin'] = L[0] if L else ''
+    o['deals'] = list(dict.fromkeys(x[14:-1] for x in N if x.startswith('[A /portfolio/'))); return o
+def site():
+    urls = re.findall(r'<loc>([^<]+)', get('https://kalaari.com/sitemap.xml')); jobs = []
+    for u in urls:
+        for pre, fn, nm in (('/portfolio/', p_company, 'portfolio'), ('/insights-from-the-frontlines/', p_article, 'articles'), ('/teams/', p_person, 'team')):
+            if pre in u: jobs.append((u, u.rsplit('/', 1)[1], fn, nm))
+    res = {'portfolio': [], 'articles': [], 'team': []}
+    def run(j):
+        try: return j[3], j[2](j[1], get(j[0]))
+        except Exception as e: print('skip', j[0], repr(e)); return None
+    with cf.ThreadPoolExecutor(6) as ex:
+        for r in ex.map(run, jobs):
+            if r: res[r[0]].append(r[1])
+    order = {s: i for i, s in enumerate(dict.fromkeys(re.findall(r'href="/teams/([^"]+)"', get('https://kalaari.com/teams'))))}
+    tot = 0
+    for n, v in res.items():
+        old = load(n, [])
+        if len(v) < .7 * len(old) or not v: raise RuntimeError(f'{n}: only {len(v)} vs {len(old)} before')
+        v.sort(key=(lambda x: order.get(x['id'], 999)) if n == 'team' else (lambda x: x['name'].lower()) if n == 'portfolio' else (lambda x: x['date']), reverse=n == 'articles'); save(n, v); tot += len(v)
+    return tot, 0
+
+def main():
+    full = '--full' in sys.argv; os.makedirs(ROOT, exist_ok=True); st = load('status', {'sources': {}})
+    jobs = [('Kalaari Podcast', podcast), ('Podcast guest spots', appearances), ('YouTube', youtube), ('Newsletters and blog', newsletters), ('News', lambda: news(full))] + ([('kalaari.com', site)] if full else [])
+    ok = 0
+    for n, f in jobs:
+        s = st['sources'].setdefault(n, {})
+        try: s['total'], new = f(); s['ok'] = NOW.strftime('%Y-%m-%dT%H:%MZ'); s.pop('error', None); ok += 1; print(f'{n}: {s["total"]} total, {new} new')
+        except Exception as e: s['error'] = clip(repr(e), 120); print(n, 'FAILED', repr(e))
+    st['checked'] = NOW.strftime('%Y-%m-%dT%H:%MZ'); save('status', st)
+    sys.exit(0 if ok else 1)
+if __name__ == '__main__': main()

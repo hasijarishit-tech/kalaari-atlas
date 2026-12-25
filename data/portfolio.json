@@ -1,0 +1,1908 @@
+[
+{
+"desc": "Active.Ai is an Artificial Intelligence-based conversational banking platform. Active.Ai’s proprietary AI engine, Triniti, enables financial institutions to have a meaningful engagement with their customers in an intuitive natural format covering messaging…",
+"founded": "2016",
+"founders": [
+{
+"name": "Ravi Shankar",
+"role": "Founder"
+},
+{
+"name": "Shankar Narayanan",
+"role": "Co-founder & COO"
+},
+{
+"name": "Parikshit Paspulati",
+"role": "Co-founder & CTO"
+}
+],
+"id": "activeai",
+"line": "Enterprise-Grade Conversational AI Platform for Financial Services",
+"name": "Active.Ai",
+"stage": "Series A, 2016",
+"status": "Exited",
+"tags": [
+"FinTech",
+"AI/SaaS"
+],
+"url": "https://kalaari.com/portfolio/activeai",
+"web": "https://www.gupshup.ai/resources/press-releases/gupshup-acquires-active-ai-the-leading-conversational-ai-platform-for-banks-and-fintech-companies/",
+"why": "Founded in early 2016 by Ravi Shankar, Shankar Narayanan, and Parikshit Paspulati, the company is working with some top-tier banks and insurance companies in India, Malaysia, Singapore, and North America and plans to expand into other verticals like wealth management and securities trading. The…"
+},
+{
+"desc": "Aeria integrates the core layers of tenant experience, from access control and parking to employee engagement, events, and facilities. An AI-powered analytics suite sits on top, giving developers real-time visibility into occupancy, pricing, and asset…",
+"founded": "2023",
+"founders": [
+{
+"name": "Priyanka Gera",
+"role": "Founder & CEO"
+},
+{
+"name": "Piyush Kateja",
+"role": "Co-founder & Director"
+},
+{
+"name": "Awnish Kumar",
+"role": "Co-Founder & CTO"
+}
+],
+"id": "aeria",
+"line": "AI-driven Tenant Experience Platform, bringing digital transformation to commercial real estate",
+"name": "Aeria",
+"stage": "Seed, 2024",
+"status": "Active",
+"tags": [
+"PropTech",
+"AI/SaaS"
+],
+"url": "https://kalaari.com/portfolio/aeria",
+"web": "https://www.aeria.world/",
+"why": "Kalaari Capital invested in Aeria to back the digital transformation of India’s commercial real estate (CRE) sector — a market valued at $125 billion in 2022 and projected to reach $550 billion by 2030, yet still largely dependent on manual, fragmented processes for tenant management. While the…"
+},
+{
+"desc": "AgNext uses proprietary Computer Vision and Spectral technology to analyze quality of various foods and beverages through a SaaS platform. Their solutions are easy to use at different points of the food supply chain such as farm gates, warehousing…",
+"founded": "2016",
+"founders": [
+{
+"name": "Taranjeet Singh Bhamra",
+"role": "Founder"
+}
+],
+"id": "agnext",
+"line": "Full-Stack AI-Driven Quality Assessment and Analytics Platform",
+"name": "AgNext",
+"stage": "Series A, 2019",
+"status": "Active",
+"tags": [
+"AgriTech",
+"B2B"
+],
+"url": "https://kalaari.com/portfolio/agnext",
+"web": "https://agnext.com/",
+"why": "To build a big business in Agri trade, both quality and quantity are essential. Unfortunately, today the quality part is subjective with no defined standard leading to losses.There is a need for solutions that will lead to QA-based trade, and AgNext caters to that. The company’s tech is a blend of…"
+},
+{
+"desc": "Agrim brings small Retailers and Manufacturers on one platform.",
+"founded": "2020",
+"founders": [
+{
+"name": "Mukul Garg",
+"role": "Founder"
+},
+{
+"name": "Avi Jain",
+"role": "Co-Founder"
+}
+],
+"id": "agrim",
+"line": "A B2B Agri-Input E-commerce Marketplace",
+"name": "Agrim",
+"stage": "Series A, 2021",
+"status": "Active",
+"tags": [
+"AgriTech",
+"ConsumerTech"
+],
+"url": "https://kalaari.com/portfolio/agrim",
+"web": "https://agrim.app/",
+"why": "Agrim is building a B2B marketplace to solve these issues via a simple digital interface, a robust fulfilment process, and embedded fintech solutions. It aims to connect the manufacturers of Agri-inputs to retailers across the country. B2B marketplaces need to solve the twin challenges of access…"
+},
+{
+"desc": "Articulus Surgical empowers surgeons and healthcare providers to deliver the highest standard of care, enabling superior surgical outcomes. Through innovative products, they strive to make surgical robotics accessible to the next 3 billion people…",
+"founded": "2019",
+"founders": [
+{
+"name": "Saurya Mishra",
+"role": "Founder & CEO"
+}
+],
+"id": "articulus",
+"line": "India-native, vertically integrated robotic surgery platform",
+"name": "Articulus Surgical",
+"stage": "Seed, 2026",
+"status": "Active",
+"tags": [
+"HealthTech",
+"DeepTech"
+],
+"url": "https://kalaari.com/portfolio/articulus",
+"web": "https://www.articulussurgical.com/",
+"why": "Articulus Surgical is reimagining surgical robotics from the ground up, optimized for India’s healthcare ecosystem while delivering performance advantages across multiple dimensions."
+},
+{
+"desc": "Attero is engineering the future of resource recovery through deeptech innovation, specializing in the advanced recycling of lithium-ion batteries and electronic waste. They're giving materials a second life by building a closed-loop system for critical…",
+"founded": "2008",
+"founders": [
+{
+"name": "Nitin Gupta",
+"role": "Co-Founder"
+},
+{
+"name": "Rohan Gupta",
+"role": "Co-Founder"
+}
+],
+"id": "attero",
+"line": "India's leading e-waste & lithium-ion battery recycling company, offering eco-friendly e-waste management solutions.",
+"name": "Attero",
+"stage": "Series A, 2008",
+"status": "Active",
+"tags": [
+"CleanTech",
+"DeepTech"
+],
+"url": "https://kalaari.com/portfolio/attero",
+"web": "https://www.attero.in/",
+"why": ""
+},
+{
+"desc": "Baaz Bike is a Mobility Platform which helps Gig Workers to efficiently make deliveries with least cost by its in-house designed Cost Efficient Bikes (Baaz Bikes) provided by the Local Bike Rental Partners, with practically an infinite range supported by its…",
+"founded": "2019",
+"founders": [
+{
+"name": "Shubham Srivastava",
+"role": "Co-Founder"
+},
+{
+"name": "Karan Singla",
+"role": "Co-Founder"
+},
+{
+"name": "Abhijeet Saxena",
+"role": "Co-Founder"
+},
+{
+"name": "Anubhav Sharma",
+"role": "Co-Founder & CEO"
+}
+],
+"id": "baaz-bikes",
+"line": "Mobility Platform for Gig Workers",
+"name": "Baaz Bikes",
+"stage": "Pre-Series A, 2022",
+"status": "Active",
+"tags": [
+"EV",
+"Mobility"
+],
+"url": "https://kalaari.com/portfolio/baaz-bikes",
+"web": "https://www.baaz.bike/",
+"why": "Baaz bikes has built an indigenous, end-to-end EV mobility (bike, energy & software) platform that fuels the gig economy and multiplies the earning potential of a gig worker while empowering the workforce socially and economically. The delivery segment will be the largest contributor to the growth…"
+},
+{
+"desc": "Bluestone is disrupting the jewellery buying experience by offering a wide selection of fresh designs enabled by business model advantages through technology. Jewellery is a $45B retail category dominated by unorganized players. Lack of trust and transparency…",
+"founded": "2011",
+"founders": [
+{
+"name": "Gaurav Singh Kushwaha",
+"role": "Founder & CEO"
+}
+],
+"id": "bluestone",
+"line": "Internet-first Jewellery Brand",
+"name": "BlueStone",
+"stage": "Series B, 2014",
+"status": "Partial Exit",
+"tags": [
+"Consumer Brand",
+"ConsumerTech"
+],
+"url": "https://kalaari.com/portfolio/bluestone",
+"web": "https://www.bluestone.com/",
+"why": "When we invested in Bluestone, jewellery etailing was in the nascent stages in India, with no brand having a significant lead or market share.Bluestone pioneered processes that changed the way customers shop for jewellery online while creating a differentiated customer experience. Gaurav had strong…"
+},
+{
+"desc": "Bombay Play is a mobile gaming studio building casual games for global audiences. The company focuses on creating accessible, highly engaging titles with simple gameplay loops and strong retention, while expanding into social and multiplayer experiences. With…",
+"founded": "2017",
+"founders": [
+{
+"name": "Abhas Saroha",
+"role": "Co-founder & CTO"
+},
+{
+"name": "Oliver Jones",
+"role": "Co-founder & CEO"
+}
+],
+"id": "bombay-play",
+"line": "Building casual puzzle-games for global audiences",
+"name": "Bombay Play",
+"stage": "Series A, 2022",
+"status": "Active",
+"tags": [
+"Gaming",
+"ConsumerTech"
+],
+"url": "https://kalaari.com/portfolio/bombay-play",
+"web": "https://www.bombayplay.com/",
+"why": "When you play Bombay Play’s games like Card Wars and Dice Merge – you instantly get flashbacks from those times when you used to squabble with your friends or family over a “Draw +4” moment in Uno! Bombay Play identifies low social casual games, and converts them into Live, social, multiplayer…"
+},
+{
+"desc": "byteXL offers engineering colleges a proprietary learning platform, in-house teacher network and deep operational network to deliver high-quality education.",
+"founded": "2019",
+"founders": [
+{
+"name": "Karun Tadepalli",
+"role": "Co-Founder & CEO"
+},
+{
+"name": "Sricharan Tadepalli",
+"role": "Co-Founder & CSO"
+}
+],
+"id": "bytexl",
+"line": "Transforming Engineering Education To Make Students Industry-Ready",
+"name": "byteXL",
+"stage": "Series A, 2024",
+"status": "Active",
+"tags": [
+"EdTech",
+"ConsumerTech"
+],
+"url": "https://kalaari.com/portfolio/bytexl",
+"web": "https://www.bytexl.com/",
+"why": "The global technology landscape is advancing at a breakneck pace, with cutting-edge innovations in AI, Cybersecurity, AR/VR, Cloud computing, and Robotics. Yet, the IT curriculum in Indian colleges seems locked in a time warp, trailing almost a decade behind. There are over 4.3K engineering…"
+},
+{
+"desc": "Cashkaro helps consumers discover deals and compare prices across 2K+ online merchants. They provide relevant coupons and directs users to the right e-commerce platform to complete transactions. The company shares a part of its commission with the consumers…",
+"founded": "2013",
+"founders": [
+{
+"name": "Swati Bhargava",
+"role": "Co-Founder"
+},
+{
+"name": "Rohan Bhargava",
+"role": "Co-Founder"
+}
+],
+"id": "cashkaro",
+"line": "India’s No.1 Deal Discovery Platform",
+"name": "CashKaro",
+"stage": "Series A",
+"status": "Active",
+"tags": [
+"FinTech",
+"ConsumerTech"
+],
+"url": "https://kalaari.com/portfolio/cashkaro",
+"web": "https://cashkaro.com/",
+"why": "As India digitizes, e-commerce will grow to be a large market, and business models that take advantage of this growth will succeed.Cashkaro is a true reflection of the overall e-commerce market and a macro sample of the industry. A strong value proposition of finding the best deals and additional…"
+},
+{
+"desc": "Chara Technologies is building a scalable, cloud-controlled, and rare earth mineral-free hardware and software platform for the Synchronous Reluctance Motor (SynRM) and other magnet-free motor technologies, thus deploying electric motors for various…",
+"founded": "2019",
+"founders": [
+{
+"name": "Bhaktha Keshavachar",
+"role": "Founder & CEO"
+},
+{
+"name": "Ravi Prasad",
+"role": "Co-Founder"
+},
+{
+"name": "Mahalingam Koushik B",
+"role": "Co-Founder & CTO"
+}
+],
+"id": "chara-motors",
+"line": "Magnet-free motor tech for next-gen drives",
+"name": "Chara Technologies",
+"stage": "Seed, 2021",
+"status": "Active",
+"tags": [
+"Mobility",
+"DeepTech"
+],
+"url": "https://kalaari.com/portfolio/chara-motors",
+"web": "https://www.chara.co.in/",
+"why": "Through its patented novel infrastructure, Chara Motors is looking to impact every machine in motion across industries like EV, aerospace, industrial machinery, HVAC, and home appliances by enabling rare-earth-free machines. The founders envision Chara to be at the forefront of the global…"
+},
+{
+"desc": "Clean Electric is an energy storage company, on a mission to enable mankind’s shift to renewable energy and electric mobility. We do it with batteries that can charge faster, last longer, and are fire-proof. Our technology stack of high-performance…",
+"founded": "2016",
+"founders": [
+{
+"name": "Akash Gupta",
+"role": "Co-founder & CEO"
+},
+{
+"name": "Abhinav Roy",
+"role": "CTO"
+}
+],
+"id": "clean-electric",
+"line": "Faster Charging, Longer Lasting and Safe Batteries",
+"name": "Clean Electric",
+"stage": "Seed, 2022",
+"status": "Active",
+"tags": [
+"Climate",
+"DeepTech"
+],
+"url": "https://kalaari.com/portfolio/clean-electric",
+"web": "https://www.cleanelectric.in/",
+"why": "Our aim is to enable mankind’s shift from fossil fuels, and batteries have been the hardest part of this transformation. By providing dependable, safe, and efficient energy storage solutions, we believe we can add immense value to the EV and RE ecosystems."
+},
+{
+"desc": "Convin leverages conversational intelligence and AI to automate QA, uncover customer insights, and auto-create personalized coaching to improve business interactions with customers.",
+"founded": "2020",
+"founders": [
+{
+"name": "Ashish Santhalia",
+"role": "Co-founder & CEO"
+},
+{
+"name": "Bharat Patidar",
+"role": "Co-founder"
+},
+{
+"name": "Durgesh Choudhary",
+"role": "Co-founder"
+},
+{
+"name": "Atul Shree",
+"role": "Co-founder & CTO"
+}
+],
+"id": "convin",
+"line": "Contact Center Conversational Intelligence",
+"name": "Convin",
+"stage": "Seed",
+"status": "Active",
+"tags": [
+"Enterprise Tech",
+"AI/SaaS"
+],
+"url": "https://kalaari.com/portfolio/convin",
+"web": "https://www.convin.ai/",
+"why": "Convin is solving this large-scale problem through its assisted sales platform that leverages conversational intelligence to make sales teams more efficient. Convin automates conversation analysis, assists agents to sell better, improves productivity for agents, and enhances end-customer…"
+},
+{
+"desc": "Creative Galileo is transforming foundational learning by helping schools deliver engaging, personalized learning experiences for young learners. Its integrated platform combines curriculum, smart learning kits, gamified content, AI-powered teacher tools and…",
+"founded": "2020",
+"founders": [
+{
+"name": "Prerna Jhunjhunwala",
+"role": "Founder"
+}
+],
+"id": "creative-galileo",
+"line": "AI-Powered smart learning platform for early childhood education",
+"name": "Creative Galileo",
+"stage": "Seed, 2021",
+"status": "Active",
+"tags": [
+"EdTech",
+"ConsumerTech"
+],
+"url": "https://kalaari.com/portfolio/creative-galileo",
+"web": "https://www.toondemy.com/",
+"why": "The founder of Creative Galileo, Prerna Jhunjhunwala, brings a deep commitment to transform the early learning landscape and we were deeply impressed with h expertise and insights on learning pedagogy besides having complimentary skill sets across product development and platforms. At the…"
+},
+{
+"desc": "CreditVidya started as a SaaS business using proprietary underwriting technology to enable lending to the financially excluded citizens, typically those who lack collateral and credit history. Their AI and ML platform—Medhas—leverages payment data, financial…",
+"founded": "2012",
+"founders": [
+{
+"name": "Abhishek Agarwal",
+"role": "Co-founder & CEO"
+},
+{
+"name": "Rajiv Raj",
+"role": "Co-founder"
+}
+],
+"id": "creditvidya-cred",
+"line": "Reimagining Credit Underwriting with Alternate Data in India",
+"name": "CreditVidya (CRED)",
+"stage": "Series A",
+"status": "Exited",
+"tags": [
+"FinTech",
+"ConsumerTech"
+],
+"url": "https://kalaari.com/portfolio/creditvidya-cred",
+"web": "https://creditvidya.com/",
+"why": "CreditVidya is transforming credit assessment by using digital data to make lending faster, more affordable, and more accessible. After proving its platform with leading banks and financial institutions, we believe it will help accelerate India’s digital credit ecosystem."
+},
+{
+"desc": "Cure.Fit is a new age, end-to-end health and wellness platform that allows users to pursue and maintain a healthy lifestyle. It offers digital & offline experiences across Fitness (Cult.fit) and Apparel (Gear). Company launched digital fitness product focused…",
+"founded": "2016",
+"founders": [
+{
+"name": "Mukesh Bansal",
+"role": "Founder"
+}
+],
+"id": "curefit",
+"line": "India’s #1 Digital Health & Wellness Platform",
+"name": "Cult.fit (Cure.fit)",
+"stage": "Series A",
+"status": "Active",
+"tags": [
+"HealthTech",
+"ConsumerTech"
+],
+"url": "https://kalaari.com/portfolio/curefit",
+"web": "https://www.cult.fit/",
+"why": "We were the first investment in Mukesh’s previous startup Myntra, and maintained a strong relationship with him even post the acquisition by Flipkart.We became his first port of call when he decided to take the next entrepreneurial plunge. Unfortunately, the consumer experience for wellness was…"
+},
+{
+"desc": "Deconstruct is building science-backed personal care products for the knowledge economy. Their content is focused on educating consumers about ingredient formulations and its impact on your skin.",
+"founded": "2020",
+"founders": [
+{
+"name": "Malini Adapureddy",
+"role": "Founder & CEO"
+}
+],
+"id": "deconstruct",
+"line": "Evidence-based Skincare Brand",
+"name": "Deconstruct",
+"stage": "Seed, 2022",
+"status": "Active",
+"tags": [
+"Beauty & Personal Care",
+"ConsumerTech"
+],
+"url": "https://kalaari.com/portfolio/deconstruct",
+"web": "https://thedeconstruct.in/",
+"why": "Deconstruct is building evidence-based personal care products for the knowledge economy. Their philosophy lies in helping consumers understand product formulations, and its impact on their skin. The brand has a focused content strategy to drive consumer education – this includes information around…"
+},
+{
+"desc": "Digantara Industries is a space surveillance and intelligence company focused on protecting and defending sovereign and allied interests across increasingly contested operational domains.",
+"founded": "2020",
+"founders": [
+{
+"name": "Anirudh Sharma",
+"role": "Founder & CEO"
+},
+{
+"name": "Tanveer Ahmed",
+"role": "Co-founder & CTO"
+},
+{
+"name": "Rahul Rawat",
+"role": "Co-founder & COO"
+}
+],
+"id": "digantara",
+"line": "Space surveillance and intelligence company",
+"name": "Digantara",
+"stage": "Seed, 2021",
+"status": "Active",
+"tags": [
+"SpaceTech",
+"DeepTech"
+],
+"url": "https://kalaari.com/portfolio/digantara",
+"web": "https://www.digantara.co.in/",
+"why": "Digantara is the first Indian company and one of the few globally working on developing space-based situational awareness. Digantara will have 40 satellites covering the entirety of Lower Earth Orbit and will provide its platform to more than $1T of space assets by 2030. Digantara’s first object…"
+},
+{
+"desc": "Dream Sports is a technology company shaping the future of sports and financial services. From transforming how fans experience sports to enabling financial access and growth, it empowers millions across India.",
+"founded": "2008",
+"founders": [
+{
+"name": "Harsh Jain",
+"role": "Co-founder & CEO"
+},
+{
+"name": "Bhavit Sheth",
+"role": "Co-founder & COO"
+}
+],
+"id": "dream11",
+"line": "India’s leading sports technology platform",
+"name": "Dream11 (Dream Sports)",
+"stage": "Series A, 2021",
+"status": "Partial Exit",
+"tags": [
+"Gaming",
+"ConsumerTech"
+],
+"url": "https://kalaari.com/portfolio/dream11",
+"web": "https://www.dream11.com/en-US",
+"why": "The fantasy sports model had substantial outcomes in Europe and the US. Still, no companies had come up in India despite the massive latent demand. Harsh & Bhavit’s passion for fantasy sports and building a sporting ecosystem was evident from Day 1. They had powerful initial traction & engagement…"
+},
+{
+"desc": "ElasticRun uses a hub and spoke model of warehouses and retail stores to drive distribution through an asset light variable capacity tech enabled platform. Currently, it caters to the FMCG and Ecommerce segments with few other segments in pipeline.",
+"founded": "2016",
+"founders": [
+{
+"name": "Sandeep Deshmukh",
+"role": "Co-founder & CEO"
+},
+{
+"name": "Saurabh Nigam",
+"role": "Co-founder & COO"
+},
+{
+"name": "Shitiz Bansal",
+"role": "Co-founder & CTO"
+}
+],
+"id": "elasticrun",
+"line": "Deep Reach Kirana Commerce Platform",
+"name": "ElasticRun",
+"stage": "Series A",
+"status": "Active",
+"tags": [
+"E-commerce",
+"B2B"
+],
+"url": "https://kalaari.com/portfolio/elasticrun",
+"web": "https://www.elastic.run/",
+"why": "A large part of E-Commerce demand will come from upcountry (tier 2+) in the next 5-10 years due to the increase in internet penetration and income levels. This will lead to a huge market – 20x+ growth in shipment volumes.Fixed capacity models will find it hard to scale since they are Capex…"
+},
+{
+"desc": "Eloelo is building a suite of interactive entertainment products for Bharat, spanning creator-led livestreaming, micro dramas, audio communities, and social engagement experiences. The platform combines content, community, and virtual economies to create…",
+"founded": "2020",
+"founders": [
+{
+"name": "Saurabh Pandey",
+"role": "Founder & CEO"
+}
+],
+"id": "eloelo",
+"line": "Building a suite of entertainment products for Bharat",
+"name": "EloElo",
+"stage": "Series A, 2022",
+"status": "Active",
+"tags": [
+"Media & Entertainment",
+"ConsumerTech"
+],
+"url": "https://kalaari.com/portfolio/eloelo",
+"web": "https://eloelo.in/",
+"why": "Eloelo has crossed 3M users with 100M+ gameplays within 18 months of their launch. The platform allows creators to host interactive live events with participative games inside live shows – creating strong engagement and deeper bonds with fans. They also have a healthy balance of 50% female users on…"
+},
+{
+"desc": "AI-powered educational technology platform designed to provide personalized learning and test preparation for students. It covers school curricula and competitive exams (like JEE/NEET), using data analytics to analyze speed, accuracy, and behavior to improve…",
+"founded": "2012",
+"founders": [
+{
+"name": "Aditi Avasthi",
+"role": "Founder & CEO"
+}
+],
+"id": "embibe",
+"line": "AI-Driven Personalised Learning Platform",
+"name": "Embibe",
+"stage": "Series A, 2014",
+"status": "Exited",
+"tags": [
+"EdTech",
+"ConsumerTech"
+],
+"url": "https://kalaari.com/portfolio/embibe",
+"web": "https://www.embibe.com/",
+"why": ""
+},
+{
+"desc": "Equilibrium is a first-of-its-kind B2B2C voluntary carbon credit purchase platform bringing together consumers & brands (demand) and verified decarbonisation projects (supply). It seamlessly ties together brands’ need for climate action, consumers’ intent for…",
+"founded": "2021",
+"founders": [
+{
+"name": "Siddhanth Jayram",
+"role": "Founder"
+},
+{
+"name": "Sricharann Seshadri",
+"role": "Co-founder"
+},
+{
+"name": "Neelesh Sachdeva",
+"role": "Head of Strategy & Origination"
+}
+],
+"id": "equilibrium",
+"line": "Consumer Carbon credit purchase platform offered on purchase checkouts of brands",
+"name": "Equilibrium",
+"stage": "Seed, 2022",
+"status": "Active",
+"tags": [
+"ClimateTech",
+"DeepTech"
+],
+"url": "https://kalaari.com/portfolio/equilibrium",
+"web": "https://www.equilibriumearth.com/",
+"why": "Climate change is perhaps the biggest crisis of our generation. Extreme weather events like heatwaves, cold snaps and floods are already exacting a heavy toll on lives and economies around the world. Scientists have warned that the world is on course to exceed a global warming threshold of 2°C…"
+},
+{
+"desc": "Fanon is building the single destination where fans can explore alternate storylines through stories, comics, and videos, discuss theories, and engage with a community that shares their obsession. The platform currently hosts fan works across 1,000+ stories…",
+"founded": "2024",
+"founders": [
+{
+"name": "Jatin Nayak",
+"role": "Co-founder & CEO"
+},
+{
+"name": "Nesar Rao",
+"role": "Co-founder"
+},
+{
+"name": "Arvindmani Satyanarayan",
+"role": "Co-founder & CTO"
+}
+],
+"id": "fanon",
+"line": "Platform dedicated to fanfiction comics",
+"name": "Fanon",
+"stage": "Pre-Seed",
+"status": "Active",
+"tags": [
+"Creator Economy",
+"ConsumerTech"
+],
+"url": "https://kalaari.com/portfolio/fanon",
+"web": "https://www.fanon.co/home",
+"why": "Fanon is building the single destination where fans can explore alternate storylines through stories, comics, and videos, discuss theories, and engage with a community that shares their obsession. Fanon has grown organically to 125,000+ users with roughly 20,000 MAU with daily time spent averaging…"
+},
+{
+"desc": "Figr empowers design teams to generate UI designs, wireframes, user flows, and design systems using AI.",
+"founded": "2023",
+"founders": [
+{
+"name": "Moksh Garg",
+"role": "Co-founder & CEO"
+},
+{
+"name": "Chirag Singla",
+"role": "Co-Founder & CTO"
+}
+],
+"id": "figr",
+"line": "AI-driven UI Design & Workflow Platform",
+"name": "Figr",
+"stage": "Seed, 2024",
+"status": "Active",
+"tags": [
+"UI/UX Design",
+"AI/SaaS"
+],
+"url": "https://kalaari.com/portfolio/figr",
+"web": "https://figr.design/",
+"why": "Today, design isn’t just about aesthetics – it’s an important driver of business success. Still, digital design has always required a significant amount of manual effort, coordination, and repetitive tasks. Teams spend countless hours adjusting layouts, resizing elements, and refining iterations…"
+},
+{
+"desc": "Haptik is one of the world's largest Conversational AI companies, specializing in building intelligent virtual assistants (IVAs) and AI agents for enterprises. Founded in 2013 and acquired by Reliance Industries in 2019, Haptik focuses on improving customer…",
+"founded": "2013",
+"founders": [
+{
+"name": "Aakrit Vaish",
+"role": "Board Member"
+},
+{
+"name": "Swapan Rajdev",
+"role": "Co-Founder & CTO"
+}
+],
+"id": "haptik",
+"line": "Pioneers in Conversational AI",
+"name": "Haptik",
+"stage": "Series A, 2014",
+"status": "Exited",
+"tags": [
+"Conversational AI",
+"AI/SaaS"
+],
+"url": "https://kalaari.com/portfolio/haptik",
+"web": "https://www.haptik.ai/",
+"why": "Haptik is a one-to-one, private and asynchronous solution for finding help related to different products and services. Users can send chat queries to enterprises on various service-related issues, and the enterprises responds in about four minutes. The app is aimed at users who are looking for…"
+},
+{
+"desc": "HealthPlix is an insights and analytics platform which helps pharma companies improve their top & bottom line and become efficient across multiple segments. It provides real-world evidence (RWE) to pharma companies, improves their doctor engagement and…",
+"founded": "2014",
+"founders": [
+{
+"name": "Sandeep Gudibanda",
+"role": "Founder & CEO"
+}
+],
+"id": "healthplix",
+"line": "India's Largest and Most Trusted EMR Solution for Doctors",
+"name": "HealthPlix",
+"stage": "Series A",
+"status": "Active",
+"tags": [
+"HealthTech",
+"B2B"
+],
+"url": "https://kalaari.com/portfolio/healthplix",
+"web": "https://www.healthplix.com/",
+"why": "India lacks quality healthcare data of any form due to the poor adoption of EMR solutions. On the other hand, important stakeholders in the ecosystem (like pharma and insurance companies) have deep pockets and value analytics solutions, but need organized data.They are looking for solutions that…"
+},
+{
+"desc": "HerKey (formerly JobsForHer) is India’s largest career engagement platform that unlocks opportunities, learning, and communities for women in India by connecting them with career champions.",
+"founded": "2015",
+"founders": [
+{
+"name": "Neha Bagaria",
+"role": "Founder & CEO"
+}
+],
+"id": "herkey",
+"line": "Career Engagement Platform For Women",
+"name": "HerKey",
+"stage": "Seed, 2023",
+"status": "Active",
+"tags": [
+"Enterprise Tech",
+"ConsumerTech"
+],
+"url": "https://kalaari.com/portfolio/herkey",
+"web": "https://www.herkey.com/",
+"why": "HerKey (formerly JobsForHer) is India’s largest career engagement platform that unlocks opportunities, learning, and communities for women in India by connecting them with career champions."
+},
+{
+"desc": "HireBound deploys autonomous sourcing, screening, and evaluation agents that engage candidates over voice and chat end-to-end. It's building the execution layer recruiting has been missing — the default infrastructure for modern, high-velocity hiring.",
+"founded": "2024",
+"founders": [
+{
+"name": "Kumar Vikramaditya",
+"role": "CTO"
+},
+{
+"name": "Sharad Vij",
+"role": "CEO"
+}
+],
+"id": "hirebound",
+"line": "The Execution Layer for Recruiting",
+"name": "HireBound",
+"stage": "Seed, 2026",
+"status": "Active",
+"tags": [
+"AI/SaaS",
+"HRTech"
+],
+"url": "https://kalaari.com/portfolio/hirebound",
+"web": "https://www.hirebound.io/",
+"why": "HireBound is being built by founders who have lived both sides of the problem: HRTech domain depth and AI-first product execution.HireBound has started with the India–US staffing corridor, where speed and volume make automation ROI immediate. The company has powered over 3 million candidate…"
+},
+{
+"desc": "Hiver is a helpdesk product built for Gsuite users. It is a SaaS application that helps users collaborate from their email boxes & work together on sales, support, hiring, project management and operations.",
+"founded": "2011",
+"founders": [
+{
+"name": "Niraj Ranjan Rout",
+"role": "Founder & CEO"
+},
+{
+"name": "Nitesh Nandy",
+"role": "Co-founder"
+}
+],
+"id": "hiver",
+"line": "World's 1st Gmail-Based Helpdesk",
+"name": "Hiver",
+"stage": "Series A",
+"status": "Active",
+"tags": [
+"Sales Automation",
+"AI/SaaS"
+],
+"url": "https://kalaari.com/portfolio/hiver",
+"web": "https://hiverhq.com/",
+"why": "Usage of Gsuite products by businesses was growing exponentially. Unfortunately, for most of these businesses, there was no easy way to handle their business use cases through email without the help of third-party tools. Hiver provided a simple interface to use Gmail as a CRM or a customer support…"
+},
+{
+"desc": "Hyperbots offers end-to-end AI-powered tools for various Accounting and Finance functions, including Accounts Payable (AP), Accounts Receivable (AR), and Expense Processing.",
+"founded": "2023",
+"founders": [
+{
+"name": "Rajeev Pathak",
+"role": "Co-founder & CEO"
+},
+{
+"name": "Niyati Chhaya",
+"role": "Co-founder & VP"
+}
+],
+"id": "hyperbots",
+"line": "AI Co-Pilot for the CFO’s office",
+"name": "Hyperbots",
+"stage": "Seed, 2024",
+"status": "Active",
+"tags": [
+"AI in Finance",
+"AI/SaaS"
+],
+"url": "https://kalaari.com/portfolio/hyperbots",
+"web": "https://www.hyperbots.com/",
+"why": "We live in a world where the office of the CFO remains highly manual and antiquated, lacking intelligent automation capabilities. Many organisations are looking for tools that go beyond automation. They seek solutions that leverage complex data to deliver unique, actionable insights and seamlessly…"
+},
+{
+"desc": "Industry Buying is a one stop E-Commerce Platform for Industrial Supplies. The company targets SMEs in Manufacturing, MRO, Infra Sectors. The industrial sector forms 28% of total GDP with 50% of the market comprising of MSMEs. The addressable market for…",
+"founded": "2013",
+"founders": [
+{
+"name": "Swati Gupta",
+"role": "Founder & Board Member"
+},
+{
+"name": "Rahul Gupta",
+"role": "Co-founder & COO"
+}
+],
+"id": "industrybuying",
+"line": "E-Commerce Platform for Industrial Supplies",
+"name": "IndustryBuying",
+"stage": "Series B, 2015",
+"status": "Partial Exit",
+"tags": [
+"E-commerce",
+"B2B"
+],
+"url": "https://kalaari.com/portfolio/industrybuying",
+"web": "https://www.industrybuying.com/",
+"why": "Industrial E-Commerce in India was in a relatively nascent stage, with not many companies pursuing that market in 2015. Traditional players had failed to create a transaction platform and were restricted to the listing and lead-gen model. Swati and Rahul had deep industrial backgrounds through…"
+},
+{
+"desc": "JB Air is building a consumer-electronics brand for Indian homes, starting by addressing air pollution with an affordable, well-specified air purifier.",
+"founded": "2025",
+"founders": [
+{
+"name": "Shiv Shankar Ganesh",
+"role": "Founder & CEO"
+},
+{
+"name": "Sivapriyan I",
+"role": "Co-Founder"
+}
+],
+"id": "jb-air",
+"line": "JB Air is building a consumer-electronics brand for Indian homes, starting by addressing air pollution with an affordable…",
+"name": "JB Air",
+"stage": "Pre-Seed, 2026",
+"status": "Active",
+"tags": [
+"Consumer Electronics",
+"ConsumerTech"
+],
+"url": "https://kalaari.com/portfolio/jb-air",
+"web": "https://jbair.com/",
+"why": ""
+},
+{
+"desc": "Jumbotail is re-imagining the food and grocery (staples & FMCG) supply chain and distribution channel in India by connecting brands/wholesalers with kirana stores through its tech driven platform. Through its J24 model, Jumbotail modernizes stores with…",
+"founded": "2015",
+"founders": [
+{
+"name": "Ashish Jhina",
+"role": "Co-Founder & COO"
+},
+{
+"name": "Karthik Venkateswaran",
+"role": "Co-Founder & CEO"
+}
+],
+"id": "jumbotail",
+"line": "India’s Leading Wholesale Food and Grocery, and New Retail Platform",
+"name": "Jumbotail",
+"stage": "Series A",
+"status": "Active",
+"tags": [
+"E-commerce",
+"B2B"
+],
+"url": "https://kalaari.com/portfolio/jumbotail",
+"web": "https://jumbotail.com/",
+"why": "It is highly unlikely that the penetration of big-box retail and Ecommerce in food & grocery will go beyond single digit in the next 10 years. A significant share of this consumption will be served by kirana stores. The exifsting supply chain and distribution channels that serve kirana stores…"
+},
+{
+"desc": "Kindlife.in brings the latest K-beauty, J-beauty, and global trends to India. Join a vibrant community, explore cult-favorite skincare, and get AI-powered personalized recommendations.",
+"founded": "2021",
+"founders": [
+{
+"name": "Radhika Ghai",
+"role": "Founder & CEO"
+},
+{
+"name": "Vidit Jain",
+"role": "Co-Founder"
+},
+{
+"name": "Manasa Garemella",
+"role": "Co-Founder"
+}
+],
+"id": "kindlife",
+"line": "Marketplace for International Beauty and Well-Being brands",
+"name": "Kindlife",
+"stage": "Seed, 2021",
+"status": "Active",
+"tags": [
+"E-commerce",
+"Beauty & Personal Care",
+"Consumer"
+],
+"url": "https://kalaari.com/portfolio/kindlife",
+"web": "https://www.kindlife.in/",
+"why": "Kindlife is a content centric beauty and wellness ecosystem catering to the affluent and conscientious customer. The demand for eco-friendly, organic, cruelty free, chemical & toxin free products is most pronounced in the beauty industry. Globally, the clean beauty market is expected to reach $ 54…"
+},
+{
+"desc": "LXME is an online investment platform for women aimed to help them through its investment app. Learn all about personal finance for women on this investment platform.",
+"founded": "2021",
+"founders": [
+{
+"name": "Priti Rathi Gupta",
+"role": "Founder"
+},
+{
+"name": "Ridhi Kanoria Doongursee",
+"role": "Co-founder & COO"
+}
+],
+"id": "lxme",
+"line": "All in One Investment Platform for Women",
+"name": "LXME",
+"stage": "Seed, 2024",
+"status": "Active",
+"tags": [
+"FinTech",
+"ConsumerTech"
+],
+"url": "https://kalaari.com/portfolio/lxme",
+"web": "https://lxme.in/",
+"why": "LXME is a fintech platform built for Indian women, offering a one-stop shop to pay, invest, save, and lend. Their seamless mobile app experience is currently serving 1M+ women build confidence and independence with money."
+},
+{
+"desc": "Magzter is the world’s largest & fastest-growing digital global magazine newsstand and is one of the few successful digital content subscription services; it has onboarded over 15,000 titles.",
+"founded": "2011",
+"founders": [
+{
+"name": "Vijay Kumar Radhakrishnan",
+"role": "Co-Founder & President"
+},
+{
+"name": "Girish Ramdas",
+"role": "Co-Founder & CEO"
+}
+],
+"id": "magzter",
+"line": "Global Digital Magazine Newsstand",
+"name": "Magzter",
+"stage": "Series A, 2012",
+"status": "Exited",
+"tags": [
+"Media & Entertainment",
+"ConsumerTech"
+],
+"url": "https://kalaari.com/portfolio/magzter",
+"web": "https://www.magzter.com/",
+"why": "The print magazine industry is under threat in the age of the digital information explosion. Magzter provides magazine publishers a way to transition to digital subscriptions through their technology platform. Additionally, it provides a marketplace to generate digital revenues."
+},
+{
+"desc": "Matters.AI™ is the first AI security engineer for data, that autonomously sees, understands, and resolves data misuse.",
+"founded": "2023",
+"founders": [
+{
+"name": "Keshava Murthy",
+"role": "Co-Founder & CEO"
+},
+{
+"name": "Harsh Sahu",
+"role": "Co-founder & CTO"
+}
+],
+"id": "matters-ai",
+"line": "Matters.AI™ is the first AI security engineer for data",
+"name": "Matters.AI",
+"stage": "Seed, 2025",
+"status": "",
+"tags": [
+"AI/SaaS",
+"DeepTech"
+],
+"url": "https://kalaari.com/portfolio/matters-ai",
+"web": "https://www.matters.ai/",
+"why": ""
+},
+{
+"desc": "A smart savings platform that helps users stack rewards, cashback, gift cards, and payment offers to get the best value from every spend.",
+"founded": "2024",
+"founders": [
+{
+"name": "Shiva Mehta",
+"role": "Founder & CEO"
+},
+{
+"name": "Siddhanth Jaini",
+"role": "Co-Founder & CTO"
+}
+],
+"id": "maximize-money",
+"line": "India's universal savings and loyalty infrastructure",
+"name": "Maximize Money",
+"stage": "Seed, 2025",
+"status": "Active",
+"tags": [
+"FinTech",
+"ConsumerTech"
+],
+"url": "https://kalaari.com/portfolio/maximize-money",
+"web": "https://www.maximize.money/",
+"why": "India is entering its biggest consumption wave. As affiliate, gift-card, and loyalty GMV race toward projected doubles by FY-29, a horizontal savings and loyalty OS becomes inevitable."
+},
+{
+"desc": "Medplus is India's trusted pharmacy retail brand that offers genuine medicines and delivers better value to the customer by reducing inefficiencies in the supply chain using technology.",
+"founded": "2006",
+"founders": [
+{
+"name": "Gangadi Madhukar Reddy",
+"role": "Founder & CEO"
+}
+],
+"id": "medplus",
+"line": "Revolutionizing Health Care Retail",
+"name": "MedPlus",
+"stage": "Series B, 2007",
+"status": "Exited",
+"tags": [
+"Modern Retail",
+"ConsumerTech"
+],
+"url": "https://kalaari.com/portfolio/medplus",
+"web": "https://www.medplusmart.com/",
+"why": ""
+},
+{
+"desc": "MeshDefend is an AI-native enterprise infrastructure operations platform that delivers autonomous, resilient, and efficient operations for data infrastructure. By combining deep expertise in storage, backup, recovery, and cyber resilience with cutting-edge AI…",
+"founded": "2025",
+"founders": [
+{
+"name": "Tejas Pandit",
+"role": "Co-Founder & CEO"
+},
+{
+"name": "Ravi Chitloor",
+"role": "Founder"
+}
+],
+"id": "mesh-defend",
+"line": "AI-Native Agentic Operating System for Enterprise Data Infrastructure",
+"name": "MeshDefend",
+"stage": "Seed, 2025",
+"status": "Active",
+"tags": [
+"Cybersecurity",
+"AI/SaaS"
+],
+"url": "https://kalaari.com/portfolio/mesh-defend",
+"web": "https://www.meshdefend.ai/",
+"why": "Enterprises face growing pressure to ensure data resilience and operational efficiency. Data now spans on-premises centres, multi-cloud deployments, and legacy systems – creating a complex web of disconnected tools, processes and disparate data estates.For too long, infrastructure teams have relied…"
+},
+{
+"desc": "Mettl enables smarter employee hiring, better employee development and engagement decisions through their assessment solutions. Mettl was acquired by Mercer in 2018.",
+"founded": "2010",
+"founders": [
+{
+"name": "Ketan Kapoor",
+"role": "Co-Founder & CEO"
+}
+],
+"id": "mettl",
+"line": "Global Leaders in Talent Assessment",
+"name": "Mettl",
+"stage": "Series A, 2012",
+"status": "Exited",
+"tags": [
+"HR Tech",
+"ConsumerTech"
+],
+"url": "https://kalaari.com/portfolio/mettl",
+"web": "https://mettl.com/",
+"why": ""
+},
+{
+"desc": "Milkbasket is India’s first and largest daily micro-delivery service. Via an app, consumers can shop up to 12am for milk and other essentials, and get it delivered contactless.",
+"founded": "2015",
+"founders": [
+{
+"name": "Anurag Jain",
+"role": "Co-Founder"
+},
+{
+"name": "Anant Vishal Goel",
+"role": "Co-Founder & CEO"
+},
+{
+"name": "Ashish Goel",
+"role": "Co-Founder & CTO/CPO"
+},
+{
+"name": "Yatish Talvadia",
+"role": "Founder & CEO"
+}
+],
+"id": "milkbasket",
+"line": "India’s First and Largest Daily Micro-Delivery Service",
+"name": "Milkbasket",
+"stage": "Series A, 2018",
+"status": "Exited",
+"tags": [
+"Consumer Brand",
+"ConsumerTech"
+],
+"url": "https://kalaari.com/portfolio/milkbasket",
+"web": "http://www.milkbasket.com/",
+"why": "Food & grocery is a $300B segment in India and is expected to grow to $1T by 2030. About 98% of this consumption today is serviced by the fragmented general trade channel or the 11M kirana stores in India. Milkbasket's journey towards building a great household brand for grocery shopping in India…"
+},
+{
+"desc": "Modulus provides industrialized micro construction solutions for high volume distributed applications. As India’s leading factory-built construction company, it is creating a new category of infrastructure designed for speed, engineered for scale, and built…",
+"founded": "2018",
+"founders": [
+{
+"name": "Shree Ram Ravichandran",
+"role": "Co-Founder & CEO"
+},
+{
+"name": "Gobinath P",
+"role": "Co-Founder & COO"
+}
+],
+"id": "modulus-housing",
+"line": "High volume Micro construction company",
+"name": "Modulus Housing",
+"stage": "Series A, 2025",
+"status": "Active",
+"tags": [
+"Construction Tech",
+"DeepTech"
+],
+"url": "https://kalaari.com/portfolio/modulus-housing",
+"web": "https://www.modulushousing.com/",
+"why": "India is undergoing one of the world’s largest infrastructure buildouts. With over $1.3 trillion allocated under the National Infrastructure Pipeline and an estimated $5.8 trillion real estate market by 2047, the construction sector is poised to contribute 15.5% to India’s GDP – up from the current…"
+},
+{
+"desc": "Mozark is a comprehensive digital experience testing and monitoring platform that works with network providers, digital regulators and enterprises to test networks and apps on real devices, in real locations and across real networks.",
+"founded": "2019",
+"founders": [
+{
+"name": "Kartik Raja",
+"role": "Founder"
+},
+{
+"name": "Fabien Renaudineau",
+"role": "Co-Founder & CEO"
+},
+{
+"name": "Chandrasekar Ramamoorthy",
+"role": "Co-Founder"
+}
+],
+"id": "mozark",
+"line": "Connected Experience Platform",
+"name": "Mozark",
+"stage": "Series A, 2021",
+"status": "Active",
+"tags": [
+"Enterprise AI",
+"AI/SaaS"
+],
+"url": "https://kalaari.com/portfolio/mozark",
+"web": "https://www.mozark.ai/",
+"why": "Mozark is a telecom data analytics platform that has over the years collected millions of telecom network data points and developed a powerful big data engine to analyse and predict network performance across telecom operators, devices and telecom circles."
+},
+{
+"desc": "Myntra is a one-stop shop for all your fashion and lifestyle needs. Being India's largest e-commerce store for fashion and lifestyle products, Myntra aims at providing a hassle-free and enjoyable shopping experience to shoppers across the country with the…",
+"founded": "2007",
+"founders": [
+{
+"name": "Mukesh Bansal",
+"role": "Founder"
+},
+{
+"name": "Ashutosh Lawania",
+"role": "Co-founder"
+},
+{
+"name": "Vineet Saxena",
+"role": "Co-Founder"
+}
+],
+"id": "myntra",
+"line": "Online Shopping Site for Fashion & Lifestyle in India",
+"name": "Myntra",
+"stage": "Series A, 2008",
+"status": "Exited",
+"tags": [
+"E-commerce",
+"ConsumerTech"
+],
+"url": "https://kalaari.com/portfolio/myntra",
+"web": "https://www.myntra.com/",
+"why": ""
+},
+{
+"desc": "At Kalaari, we believe the next phase of infrastructure tooling will be defined by systems that not only identify problems but resolve them. NudgeBee stands out in its ability to connect signals across the stack and move teams from diagnosis to action within…",
+"founded": "2023",
+"founders": [
+{
+"name": "Rakesh Rajendran",
+"role": "Co-Founder & CEO"
+},
+{
+"name": "Shiv Pratap Singh",
+"role": "Co-Founder & CTO"
+}
+],
+"id": "nudgebee",
+"line": "Building the execution layer for enterprise Cloud Operations",
+"name": "NudgeBee",
+"stage": "Seed, 2026",
+"status": "Active",
+"tags": [
+"AI/SaaS"
+],
+"url": "https://kalaari.com/portfolio/nudgebee",
+"web": "https://nudgebee.com/",
+"why": "Kalaari led NudgeBee’s $3M seed because enterprise cloud ops teams are drowning in fragmented tools while downtime costs $300K+/hour and ~29% of cloud spend is wasted. NudgeBee unifies SRE, FinOps, and Cloud Ops into one AI-agentic platform that doesn’t just monitor — it acts: triaging incidents…"
+},
+{
+"desc": "Pascal Ai is building an intelligent platform that automates investment research workflows, redefining how private equity firms, asset managers, and institutional investors make decisions. With a long-term vision of scaling workflow automation to full…",
+"founded": "2024",
+"founders": [
+{
+"name": "Vibhav Vishwanathan",
+"role": "Co-Founder"
+},
+{
+"name": "Mithun Madhusudhan",
+"role": "Founder"
+}
+],
+"id": "pascal-ai-labs",
+"line": "AI-native autonomous Investment research workflows",
+"name": "Pascal AI",
+"stage": "Seed, 2025",
+"status": "Active",
+"tags": [
+"CloudOps/SRE",
+"AI/SaaS"
+],
+"url": "https://kalaari.com/portfolio/pascal-ai-labs",
+"web": "https://www.pascalailabs.com/",
+"why": "In the 1960s, Eugene Fama developed the Efficient Market Hypothesis (EMH), which argues that financial markets are informationally efficient—meaning asset prices always reflect all available information. As a result, consistently achieving excess returns (alpha) is theoretically impossible, as any…"
+},
+{
+"desc": "Collaborative mobile robotics company, building end-to-end material handling solutions for small and medium-scale manufacturers around the world.",
+"founded": "2019",
+"founders": [
+{
+"name": "Rishabh Agarwal",
+"role": "Co-Founder & CEO"
+},
+{
+"name": "Alok Kumar",
+"role": "Co-founder & CTO"
+}
+],
+"id": "peer-robotics",
+"line": "Enabling Automation using Collaborative Mobile Robots",
+"name": "Peer Robotics",
+"stage": "Pre-Series A, 2022",
+"status": "Active",
+"tags": [
+"Robotics",
+"DeepTech"
+],
+"url": "https://kalaari.com/portfolio/peer-robotics",
+"web": "https://www.peerrobotics.ai/",
+"why": "Peer Robotics is building a heuristics based intelligent robotics platform to provide material handling solutions to manufacturing units (both enterprise and MSME). Their unique tech stack (both software and hardware) allows out of the box deployment for their robotic systems which does not need…"
+},
+{
+"desc": "Portl is a digital platform device that combines advanced sensors & proprietary fitness technologies with AI to create holistic health solutions for consumers and athletes.",
+"founded": "2021",
+"founders": [
+{
+"name": "Indraneel Gupta",
+"role": "Co-Founder"
+},
+{
+"name": "Vishal Chandapeta",
+"role": "Co-Founder & CTO"
+}
+],
+"id": "portl",
+"line": "Digital Health and Home Fitness Devices",
+"name": "Portl",
+"stage": "Seed, 2021",
+"status": "Active",
+"tags": [
+"HealthTech",
+"ConsumerTech"
+],
+"url": "https://kalaari.com/portfolio/portl",
+"web": "https://portl.co/",
+"why": "Portl is a connected fitness device that combines advanced sensors & proprietary fitness tech to create holistic health solutions for consumers. The market opportunity for connected fitness and digital fitness in India is growing at a 25% CAGR.We believe the fitness market opportunity is widely…"
+},
+{
+"desc": "Pype AI builds specialty-trained voice agents that replace outdated hospital IVR systems, handling scheduling, follow-ups, and chronic care check-ins end-to-end. The platform resolves more than 85% of patient queries without human involvement, integrating…",
+"founded": "2024",
+"founders": [
+{
+"name": "Dhruv Mehra",
+"role": "CEO"
+},
+{
+"name": "Ashish Tripathy",
+"role": "CEO"
+}
+],
+"id": "pype-ai",
+"line": "The AI Front Desk for Healthcare",
+"name": "Pype AI",
+"stage": "Seed, 2025",
+"status": "Active",
+"tags": [
+"HealthTech",
+"AI/SaaS"
+],
+"url": "https://kalaari.com/portfolio/pype-ai",
+"web": "https://pypeai.com/",
+"why": "Pype AI is an agentic platform purpose-built to address healthcare coordination bottlenecks. It is developing autonomous, voice-led agents that manage a provider’s front-desk and patient communication workflows end-to-end: answering calls, handling scheduling, sending reminders, conducting…"
+},
+{
+"desc": "Red.Health provides tech-enabled medical response services to hospitals, corporates and consumers by owning the entire journey of a patient from triaging, destination selection, point of care diagnostics and patient logistics. It takes over emergency and…",
+"founded": "2016",
+"founders": [
+{
+"name": "Prabhdeep Singh",
+"role": "Founder & CEO"
+}
+],
+"id": "stanplus-redhealth",
+"line": "Tech Enabled Medical Response Management Platform",
+"name": "RED.Health (StanPlus)",
+"stage": "Seed, 2017",
+"status": "Active",
+"tags": [
+"HealthTech",
+"ConsumerTech"
+],
+"url": "https://kalaari.com/portfolio/stanplus-redhealth",
+"web": "https://www.red.health/",
+"why": "The emergency response market is large and fragmented. Hospitals and healthcare institutions operate their own individual emergency response systems, leading to several inefficiencies, larger wait times, and low-quality inconsistent service.Enterprises too view emergency response management as a…"
+},
+{
+"desc": "Resilience AI digitizes the climate risk lifecycle — combining climatic, geological, and built-environment data into hyperlocal risk profiles that help enterprises and governments prepare for extreme weather before it hits.",
+"founded": "2023",
+"founders": [
+{
+"name": "Samhita R",
+"role": "Founder & CEO"
+},
+{
+"name": "Sundeep Reddy Mallu",
+"role": "CTO"
+}
+],
+"id": "resilience-ai",
+"line": "AI-Driven Climate Risk Management Software",
+"name": "Resilience AI",
+"stage": "Seed, 2024",
+"status": "Active",
+"tags": [
+"ClimateTech",
+"AI/SaaS"
+],
+"url": "https://kalaari.com/portfolio/resilience-ai",
+"web": "https://resilience360.ai/",
+"why": "The increasing frequency and severity of climate-related disasters underscore the urgent need for comprehensive risk management solutions. Traditional approaches are often fragmented and reactive, leaving significant gaps in preparedness and response.Resilience AI addresses this critical need by…"
+},
+{
+"desc": "India's #1 online physiotherapy platform offering expert pain relief, rehab & posture correction.",
+"founded": "2019",
+"founders": [
+{
+"name": "Dr. Apoorva Shrivastava",
+"role": "Co-Founder & CEO"
+}
+],
+"id": "resolve360",
+"line": "Digital-first physiotherapy platform",
+"name": "Resolve360",
+"stage": "Pre-Seed, 2025",
+"status": "Active",
+"tags": [
+"ConsumerTech"
+],
+"url": "https://kalaari.com/portfolio/resolve360",
+"web": "https://resolve360.app/",
+"why": "Resolve360 is a digital-first physiotherapy platform built around outcomes, not sessions. Resolve360 has been building this for six years. In that time it has treated 600+ patients."
+},
+{
+"desc": "Founded in 1996, it specializes in UI/UX design, mobile/web app development, AI, and cloud solutions.",
+"founded": "1996",
+"founders": [
+{
+"name": "Rohith Bhat",
+"role": "Founder"
+},
+{
+"name": "Sudheer Raghuram Bhat",
+"role": "Director, Finance"
+}
+],
+"id": "robosoft",
+"line": "Mobile Application Development Services",
+"name": "Robosoft",
+"stage": "Series A, 2013",
+"status": "Exited",
+"tags": [
+"DevTools",
+"AI/SaaS"
+],
+"url": "https://kalaari.com/portfolio/robosoft",
+"web": "https://www.robosoftin.com/",
+"why": ""
+},
+{
+"desc": "Samosa Party is an omnichannel consumer brand focused on tea-time snacks. The team’s vision is to give the samosa a global identity and make it available to people at the click of a button in clean, tamper-proof packaging.",
+"founded": "2017",
+"founders": [
+{
+"name": "Diksha Pande",
+"role": "Co-Founder & CEO"
+},
+{
+"name": "Amit Nanwani",
+"role": "Co-Founder"
+}
+],
+"id": "samosa-party",
+"line": "Building India’s largest QSR chain",
+"name": "Samosa Party",
+"stage": "Pre-Series A, 2021",
+"status": "Active",
+"tags": [
+"Consumer Brand",
+"QSR",
+"ConsumerTech"
+],
+"url": "https://kalaari.com/portfolio/samosa-party",
+"web": "https://samosaparty.in/",
+"why": "Samosa Party has built an endearing brand on the back of great products. Products are available online or can be purchased at SP’s flagship stores. Central kitchens provide raw material and semi-finished produce to the outlets. This allows the final product to be delivered fresh and reduces cooking…"
+},
+{
+"desc": "Shopalyst is a SaaS platform that allows brands’ promotional media on Facebook, YouTube and other publishing platforms to be shoppable. It bridges a critical gap between point of promotion of products online and point of purchase. Shopalyst’s technology…",
+"founded": "2014",
+"founders": [
+{
+"name": "Girish Ramachandra",
+"role": "Founder & CEO"
+},
+{
+"name": "Mohan Kumar Krishnan",
+"role": "Co-Founder"
+},
+{
+"name": "Sajeesh Jayachandran",
+"role": "Co-Founder"
+}
+],
+"id": "shopalyst",
+"line": "SaaS Platform for Data Driven Marketing & Sales",
+"name": "Shopalyst",
+"stage": "Series A",
+"status": "Active",
+"tags": [
+"Commerce Enablement",
+"B2B"
+],
+"url": "https://kalaari.com/portfolio/shopalyst",
+"web": "https://www.shopalyst.com/",
+"why": "E-Commerce 3.0 needs to bridge the gap between the point of discovery of products online and the point of purchase. Shopalyst’s technology can bring relevant storefronts from its e-commerce partners to publishers, who then assist the consumer in product discovery. Created by a strong team of…"
+},
+{
+"desc": "Signzy is a digital trust platform to make digital regulatory processes simple, secure and compliant by focusing on helping businesses digitize their processes for customer onboarding, background verification, and contract signing. They leverage computer…",
+"founded": "2015",
+"founders": [
+{
+"name": "Ankit Ratan",
+"role": "Co-Founder & Business Head"
+},
+{
+"name": "Arpit Ratan",
+"role": "Co-Founder"
+},
+{
+"name": "Ankur Pandey",
+"role": "Co-founder"
+}
+],
+"id": "signzy",
+"line": "Digital Trust Platform for Institutions",
+"name": "Signzy",
+"stage": "Seed, 2016",
+"status": "Active",
+"tags": [
+"Risk & Compliance",
+"AI/SaaS"
+],
+"url": "https://kalaari.com/portfolio/signzy",
+"web": "https://www.signzy.com/",
+"why": "Arpit Ratan has been in corporate law for over 5 years and understands financial services’ regulatory and legal aspects. Ankit Ratan has worked in data & analytics and was responsible for product development and sales at Signzy. Despite being a complicated market, Arpit and Ankit complemented each…"
+},
+{
+"desc": "SimpliContract is democratizing contracting by establishing powerful digital contract management practices.",
+"founded": "2020",
+"founders": [
+{
+"name": "Guru Venkatesan",
+"role": "Co-Founder & CEO"
+},
+{
+"name": "Makesh Kumar",
+"role": "Co-Founder"
+}
+],
+"id": "simplicontract",
+"line": "Contract Lifecycle Management SaaS Platform",
+"name": "SimpliContract",
+"stage": "Seed, 2021",
+"status": "Active",
+"tags": [
+"Legal Tech",
+"AI/SaaS"
+],
+"url": "https://kalaari.com/portfolio/simplicontract",
+"web": "https://www.simplicontract.com/",
+"why": "With a vertical strategy, enterprise focus, and deep-AI capabilities, SimpliContract is trying to lead the transition from plain systems of record to systems of engagement and intelligence in the CLM market. It has built an AI-powered SaaS-based Contract Lifecycle Management (CLM) platform that…"
+},
+{
+"desc": "Simplilearn is the world’s #1 online bootcamp for digital economy skills training focused on helping people acquire the skills they need to thrive in the digital economy. They provide rigorous online training in disciplines such as Cyber Security, Cloud…",
+"founded": "2009",
+"founders": [
+{
+"name": "Krishna Kumar",
+"role": "Founder & CEO"
+},
+{
+"name": "Archana Krishna",
+"role": "Co-Founder"
+},
+{
+"name": "Kashyap Dalal",
+"role": "COO"
+}
+],
+"id": "simplilearn",
+"line": "World's #1 Online Bootcamp",
+"name": "Simplilearn",
+"stage": "Series A, 2012",
+"status": "Exited",
+"tags": [
+"EdTech",
+"ConsumerTech"
+],
+"url": "https://kalaari.com/portfolio/simplilearn",
+"web": "https://www.simplilearn.com/",
+"why": "We believed that the transition of education from offline to online would be difficult without a high-touch model. Confidence in achieving desired results and trust is paramount in education. Simplilearn, with its world-class content, and live instructor-led sessions, and hands-on labs, provided…"
+},
+{
+"desc": "Skit.ai (previously Vernacular.ai) is an AI-first SaaS business driven with the mission to end bad call center experiences. They help enterprises in enhancing customer experience through intelligent voice conversations by automating call center queries.",
+"founded": "2016",
+"founders": [
+{
+"name": "Akshay Deshraj",
+"role": "Co-Founder & CTO"
+},
+{
+"name": "Sourabh Gupta",
+"role": "Co-Founder & CEO"
+}
+],
+"id": "skit-ai",
+"line": "Transforming Customer Experience with Voice AI",
+"name": "Skit.ai",
+"stage": "Seed, 2017",
+"status": "Active",
+"tags": [
+"SalesTech",
+"AI/SaaS"
+],
+"url": "https://kalaari.com/portfolio/skit-ai",
+"web": "https://skit.ai/",
+"why": "We met Sourabh and Akshay immediately after graduation from IIT Kharagpur, and decided to incubate them as part of our Kstart EIR program.The team was extremely passionate about solving for vernacular conversational commerce and started ideating at our Kstart space. Sourabh’s hustle and vision…"
+},
+{
+"desc": "Studio Sirah is building India-focussed cross platform midcore games. Kurukshetra: Ascension’ is Studio Sirah’s first game – a strategy card battler featuring iconic heroes and creatures from India’s rich mythology. Users earn hundreds of unique cards and…",
+"founded": "2020",
+"founders": [
+{
+"name": "Abhaas Shah",
+"role": "Co-founder & COO"
+},
+{
+"name": "Prateek Shah",
+"role": "Co-Founder"
+}
+],
+"id": "studio-sirah",
+"line": "Building India focused cross-platform midcore games",
+"name": "Studio Sirah",
+"stage": "Pre-Series A, 2022",
+"status": "Active",
+"tags": [
+"Gaming",
+"ConsumerTech"
+],
+"url": "https://kalaari.com/portfolio/studio-sirah",
+"web": "https://www.studiosirah.com/",
+"why": "Studio Sirah is building India focused cross platform midcore games. 'Kurukshetra: Ascension’ is Studio Sirah’s first game – a strategy card battler featuring iconic heroes and creatures from India’s rich mythology. Users earn hundreds of unique cards and outplay their opponents in online duels…"
+},
+{
+"desc": "Demos work perfectly, production breaks silently. SuperBryn closes that gap with automated stress testing, real-time observability, and self-learning loops that let enterprise voice agents move from pilot to production 20x faster and at 10x lower cost — while…",
+"founded": "2025",
+"founders": [
+{
+"name": "Nikkitha Shanker",
+"role": "Co-founder & CEO"
+},
+{
+"name": "Dr Neethu Mariam Joy",
+"role": "Co-founder & CTO"
+}
+],
+"id": "superbryn",
+"line": "Evaluation & Observability Layer for Voice AI",
+"name": "SuperBryn",
+"stage": "Seed, 2025",
+"status": "Active",
+"tags": [
+"DevTools",
+"AI/SaaS"
+],
+"url": "https://kalaari.com/portfolio/superbryn",
+"web": "https://superbryn.com/",
+"why": "Voice AI has advanced by leaps and bounds in recent years. The potential of voice AI has been evident ever since Siri, Alexa and the likes became the go-to interface for millions of people around the world.In the pre-LLM era, Voice AI applications were functional but listening accuracy wavered…"
+},
+{
+"desc": "Swift is building an integrated commerce infrastructure platform that enables brands and businesses to manage the entire post-acquisition customer journey. Its suite spans checkout, payments, shipping & fulfilment, customer engagement, analytics, and returns…",
+"founded": "2018",
+"founders": [
+{
+"name": "Debanshu Sinha",
+"role": "Co-Founder & CTO"
+},
+{
+"name": "Shyam Kalita",
+"role": "Co-Founder & CEO"
+}
+],
+"id": "swift",
+"line": "One-Click Checkout for E-Commerce",
+"name": "Swift",
+"stage": "Pre-Series A, 2021",
+"status": "Active",
+"tags": [
+"ConsumerTech",
+"Enterprise AI"
+],
+"url": "https://kalaari.com/portfolio/swift",
+"web": "https://www.goswift.in/",
+"why": "At Kalaari, we are bullish on the potential of the D2C ecosystem in India. This has shaped our thinking on two key opportunities:-1. Making logistics easier for D2C founders2. Simplifying the purchase experience for consumers onlineSwift has built a fulfillment platform for D2C brands and SMEs…"
+},
+{
+"desc": "Tring enables meaningful engagement with celebrities by both fans and brands. Fans can book personalized video shoutouts and video calls from their favorite celebrities, whereas brands can collaborate with a wide range of niche and regional celebrities to…",
+"founded": "2018",
+"founders": [
+{
+"name": "Rahul Saini",
+"role": "Co-Founder"
+},
+{
+"name": "Pranav Chabhadia",
+"role": "Co-Founder"
+},
+{
+"name": "Akshay Saini",
+"role": "Co-founder & CEO"
+}
+],
+"id": "tring",
+"line": "Celebrity & Fan engagement platform",
+"name": "Tring",
+"stage": "Pre-Series A, 2022",
+"status": "Active",
+"tags": [
+"Creator Economy",
+"ConsumerTech"
+],
+"url": "https://kalaari.com/portfolio/tring",
+"web": "https://www.tring.co.in/",
+"why": "Tring is focused on serving the vast majority of long-tail celebrities and influencers with meaningful fan interactions. Tring not only helps them monetize their fandom more effectively, but it also provides a platform for them to improve their reach and relevance and create opportunities for them…"
+},
+{
+"desc": "Triple Tap Games is a Mumbai-based gaming studio building a portfolio of innovative hybrid casual mobile games in the ‘relax and unwind’ category, tailored to a global audience.",
+"founded": "2024",
+"founders": [
+{
+"name": "Karan Khairajani",
+"role": "Founder"
+}
+],
+"id": "triple-tap",
+"line": "Building hybrid casual games for global audience",
+"name": "Triple Tap Games",
+"stage": "Pre-Seed, 2025",
+"status": "Active",
+"tags": [
+"Gaming",
+"ConsumerTech"
+],
+"url": "https://kalaari.com/portfolio/triple-tap",
+"web": "https://tripletapgames.com/",
+"why": "At Kalaari, we back founders who bring unique insights about the market. From our first conversation, Karan’s sharp focus on the ideas he wanted to pursue and his structured approach to execution stood out.Karan embarked on his journey in the gaming industry 12+ years back, working on various…"
+},
+{
+"desc": "",
+"founded": "",
+"founders": [],
+"id": "urban-ladder",
+"line": "",
+"name": "Urban Ladder",
+"stage": "Series A, 2012",
+"status": "",
+"tags": [
+"ConsumerTech"
+],
+"url": "https://kalaari.com/portfolio/urban-ladder",
+"web": "",
+"why": ""
+},
+{
+"desc": "WeRize is creating a new category in Indian financial services space. It takes a full stack approach where it manufactures as well as uses social distribution to sell customised credit, group insurance and savings products for customers living in 4000+ small…",
+"founded": "2019",
+"founders": [
+{
+"name": "Himanshu Gupta",
+"role": "Co-founder & CEO"
+},
+{
+"name": "Vishal Chopra",
+"role": "Co-founder & CEO"
+}
+],
+"id": "werize",
+"line": "India’s First Socially Distributed Full Stack Financial Services Platform for Small Town India",
+"name": "WeRize",
+"stage": "Seed, 2019",
+"status": "Active",
+"tags": [
+"FinTech",
+"ConsumerTech"
+],
+"url": "https://kalaari.com/portfolio/werize",
+"web": "https://www.werize.com/",
+"why": "WeRize is building India’s first full stack financial services platform for 500Mn underserved customers in 4,000+ small towns of India that traditional players as well as fintechs are not able to serve. It has used 1 billion+ data points to design customised credit, insurance, and savings products…"
+},
+{
+"desc": "YourStory (YS) is a content-led media platform that publishes stories of the Indian entrepreneurial ecosystem. They carry strong brand and goodwill with Indian start-up founders. Monetization for Yourstory is primarily through advertorials, display ads and…",
+"founded": "2008",
+"founders": [
+{
+"name": "Shradha Sharma",
+"role": "Founder & CEO"
+}
+],
+"id": "yourstory",
+"line": "Digital Media Platform for Businesses",
+"name": "YourStory",
+"stage": "Series A, 2015",
+"status": "Active",
+"tags": [
+"Media & Entertainment",
+"ConsumerTech"
+],
+"url": "https://kalaari.com/portfolio/yourstory",
+"web": "https://yourstory.com/",
+"why": "Shradha had shown tremendous tenacity, imagination, and organizational building skills in bootstrapping Yourstory for 8 years before we invested. Yourstory had established itself as a significant brand among entrepreneurs and startups and aimed to be the go-to media platform for the global startup…"
+},
+{
+"desc": "",
+"founded": "",
+"founders": [],
+"id": "zivame",
+"line": "",
+"name": "Zivame",
+"stage": "Series A, 2012",
+"status": "",
+"tags": [
+"ConsumerTech"
+],
+"url": "https://kalaari.com/portfolio/zivame",
+"web": "",
+"why": ""
+},
+{
+"desc": "Zluri is a comprehensive SaaS Operations management platform that gains complete visibility into identities and access. It can automate governance and continuously manage identity risk across your enterprise from a single dashboard.",
+"founded": "2020",
+"founders": [
+{
+"name": "Ritish Reddy Puttaparthi",
+"role": "Co-Founder"
+},
+{
+"name": "Chaithanya Yambari",
+"role": "Co-Founder & CTO"
+},
+{
+"name": "Sethu Meenakshisundaram",
+"role": "Co-Founder & COO"
+}
+],
+"id": "zluri",
+"line": "Identity Security for Autonomous Enterprises",
+"name": "Zluri",
+"stage": "Seed, 2021",
+"status": "Active",
+"tags": [
+"Security",
+"AI/SaaS"
+],
+"url": "https://kalaari.com/portfolio/zluri",
+"web": "https://www.zluri.com/",
+"why": "Zluri offers the best solution for mid-market companies to manage their SaaS spends. In evaluating Zluri, we found this to be a large market opportunity having a well-defined problem with many companies actively looking for solutions. The founders — Chaitanya, Ritish & Sethu, had worked together…"
+},
+{
+"desc": "Zocket unifies brand intelligence, creative production, consumer research, and paid media into one AI-native platform — so enterprise teams ship faster and waste less.",
+"founded": "2021",
+"founders": [
+{
+"name": "Mukund Srivathsan",
+"role": "Co-founder & CTO"
+},
+{
+"name": "Karthik Venkateswaran",
+"role": "Co-founder & CEO"
+},
+{
+"name": "Nandha Kumar Ravi",
+"role": "Founder & COO"
+},
+{
+"name": "Sundar Natesan",
+"role": "Co-Founder & CMO"
+}
+],
+"id": "zocket",
+"line": "The AI-native operating system for enterprise brand marketing.",
+"name": "Zocket",
+"stage": "Seed, 2022",
+"status": "Active",
+"tags": [
+"MarketingTech",
+"AI/SaaS"
+],
+"url": "https://kalaari.com/portfolio/zocket",
+"web": "https://www.zocket.com/",
+"why": "Zocket helps businesses create digital ads in less than 30 seconds and grow digitally without any expertise. Their proprietary tech stack combines ~150 variables to generate the best copy, visual design and platform for a particular SMB based on parameters such as type of business, target audience…"
+}
+]

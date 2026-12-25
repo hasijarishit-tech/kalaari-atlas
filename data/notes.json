@@ -1,0 +1,32 @@
+{
+ "profiles": [
+  [
+   "LinkedIn",
+   "132K followers",
+   "https://www.linkedin.com/company/kalaari-capital/"
+  ],
+  [
+   "X",
+   "45.5K followers",
+   "https://x.com/Kalaari"
+  ],
+  [
+   "Instagram",
+   "5,394 followers",
+   "https://www.instagram.com/kalaaricapital/"
+  ],
+  [
+   "YouTube",
+   "488 videos",
+   "https://www.youtube.com/@KalaariCapitalAdvisors"
+  ]
+ ],
+ "profiles_as_of": "2026-12-25",
+ "company_notes": {
+  "zluri": {
+   "status": "Exited",
+   "note": "Acquired by Infotech (formerly Info-Tech Research Group), completed 14 October 2026. Kalaari's own page still says Active.",
+   "url": "https://indianstartupnews.com/news/global-it-advisory-firm-infotech-acquires-bengaluru-saas-startup-zluri-launches-cio-analytics-platform-12678131"
+  }
+ }
+}
