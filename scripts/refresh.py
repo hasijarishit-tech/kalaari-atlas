@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Refresh public Kalaari Capital data. Standard library only.
-  refresh.py          feeds only (hourly)
-  refresh.py --full   feeds + full crawl of kalaari.com (daily)
+  refresh.py          feeds, plus the full crawl if the last good one is over 23 hours old
+  refresh.py --full   feeds + full crawl of kalaari.com now
 Existing items are kept, new ones merged in. A source that fails leaves old data untouched."""
 import sys, re, json, html, time, os, datetime as dt, urllib.request, urllib.parse, email.utils as eu
 import concurrent.futures as cf
@@ -178,7 +178,11 @@ def site():
     return tot, 0
 
 def main():
-    full = '--full' in sys.argv; os.makedirs(ROOT, exist_ok=True); st = load('status', {'sources': {}}); st['sources'].pop('Newsletters and blog', None)
+    os.makedirs(ROOT, exist_ok=True); st = load('status', {'sources': {}}); st['sources'].pop('Newsletters and blog', None)
+    # Scheduled runs can be late or skipped, so go by the age of the last good crawl, not the clock.
+    last = st['sources'].get('kalaari.com', {}).get('ok', '')
+    full = '--full' in sys.argv or last < (NOW - dt.timedelta(hours=23)).strftime('%Y-%m-%dT%H:%MZ')
+    print('Full crawl' if full else 'Feeds only')
     jobs = [('Kalaari Podcast', podcast), ('Podcast guest spots', appearances), ('YouTube', youtube), ('Kalaari Perspective', lambda: substack('kalaari', 'The Kalaari Perspective')), ('DeepTech Dispatch', lambda: substack('kalaarideeptech', 'DeepTech Dispatch')), ('Medium', medium), ('News', lambda: news(full))] + ([('kalaari.com', site)] if full else [])
     ok = 0
     for n, f in jobs:
