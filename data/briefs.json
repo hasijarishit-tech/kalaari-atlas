@@ -1,0 +1,1524 @@
+[
+{
+"id": "cashfree",
+"match": "Cashfree",
+"from": "2026-12-14",
+"to": "2026-12-22",
+"facts": {
+"Company": "Cashfree Payments",
+"Price discussed": "About $300 million",
+"Interested": "Paytm, Razorpay",
+"Status": "Talks, per ET sources"
+},
+"what": "Paytm is again in talks to buy the payment gateway, at less than half its last private valuation. Razorpay has also shown interest.",
+"why": "Consolidation in payments: when growth money dries up, smaller players sell to bigger ones at a discount.",
+"src": []
+},
+{
+"id": "tbx",
+"match": "\\bTBX\\b|TransBnk",
+"from": "2026-12-10",
+"to": "2026-12-16",
+"facts": {
+"Company": "TBX (formerly TransBnk)",
+"Amount": "$30 million",
+"Led by": "Unbound",
+"Also in": "Bessemer, Arkam, Fundamentum, GMO Venture Partners"
+},
+"what": "TBX sells the plumbing that connects companies to their banks.",
+"why": "Fintech money is moving from consumer apps to infrastructure that businesses pay for.",
+"src": []
+},
+{
+"id": "baaz-b",
+"match": "\\bBaaz\\b",
+"from": "2026-11-10",
+"to": "2026-12-20",
+"facts": {
+"Company": "Baaz",
+"Amount": "$5 million, first close",
+"Round": "Series B",
+"Led by": "BIG Capital",
+"Also in": "Kalaari Capital, Aravind Sanka (Rapido co-founder)",
+"Based in": "Gurugram",
+"Raised before": "₹100 crore equity and ₹45 crore debt"
+},
+"what": "Baaz rents electric scooters to delivery riders and runs the battery-swapping stations they use. Entrackr’s reading of the filings splits this round as about ₹38 crore from BIG Capital and ₹8 crore from Kalaari. The money goes into more scooters, product work and a move beyond Delhi-NCR into Mumbai and Bengaluru.",
+"why": "Kalaari led its early round in 2022 and has now invested again, so this is a clean example of a seed investor protecting its stake. It is also a capital-heavy model: equity pays for growth, while debt and leasing pay for the vehicles.",
+"src": [
+[
+"Entrackr",
+"https://entrackr.com/snippets/mobility-infra-startup-baaz-raises-5-mn-in-series-b-led-by-big-capital-12859216"
+],
+[
+"Inc42",
+"https://inc42.com/buzz/baaz-bikes-raises-5-mn-to-expand-into-mumbai-bengaluru/"
+]
+]
+},
+{
+"id": "matters-ai",
+"match": "Matters\\.? ?AI",
+"from": "2026-11-15",
+"to": "2026-12-10",
+"facts": {
+"Company": "Matters.AI",
+"Amount": "₹115 crore (about $12 million)",
+"Round": "Pre-Series A",
+"Led by": "Tanglin Venture Partners",
+"Also in": "Kalaari Capital, Endiya Partners, IIFL Fintech Fund, Piper Serica, Foster Ventures, Tetration Ventures",
+"Valuation": "About ₹447 crore, Entrackr estimate",
+"Raised so far": "About ₹175 crore",
+"Based in": "Bengaluru"
+},
+"what": "Matters.AI, once called OptiQ.AI, finds and protects sensitive company data as AI tools and agents start moving it around. The money goes into research and a sales team in North America.",
+"why": "Kalaari and Endiya led the seed and both came back, with a new outside lead setting the price. That is the pattern a seed investor hopes for. The company calls it India’s largest pre-Series A in cybersecurity.",
+"src": [
+[
+"YourStory",
+"https://yourstory.com/2026/11/enterprise-data-security-startup-matters-ai-raises-rs-115-cr-pre-series-a-round"
+],
+[
+"Entrackr",
+"https://entrackr.com/exclusive/exclusive-mattersai-to-raise-rs-110-cr-in-pre-series-a-led-by-tanglin-ventures-12833226"
+]
+]
+},
+{
+"id": "eloelo-c",
+"match": "\\bElo ?Elo\\b",
+"from": "2026-10-25",
+"to": "2026-12-31",
+"facts": {
+"Company": "EloElo Group (Story TV)",
+"Amount": "$80 million",
+"Round": "Series C",
+"Led by": "Hornbill Capital and NBCUniversal",
+"Also in": "Kalaari Capital, Play Ventures, MIT Investment Management and others",
+"Valuation": "About $490 million, up 4.4 times (Entrackr estimate)",
+"Raised so far": "About $130 million",
+"Founder stake": "16.07%"
+},
+"what": "EloElo began in live social entertainment and now runs Story TV, an app of very short serial dramas. It will spend on shows in more Indian languages, launches abroad and AI production tools.",
+"why": "This is one of the largest recent mark-ups in Kalaari’s portfolio, and a Hollywood studio co-led it. The founder’s 16% after a Series C is a useful real number for talking about dilution.",
+"src": [
+[
+"Entrackr on the stake",
+"https://entrackr.com/decoding/decoding-eloelo-founder-retains-1607-stake-as-valuation-jumps-44x-to-490-mn-in-series-c-12906081"
+],
+[
+"YourStory",
+"https://yourstory.com/2026/11/eloelo-group-raises-80-million-series-c-led-by-hornbill-capital-nbcuniversal"
+]
+]
+},
+{
+"id": "bluestone-old",
+"match": "BlueStone Files Draft Papers For IPO",
+"from": "2026-12-20",
+"to": "2026-12-31",
+"facts": {
+"Company": "BlueStone",
+"Status": "Listed since August 2025"
+},
+"what": "Treat this headline as old news. It matches the draft BlueStone filed in December 2024. The company went public in August 2025 at ₹517 a share and opened about 1.6% lower. No new filing turned up in a search on 28 December 2026.",
+"why": "BlueStone is one of Kalaari’s public-market exits. The final issue was smaller than the draft: ₹820 crore of new shares against ₹1,000 crore planned.",
+"src": [
+[
+"Business Standard",
+"https://www.business-standard.com/amp/markets/news/bluestone-jewellery-ipo-makes-poor-debut-shares-list-at-1-discount-125081900226_1.html"
+]
+]
+},
+{
+"id": "bluestone-steadview",
+"match": "Steadview.*BlueStone",
+"from": "2026-12-20",
+"to": "2026-12-31",
+"facts": {
+"Company": "BlueStone",
+"Amount": "₹139 crore",
+"Seller": "Steadview Capital",
+"Type": "Block deal"
+},
+"what": "Steadview Capital sold ₹139 crore of BlueStone shares in one block trade.",
+"why": "Late-stage backers often leave in blocks after the listing, not on listing day. BlueStone is a Kalaari company, so its share register is worth following.",
+"src": []
+},
+{
+"id": "rdi-23",
+"match": "(RDI|23 deep-?tech|1,214)",
+"from": "2026-12-20",
+"to": "2026-12-31",
+"facts": {
+"Amount": "₹1,214 crore",
+"Projects": "23, second batch",
+"Asked for": "₹1,895 crore",
+"Largest awards": "₹250 crore each to Sarvam AI’s parent Axonwise and to Lohum",
+"Run by": "Technology Development Board"
+},
+"what": "The government’s Research, Development and Innovation Fund picked 23 deeptech projects in robotics, AI, quantum, batteries, medical devices and critical minerals. Ten are from Bengaluru, including SigTuple and Exotel. An extra ₹3,000 crore was added to the board’s pool on 18 December.",
+"why": "The state is now a direct deeptech funder as well as a backer of venture funds. Kalaari was named among the funds in the scheme’s first group in October, so this money shapes its own deeptech plan.",
+"src": [
+[
+"Inc42",
+"https://inc42.com/buzz/centre-commits-%E2%82%B91214-cr-to-23-deeptech-companies-under-rdi-scheme/"
+],
+[
+"Angel One",
+"https://www.angelone.in/news/economy/rdi-fund-approves-1-214-crore-for-23-projects-including-sarvam-ai"
+]
+]
+},
+{
+"id": "mettle",
+"match": "Mettle|Three former Sequoia investors",
+"from": "2026-12-14",
+"to": "2026-12-22",
+"facts": {
+"Firm": "Mettle Capital",
+"Fund": "$335 million, first fund",
+"Founders": "Ashish Agrawal, Ishaan Mittal, Tejeshwi Sharma",
+"Cheques": "$5 million to $30 million",
+"Portfolio": "About 20 companies",
+"Stage": "Seed to Series B"
+},
+"what": "Three managing directors left Peak XV in February and closed their own fund by December. They plan to lead rounds in AI, consumer, fintech and deeptech. They say about 80% of the pitches they now see involve AI.",
+"why": "ET ranks it the second-largest first fund by Indian partners, after A91, which also came out of Sequoia India. It shows that investors back people with a record, not only brands. Twenty bets from $335 million is a concentrated fund.",
+"src": [
+[
+"Inc42",
+"https://inc42.com/buzz/ex-peak-xv-mds-mettle-capital-launches-335-mn-maiden-fund/"
+],
+[
+"YourStory",
+"https://yourstory.com/2026/12/former-peak-xv-trio-launch-mettle-capital-with-335m-fund"
+]
+]
+},
+{
+"id": "blume-v",
+"match": "Blume .*(clos|fifth|Fund V|5th)",
+"from": "2026-12-16",
+"to": "2026-12-23",
+"facts": {
+"Firm": "Blume Ventures",
+"Fund": "₹2,400 crore ($260 million), fifth fund",
+"From the RDI Fund": "About $35 million",
+"Cheques": "$2 million to $6 million",
+"Portfolio": "30 to 35 startups",
+"Total managed": "About $900 million"
+},
+"what": "Blume first closed this fund at $175 million in October 2025. It kept the final close open until the government’s RDI Fund confirmed its share in October 2026. Co-founder Karthik Reddy said the fund might have been smaller without it.",
+"why": "The government is now an anchor investor in private venture funds. That helps firms with a deeptech plan, and Blume and Kalaari are both in that group.",
+"src": [
+[
+"Entrackr",
+"https://entrackr.com/snippets/blume-ventures-closes-fifth-fund-at-260-mn-12920601"
+],
+[
+"YourStory",
+"https://yourstory.com/2026/12/blume-ventures-closes-fund-v-at-rs-2400-crore"
+]
+]
+},
+{
+"id": "unbound",
+"match": "Unbound",
+"from": "2026-12-05",
+"to": "2026-12-23",
+"facts": {
+"Firm": "Unbound",
+"Fund": "$200 million, third fund",
+"Founder": "Shravin Bharti Mittal",
+"India share": "About half",
+"Total managed": "Over $1 billion",
+"Based in": "Abu Dhabi"
+},
+"what": "Unbound took outside institutional money for the first time, including sovereign funds from Singapore and the UAE. It has narrowed from four regions to two, India and the US. It also led TBX’s $30 million round this month.",
+"why": "It is aiming at the growth-stage gap left as global investors pull back from India. Family money turning into an institutional fund is a trend to name.",
+"src": []
+},
+{
+"id": "premji-fund",
+"match": "Premji.*(\\$?1\\.5|US bets)|1\\.5 (bn|billion).*Premji",
+"from": "2026-12-01",
+"to": "2026-12-08",
+"facts": {
+"Firm": "Premji Invest",
+"Fund": "$1.5 billion, fifth fund",
+"From": "Azim Premji’s endowment",
+"Pace": "Up to $600 million a year",
+"Portfolio": "About 25 companies"
+},
+"what": "The new fund backs AI, chips, hardware and robotics, across early, growth and public companies. The Times of India describes it as money for US bets.",
+"why": "One backer and no fundraising means Premji Invest can hold for longer than a normal ten-year fund. Compare that with any firm that must return money to outside investors.",
+"src": []
+},
+{
+"id": "premji-ceo",
+"match": "Kurien|Vadapally|Premji Invest (looks|CFO|gears)",
+"from": "2026-12-07",
+"to": "2026-12-16",
+"facts": {
+"Firm": "Premji Invest",
+"Leaving": "TK Kurien, chief executive for a decade",
+"Taking over": "Ravi Kiran Vadapally, now finance chief",
+"From": "April 2027"
+},
+"what": "Kurien is retiring after ten years. Vadapally wants to move beyond equities into areas such as infrastructure, and has set aside ₹1,000 crore for deeptech.",
+"why": "Leadership change at one of India’s largest pools of domestic capital affects who leads late-stage rounds. The new chief is a finance insider, which suggests continuity in how money is managed.",
+"src": []
+},
+{
+"id": "triton",
+"match": "Triton",
+"from": "2026-12-20",
+"to": "2026-12-26",
+"facts": {
+"Firm": "Triton Investment Advisors",
+"Fund": "₹275 crore, second fund",
+"Target": "₹240 crore",
+"Cheques": "₹15 crore to ₹25 crore",
+"Portfolio": "10 to 15 companies",
+"Stage": "Pre-Series A and Series A"
+},
+"what": "Triton backs business-to-business technology companies that already have revenue. SIDBI joined as its first institutional investor. The first close was ₹120 crore in February 2025.",
+"why": "It took four closings to finish. Small funds can beat their target, but it takes far longer than for a known name.",
+"src": []
+},
+{
+"id": "artha",
+"match": "Artha",
+"from": "2026-12-15",
+"to": "2026-12-22",
+"facts": {
+"Firm": "Artha Venture Fund II",
+"Fund": "₹619 crore",
+"Target": "₹500 crore",
+"Money from": "About 80% family offices",
+"Plan": "60% deeptech, space, chips and applied AI"
+},
+"what": "Artha’s second early-stage fund closed 24% above target. Nearly 70% of the money came from people who had backed its earlier funds. SIDBI also invested.",
+"why": "Repeat backers are the best test of a small fund manager. Family offices now carry much of India’s seed funding.",
+"src": []
+},
+{
+"id": "longshot",
+"match": "Longshot|Roman Saini",
+"from": "2026-12-20",
+"to": "2026-12-28",
+"facts": {
+"Firm": "Longshot Capital",
+"Fund": "₹700 crore target, about ₹300 crore committed",
+"Founders": "Roman Saini, Sumit Jain",
+"Adviser": "Gaurav Munjal",
+"First close": "Expected January 2027"
+},
+"what": "Unacademy co-founder Roman Saini and former executive Sumit Jain are starting a fund for AI and deeptech. Gaurav Munjal joins as an adviser.",
+"why": "Founders becoming fund managers is now common in India. Their edge is access to other founders. The open question is whether that turns into returns.",
+"src": []
+},
+{
+"id": "sauce-iv",
+"match": "Sauce VC Closes",
+"from": "2026-12-05",
+"to": "2026-12-10",
+"facts": {
+"Firm": "Sauce VC",
+"Fund": "₹660 crore, fourth seed fund"
+},
+"what": "The consumer-brand specialist closed its fourth seed fund.",
+"why": "Funds that stick to one sector can still raise in a slow year. Sauce also joined KleeNest’s round this month.",
+"src": []
+},
+{
+"id": "mela",
+"match": "Mela Ventures",
+"from": "2026-12-06",
+"to": "2026-12-12",
+"facts": {
+"Firm": "Mela Ventures",
+"Fund": "₹440 crore first close, ₹1,000 crore target",
+"Founders": "Krishnakumar Natarajan, Parthasarathy NS (Mindtree)"
+},
+"what": "The Mindtree founders’ firm backs deeptech and enterprise technology. The target is nearly three times its first fund.",
+"why": "Another fund built on Indian money and a deeptech plan.",
+"src": []
+},
+{
+"id": "bluegreen",
+"match": "BlueGreen",
+"from": "2026-12-20",
+"to": "2026-12-26",
+"facts": {
+"Firm": "BlueGreen Ventures",
+"Fund": "BGV Fund I, first close",
+"First deal": "Battery Smart",
+"Partners": "Anup Jain, Rajeev Suri"
+},
+"what": "Two former Orios partners made their new fund’s first investment in Battery Smart, a company they first backed at seed in 2020. They say that earlier deal earned over 190% a year by 2024.",
+"why": "Backing a known winner just before its IPO is lower risk but also lower upside. The 190% is the firm’s own figure and mostly reflects paper value at that date.",
+"src": []
+},
+{
+"id": "oyo",
+"match": "\\bOYO\\b|\\bPRISM\\b|Oravel",
+"from": "2026-12-08",
+"to": "2026-12-31",
+"facts": {
+"Company": "PRISM (OYO)",
+"Raised": "₹3,350 crore, all new shares",
+"Issue price": "₹13",
+"Listing day": "Opened at ₹13.50, up 3.85%",
+"Valuation": "About ₹22,957 crore at the issue price",
+"Debt": "At least ₹2,500 crore to be repaid"
+},
+"what": "OYO listed on 18 December, on its third attempt. The issue was about half the ₹6,650 crore it proposed in June. Four days later it told lenders it would repay ₹2,500 crore to ₹3,350 crore of an $830 million loan.",
+"why": "ET puts the listing value nearly 75% below the 2019 peak. Lightspeed and Peak XV had already made large gains by selling to founder Ritesh Agarwal in 2019, while SoftBank stayed in and faces a loss. When you sell can matter more than what you buy.",
+"src": [
+[
+"Inc42",
+"https://inc42.com/buzz/oyo-parent-prism-sets-%E2%82%B912-13-ipo-price-band-eyes-%E2%82%B923000-cr-valuation/"
+],
+[
+"Listing day",
+"https://www.timesofstartupindia.com/post/oyo-prism-ipo-listing-share-price-rs-13-50-premium"
+]
+]
+},
+{
+"id": "atomberg",
+"match": "Atomberg(?! Innovation|’s B2B|\\'s B2B)",
+"from": "2026-12-05",
+"to": "2026-12-24",
+"facts": {
+"Company": "Atomberg",
+"Raised": "₹1,330 crore, of which ₹905 crore went to sellers",
+"Issue price": "₹127",
+"Listing day": "Opened at ₹166, up 31%",
+"Demand": "132 times the shares on offer",
+"Biggest seller": "A91 Partners, ₹442 crore at 14 times cost"
+},
+"what": "The maker of energy-saving fans listed on 18 December. A91 paid about ₹9 a share on average. It had already sold ₹445 crore before the IPO, and still held about 21% at that point.",
+"why": "A clean hardware success, and a model of selling in steps: some before the IPO, some in it, and the rest held.",
+"src": [
+[
+"Inc42 on returns",
+"https://inc42.com/buzz/atomberg-ipo-investors-mint-big-returns-a91-partners-pockets-₹442-cr/"
+],
+[
+"Inc42 on listing",
+"https://inc42.com/buzz/atomberg-lists-at-31-premium-over-ipo-price-on-nse/"
+],
+[
+"Entrackr",
+"https://entrackr.com/news-analysis/a91-partners-to-make-14x-returns-as-atomberg-investors-line-up-rs-905-cr-ipo-sell-off-12876639"
+]
+]
+},
+{
+"id": "atomberg-inno",
+"match": "Atomberg( Innovation|.s B2B)",
+"from": "2026-12-20",
+"to": "2026-12-28",
+"facts": {
+"Company": "Atomberg Innovation",
+"Amount": "₹82 crore",
+"Round": "Series A",
+"Led by": "Mirae Asset, Jungle Ventures",
+"Also in": "Aar EM Ventures, Inflexor Ventures"
+},
+"what": "This is the motor and electronics arm of Atomberg, which sells to other manufacturers. The deal closed on 10 December, a day before the parent’s IPO opened. The parent held 76.5% before the round.",
+"why": "A listed parent funding a riskier unit with outside money keeps losses off its own story.",
+"src": []
+},
+{
+"id": "acko",
+"match": "\\bAcko\\b",
+"from": "2026-12-18",
+"to": "2026-12-31",
+"facts": {
+"Company": "Acko",
+"Raising": "₹1,250 crore new shares, ₹2,700 to ₹3,000 crore in all",
+"Valuation sought": "₹15,000 to ₹20,000 crore, per ET",
+"Selling": "Lightspeed, Intact Ventures, Amazon, Munich Re Ventures, founder Varun Dua",
+"Based in": "Bengaluru"
+},
+"what": "The online insurer filed for an IPO. Health cover now brings in more than half its premiums, as motor insurance shrinks in share. It also disclosed a claim by Coverfox, which its founder once co-founded, and questions from the insurance regulator over spending limits.",
+"why": "Read the risk section, not just the size. A founder’s old company and a regulator query can both slow a listing.",
+"src": []
+},
+{
+"id": "razorpay",
+"match": "Razorpay(?!.*Cashfree)",
+"from": "2026-12-01",
+"to": "2026-12-31",
+"facts": {
+"Company": "Razorpay",
+"Raising": "Up to ₹2,700 crore in new shares",
+"Selling": "30.64 crore shares, led by Tiger Global, Ribbit Capital and Z47",
+"Total size": "₹5,000 to ₹6,000 crore, per reports",
+"Before the IPO": "Up to ₹540 crore may be placed early"
+},
+"what": "The payments company filed updated papers after SEBI’s approval in November. It will spend ₹530 crore on cloud and ₹440 crore on AI and other tools. The papers also show it wrote off about ₹645 crore on Ezetap, bought less than two years earlier.",
+"why": "One of the biggest listings expected in 2027, with early backers finally selling. The Ezetap write-down is a ready example of an acquisition that did not work.",
+"src": [
+[
+"Business Today",
+"https://www.businesstoday.in/markets/ipo-corner/story/razorpay-ipo-updated-drhp-sebi-fresh-issue-ofs-570936-2026-12-03"
+],
+[
+"YourStory",
+"https://yourstory.com/2026/12/razorpay-updated-drhp-to-raise-rs-2700-cr-fresh-issue"
+]
+]
+},
+{
+"id": "battery-smart",
+"match": "Battery Smart(?!.*BlueGreen)|Battery Smart files",
+"from": "2026-12-17",
+"to": "2026-12-31",
+"facts": {
+"Company": "Battery Smart",
+"Raising": "₹1,650 crore, of which ₹1,500 crore is new shares",
+"Selling": "Founders, Tiger Global, Acacia Inclusion",
+"Before the IPO": "Up to ₹300 crore may be placed early"
+},
+"what": "The battery-swapping network for electric rickshaws and scooters filed for an IPO. The money is for batteries and debt.",
+"why": "Over 90% new money means the IPO funds growth more than exits. It is the test case for Kalaari’s Baaz and other battery-swapping models.",
+"src": []
+},
+{
+"id": "scripbox",
+"match": "Scripbox",
+"from": "2026-12-20",
+"to": "2026-12-28",
+"facts": {
+"Company": "Scripbox",
+"Filed": "22 December, confidentially",
+"Founded": "2012",
+"Based in": "Bengaluru"
+},
+"what": "The Accel-backed wealth manager filed IPO papers through the confidential route, so size and sellers are not public yet.",
+"why": "The confidential route lets a company test SEBI’s questions before showing its numbers to rivals.",
+"src": []
+},
+{
+"id": "navi-ipo",
+"match": "Navi\\b.*(DRHP|IPO.*3,000|profitable)|Sachin Bansal-led Navi files",
+"from": "2026-12-09",
+"to": "2026-12-16",
+"facts": {
+"Company": "Navi",
+"Raising": "₹3,000 crore",
+"Half-year profit": "₹131 crore, against a ₹269 crore loss",
+"Half-year revenue": "₹2,533 crore, more than double"
+},
+"what": "Sachin Bansal’s lending and payments company filed draft IPO papers days after closing its latest private money.",
+"why": "Private money first, filing next: the $100 million from Elevation and Prosus set a fresh price just before the IPO.",
+"src": []
+},
+{
+"id": "navi-round",
+"match": "\\bNavi\\b",
+"from": "2026-12-07",
+"to": "2026-12-10",
+"facts": {
+"Company": "Navi",
+"Amount": "$100 million",
+"Investors": "Elevation Capital, Prosus",
+"Raised this year": "$200 million from institutions",
+"Earlier price": "About $1.3 billion when Prosus invested"
+},
+"what": "Elevation joined and Prosus added more, less than four months after Prosus’s first $100 million.",
+"why": "Navi was mostly funded by its founder for years. Taking institutions on just before listing brings outside price-setters and governance.",
+"src": []
+},
+{
+"id": "honasa",
+"match": "Honasa",
+"from": "2026-12-15",
+"to": "2026-12-19",
+"facts": {
+"Company": "Honasa Consumer (Mamaearth)",
+"Amount": "₹1,636 crore",
+"Sellers": "Peak XV, Sequoia Capital Global Growth",
+"Stake sold": "9.8%",
+"Price": "₹512.06 a share",
+"Largest buyer": "Motilal Oswal Mutual Fund"
+},
+"what": "Peak XV and a Sequoia growth fund sold in one block. Indian and global funds bought.",
+"why": "Domestic mutual funds are now the buyers that let venture firms leave. That is a big change from ten years ago.",
+"src": []
+},
+{
+"id": "groww-meesho",
+"match": "(Peak XV|Elevation|Block deals).*(Groww|Meesho)",
+"from": "2026-12-08",
+"to": "2026-12-12",
+"facts": {
+"Sold": "Groww, ₹2,313 crore; Meesho, ₹1,866 crore",
+"Sellers": "Peak XV (both), Elevation Capital (Meesho)",
+"Type": "Bulk and block deals"
+},
+"what": "Peak XV sold Groww shares worth ₹2,313 crore. Peak XV and Elevation together sold ₹1,866 crore of Meesho.",
+"why": "VCCircle puts Peak XV’s 2026 exits above $1.2 billion. Selling after lock-ins end is how paper gains reach a fund’s own investors.",
+"src": []
+},
+{
+"id": "paytm-elev",
+"match": "(Elevation|SAIF).*Paytm|Paytm.*(Elevation|SAIF)",
+"from": "2026-12-08",
+"to": "2026-12-12",
+"facts": {
+"Company": "Paytm",
+"Amount": "About ₹2,000 crore",
+"Seller": "Elevation Capital (formerly SAIF Partners)",
+"Stake sold": "1.82%"
+},
+"what": "This is Elevation’s third Paytm sale of 2026.",
+"why": "An 18-year holding, sold in pieces. Compare it with anyone who tells you venture funds exit in five to seven years.",
+"src": [
+[
+"Entrackr",
+"https://entrackr.com/news/elevation-capital-sells-rs-2000-cr-stake-in-paytm-through-block-deal-12882767"
+]
+]
+},
+{
+"id": "swiggy-accel",
+"match": "Accel.*Swiggy",
+"from": "2026-12-01",
+"to": "2026-12-05",
+"facts": {
+"Company": "Swiggy",
+"Seller": "Accel",
+"Sold": "70 lakh shares",
+"Stake left": "2.23%"
+},
+"what": "Accel cut its combined Swiggy stake again.",
+"why": "Accel led Swiggy’s first institutional round, so what remains is mostly gain.",
+"src": []
+},
+{
+"id": "blackbuck",
+"match": "BlackBuck|decade-old bet",
+"from": "2026-12-09",
+"to": "2026-12-12",
+"facts": {
+"Company": "BlackBuck",
+"Seller": "Accel",
+"Amount": "₹136 crore",
+"Type": "Block deal"
+},
+"what": "Accel trimmed its stake in the listed trucking platform.",
+"why": "Another steady sell-down of a holding about ten years old.",
+"src": []
+},
+{
+"id": "zetwerk-kae",
+"match": "Kae Capital",
+"from": "2026-12-01",
+"to": "2026-12-06",
+"facts": {
+"Company": "Zetwerk",
+"Seller": "Kae Capital",
+"Amount": "₹250 crore",
+"Stake sold": "0.78%"
+},
+"what": "Kae sold a small part of its Zetwerk holding. VCCircle reports that this one bet is returning nearly five times Kae’s entire second fund.",
+"why": "The best current example of a “fund returner” at seed stage.",
+"src": []
+},
+{
+"id": "fibe",
+"match": "\\bFibe\\b",
+"from": "2026-12-05",
+"to": "2026-12-19",
+"facts": {
+"Company": "Fibe",
+"From anchor investors": "₹424 crore",
+"Investor sale": "₹668 crore",
+"Chiratae’s return": "9.8 times",
+"Listing day": "Weak open, then closed 8.4% above the issue price"
+},
+"what": "The consumer lender went public in December. Chiratae, Eight Roads and Piramal were among the sellers.",
+"why": "Lending companies can produce near 10 times returns for early backers even when the listing itself is quiet.",
+"src": []
+},
+{
+"id": "travelstack",
+"match": "Travelstack",
+"from": "2026-11-30",
+"to": "2026-12-14",
+"facts": {
+"Company": "Travelstack",
+"Accel’s sale": "₹96 crore",
+"Best return": "44.1 times, for angel Anupam Mittal"
+},
+"what": "The travel company went public with Accel and angel investor Anupam Mittal among the sellers.",
+"why": "Angels take the most risk at the lowest price, so their multiples are highest and their rupee amounts are often smaller.",
+"src": []
+},
+{
+"id": "nazara",
+"match": "Nazara",
+"from": "2026-12-20",
+"to": "2026-12-26",
+"facts": {
+"Company": "Nazara Technologies",
+"Seller": "Founder Nitish Mittersain",
+"Amount": "About ₹350 crore",
+"Stake sold": "2.42%"
+},
+"what": "Mittersain left the board on 18 December after 27 years, then sold shares at ₹375 each.",
+"why": "A founder’s full handover at a listed company, including both the job and part of the stake.",
+"src": []
+},
+{
+"id": "traya",
+"match": "Traya(?!.*(Hocco|Yu Foods))",
+"from": "2026-12-20",
+"to": "2026-12-28",
+"facts": {
+"Company": "Traya",
+"Amount": "₹500 crore (about $54 million)",
+"Round": "Series C",
+"Investor": "Verlinvest, alone",
+"Split": "30% new money, 70% bought from existing holders",
+"Valuation": "₹3,000 to ₹3,200 crore",
+"Founders": "Saloni Anand, Altaf Saiyed, 2019",
+"Based in": "Mumbai"
+},
+"what": "Traya sells personalised hair-loss treatment that mixes dermatology, nutrition and Ayurveda. It runs 42 centres and will add more, build a research facility and go abroad.",
+"why": "Most of this “raise” went to earlier shareholders, not the company. Always ask for the split before quoting a round’s size.",
+"src": []
+},
+{
+"id": "hocco",
+"match": "^(?!.*(Funding Wrap|Digest)).*Hocco",
+"from": "2026-12-20",
+"to": "2026-12-28",
+"facts": {
+"Company": "Hocco",
+"Amount": "₹460 crore (about $49.5 million)",
+"Investor": "Sofina",
+"Split": "₹290 crore new money, ₹170 crore secondary",
+"Valuation": "₹4,000 to ₹4,500 crore, per ET sources, up from ₹2,500 crore",
+"Founder": "Ankit Chona, 2023",
+"Based in": "Ahmedabad"
+},
+"what": "The ice cream maker will add factories, cold storage and new cities. The same family sold its earlier brand, Havmor, to Lotte for ₹1,020 crore in 2017.",
+"why": "Investors paid up for a family that had already built and sold one ice cream company. In consumer brands, distribution skill can be worth more than a new idea.",
+"src": []
+},
+{
+"id": "bounce",
+"match": "\\bBounce\\b",
+"from": "2026-12-20",
+"to": "2026-12-28",
+"facts": {
+"Company": "Bounce",
+"Amount": "$27 million (about ₹240 crore)",
+"Led by": "Sofina",
+"Also in": "Eicher Motors, Razor Capital, Accel, B Capital",
+"Based in": "Bengaluru"
+},
+"what": "Bounce makes electric scooters and rents them to delivery riders. It plans to grow from 15,000 scooters to 1 lakh in two years. Eicher, which owns Royal Enfield, will also help with manufacturing and supply.",
+"why": "A direct rival to Kalaari’s Baaz, with five times the money. Bounce has changed its model more than once, so it is also a good pivot story.",
+"src": []
+},
+{
+"id": "zouk",
+"match": "\\bZouk\\b",
+"from": "2026-12-20",
+"to": "2026-12-28",
+"facts": {
+"Company": "Zouk",
+"Amount": "₹135 crore announced; ₹75 crore of it from Tata Capital",
+"Round": "Series C",
+"Led by": "Tata Capital Growth Fund",
+"Also in": "Stellaris, Aavishkaar Capital, Sharrp Ventures, OZiva’s founders",
+"Valuation": "About ₹805 crore, Entrackr estimate, up from ₹610 crore"
+},
+"what": "The bags and accessories brand will open more shops. This comes within six months of a ₹60 crore round.",
+"why": "Watch how one round appears as two numbers: filings showed ₹75 crore first, and the full round came out later.",
+"src": []
+},
+{
+"id": "bergner",
+"match": "Bergner(?!.*(raise big|lead as))",
+"from": "2026-12-20",
+"to": "2026-12-28",
+"facts": {
+"Company": "Bergner India",
+"Amount": "₹250 crore ($27 million)",
+"Investor": "A91 Partners, for 24.68%",
+"Split": "₹110 crore new money, ₹140 crore bought from holders",
+"Valuation": "About ₹1,013 crore",
+"Family stake after": "26.36%"
+},
+"what": "The cookware maker took institutional money for the first time. It will add factories, products and shops in smaller cities.",
+"why": "Buying about a quarter of an established family business looks closer to private equity than to venture.",
+"src": []
+},
+{
+"id": "metafin",
+"match": "Metafin",
+"from": "2026-12-20",
+"to": "2026-12-28",
+"facts": {
+"Company": "Metafin",
+"Amount": "₹150 crore",
+"Round": "Series B",
+"Led by": "Lightrock",
+"Founders": "Sandeep Chopra, Aditya Shah, 2018"
+},
+"what": "Metafin lends to rural homes and small firms that switch from diesel to solar. It reports over 11,000 projects in 11 states and says it has been profitable since 2024.",
+"why": "Climate investing that works because it is really a lending business with a clear repayment source.",
+"src": []
+},
+{
+"id": "unmannd",
+"match": "UNMANND",
+"from": "2026-12-14",
+"to": "2026-12-31",
+"facts": {
+"Company": "Unmannd",
+"Amount": "$5 million",
+"Round": "Seed",
+"Led by": "Accel and Speciale Invest",
+"Raised so far": "About $7 million",
+"Founders": "Yeshwanth Reddy, Hemaditya Prasad, 2025",
+"Based in": "Bengaluru"
+},
+"what": "Unmannd builds drones that hunt other drones, plus heavy-lift drones. Its Fury interceptor is at proof-of-concept stage and heading for first deployments.",
+"why": "Entrackr put the step-up at six times in about 15 months. Defence is the hottest deeptech niche, but the buyer is mostly one customer: the government.",
+"src": []
+},
+{
+"id": "astrm",
+"match": "ASTRM",
+"from": "2026-12-13",
+"to": "2026-12-20",
+"facts": {
+"Company": "ASTRM Intelligence Labs",
+"Amount": "$8.3 million",
+"Led by": "Elevation Capital",
+"Also in": "Meraki Labs",
+"Founders": "Uddeshya Upadhyay, Shivam Nitin Kajale, 2025"
+},
+"what": "ASTRM writes the software that lets drones, radars and other military systems from different makers work together.",
+"why": "A software layer across hardware brands can scale better than any single drone maker.",
+"src": []
+},
+{
+"id": "vyomic",
+"match": "VyomIC",
+"from": "2026-12-14",
+"to": "2026-12-20",
+"facts": {
+"Company": "VyomIC",
+"Amount": "$11.5 million",
+"Led by": "Rainmatter",
+"Also in": "Speciale Invest, BYT Capital, DeVC, GVFL",
+"Raised so far": "$14.5 million",
+"Founders": "Lokesh Kabdal, Anurag Patil, Vibhor Jain, 2023"
+},
+"what": "VyomIC is building low-orbit satellites for navigation that does not rely on GPS. It claims much stronger signals that are harder to jam.",
+"why": "A “sovereign technology” bet: the pitch rests on national need as much as on market size.",
+"src": []
+},
+{
+"id": "nabh",
+"match": "Nabhdrishti",
+"from": "2026-12-13",
+"to": "2026-12-18",
+"facts": {
+"Company": "Nabhdrishti Aerospace",
+"Amount": "₹77 crore",
+"Led by": "35North Ventures",
+"Also in": "Ronnie Screwvala (₹20 crore), Navam Capital, Accel, IIMA Ventures",
+"Based in": "Bengaluru"
+},
+"what": "The company makes its own jet engines and will build an 85,000 sq ft plant and test site.",
+"why": "Hardware like this needs patient money. Ask what milestone each round is meant to reach.",
+"src": []
+},
+{
+"id": "oolka",
+"match": "Oolka",
+"from": "2026-12-09",
+"to": "2026-12-24",
+"facts": {
+"Company": "Oolka",
+"Amount": "$45 million",
+"Round": "Series B",
+"Led by": "Bessemer",
+"Also in": "Prosus, Accel, Lightspeed, Z47",
+"Founder": "Utkrishta Kumar, 2024",
+"Based in": "Bengaluru"
+},
+"what": "Oolka is building an AI assistant that manages a person’s loans and money.",
+"why": "A Series B within about two years of starting, with five known firms on the list, shows how fast AI rounds move.",
+"src": []
+},
+{
+"id": "slice",
+"match": "\\bslice\\b",
+"from": "2026-12-07",
+"to": "2026-12-12",
+"facts": {
+"Company": "slice Small Finance Bank",
+"Amount": "$100 million in two parts",
+"Led by": "Goodwater Capital, Neo Group",
+"Valuation": "$570 million after the money, up about 25% since September"
+},
+"what": "The card startup that became a bank closed the second part of its round.",
+"why": "It merged with a small bank to get a licence. In Indian fintech, the licence is often the real moat.",
+"src": []
+},
+{
+"id": "skillmatics",
+"match": "Skillmatics|educational toys",
+"from": "2026-12-12",
+"to": "2026-12-18",
+"facts": {
+"Company": "Skillmatics",
+"Amount": "₹600 crore (about $65 million)",
+"Led by": "Premji Invest",
+"Also in": "Asiana Fund, Sofina",
+"Split": "New money plus share sales; split not disclosed",
+"Based in": "Mumbai"
+},
+"what": "The educational toy and game maker sells largely outside India. A September report put the price under discussion near $420 million, with Peak XV among possible sellers.",
+"why": "An Indian consumer brand built for export, and another late round that doubles as an exit for early backers.",
+"src": [
+[
+"YourStory",
+"https://yourstory.com/2026/12/toys-games-brand-skillmatics-raises-rs-600-cr-funding-premji-invest"
+],
+[
+"Entrepreneur India",
+"https://india.entrepreneur.com/business-news/skillmatics-in-talks-to-raise-usd-75-mn"
+]
+]
+},
+{
+"id": "prozo",
+"match": "Prozo(?!.*lead as)",
+"from": "2026-12-16",
+"to": "2026-12-21",
+"facts": {
+"Company": "Prozo",
+"Amount": "₹330 crore (about $35.7 million)",
+"Round": "Series C",
+"Led by": "L Catterton",
+"Also in": "Oister Global",
+"Founder": "Ashvini Jakhar"
+},
+"what": "Prozo runs more than 70 warehouses and ships orders for consumer brands.",
+"why": "A consumer-brand investor is buying the supplier to all the brands, instead of picking one.",
+"src": []
+},
+{
+"id": "country-delight",
+"match": "Country Delight",
+"from": "2026-12-13",
+"to": "2026-12-24",
+"facts": {
+"Company": "Country Delight",
+"Amount": "About $25 million",
+"Round": "Series E",
+"Investor": "Temasek",
+"Valuation": "About $778 million, flat",
+"Founders’ stake": "Below 15%"
+},
+"what": "The milk and groceries subscription company raised from an existing backer at the same price as before.",
+"why": "A flat round from an insider keeps a company funded without a public markdown. The founders’ stake shows the cost of many rounds.",
+"src": []
+},
+{
+"id": "solara",
+"match": "Solara",
+"from": "2026-12-13",
+"to": "2026-12-18",
+"facts": {
+"Company": "Solara",
+"Amount": "$27 million (₹250 crore)",
+"Investor": "Faering Capital",
+"Round": "First institutional round",
+"Based in": "Hyderabad"
+},
+"what": "The kitchen-appliance brand will add categories and move beyond South India, where it is in 1,000 shops.",
+"why": "Like Bergner, it took outside money late and from private equity, after building a real business.",
+"src": []
+},
+{
+"id": "sugarfit",
+"match": "Sugar\\.?fit",
+"from": "2026-12-17",
+"to": "2026-12-20",
+"facts": {
+"Company": "Sugar.fit",
+"Amount": "$17 million",
+"Round": "Series B",
+"Led by": "Bertelsmann India Investments",
+"Also in": "B Capital, Tanglin, Cult.fit"
+},
+"what": "Sugar.fit treats diabetes and obesity, and will open more clinics.",
+"why": "Its largest investor is Cult.fit, a Kalaari company, so Kalaari has an indirect interest.",
+"src": []
+},
+{
+"id": "flash",
+"match": "Flash (AI )?(To|shuts)|Flash,|startup Flash",
+"from": "2026-12-17",
+"to": "2026-12-24",
+"facts": {
+"Company": "Flash",
+"Status": "Closing this month",
+"Founder": "Ranjith Boyanapalli, ex-Flipkart",
+"Backer": "Blume Ventures"
+},
+"what": "The AI shopping app is shutting after less than five years. The founder said it could not raise more money or reach commercial sustainability.",
+"why": "A strong founder and a hot label did not replace a working business model.",
+"src": []
+},
+{
+"id": "shoffr",
+"match": "Shoffr",
+"from": "2026-12-22",
+"to": "2026-12-28",
+"facts": {
+"Company": "Shoffr",
+"Status": "Closed in December",
+"Causes given": "Cash shortage and a legal dispute with a co-founder",
+"Backers": "115 individual investors"
+},
+"what": "The premium electric cab service stopped in Delhi on 1 December and Bengaluru on 6 December. The remaining founder says the unit economics were sound but the dispute blocked new funding.",
+"why": "Founder disputes kill companies that customers like. It is why investors insist on vesting and clear founder agreements.",
+"src": []
+},
+{
+"id": "munjal",
+"match": "Munjal|Magic Inc",
+"from": "2026-12-01",
+"to": "2026-12-08",
+"facts": {
+"Company": "Magic Inc",
+"Amount": "$11 million",
+"Led by": "Peak XV",
+"Also in": "Activate, Blume Ventures",
+"Valuation": "$55 million, per ET sources",
+"Founder": "Gaurav Munjal"
+},
+"what": "The Unacademy co-founder’s new company makes consumer AI products. ET says co-founder Roman Saini put in a sizeable amount and will be the majority shareholder.",
+"why": "Investors back a repeat founder early and at a high price, even after Unacademy’s difficult years.",
+"src": []
+},
+{
+"id": "farmart",
+"match": "FarMart",
+"from": "2026-12-01",
+"to": "2026-12-08",
+"facts": {
+"Company": "FarMart",
+"Amount": "$35 million",
+"Led by": "Impact Fund Denmark, Orios, BIO (Belgium)",
+"Also in": "General Catalyst, Omidyar Network, Z47"
+},
+"what": "FarMart buys from farmers and sells processed food, and is adding AI and its own brand.",
+"why": "European development funds now fill the growth rounds that Tiger-style investors used to lead.",
+"src": []
+},
+{
+"id": "ambak",
+"match": "Ambak",
+"from": "2026-11-29",
+"to": "2026-12-04",
+"facts": {
+"Company": "Ambak",
+"Amount": "$15 million",
+"Round": "Series A",
+"Led by": "Z47, Quona Capital"
+},
+"what": "Ambak helps home-loan agents place their customers with lenders.",
+"why": "A distribution business: it earns fees without lending its own money.",
+"src": []
+},
+{
+"id": "kello",
+"match": "\\bKello\\b",
+"from": "2026-12-14",
+"to": "2026-12-20",
+"facts": {
+"Company": "Kello",
+"Amount": "$3.71 million",
+"Round": "Seed",
+"Led by": "Peak XV",
+"Also in": "Kunal Shah, Day Zero Ventures",
+"Founders": "Mona Gandhi, Subramanya Jingade, 2025"
+},
+"what": "Kello finds and screens job candidates with AI.",
+"why": "Peak XV writing a small seed cheque shows large firms still compete at the earliest stage.",
+"src": []
+},
+{
+"id": "scimplify",
+"match": "Scimplify",
+"from": "2026-12-23",
+"to": "2026-12-30",
+"facts": {
+"Company": "Scimplify",
+"Amount": "About $100 million, in talks",
+"Led by": "Just Climate",
+"Valuation": "Over $500 million, up from about $300 million",
+"Status": "Not signed, per ET sources"
+},
+"what": "The speciality chemicals company is negotiating with the climate fund set up by Al Gore’s investment firm.",
+"why": "Chemicals and manufacturing supply chains are drawing the growth money that software once did.",
+"src": []
+},
+{
+"id": "licious",
+"match": "Licious",
+"from": "2026-12-13",
+"to": "2026-12-18",
+"facts": {
+"Company": "Licious",
+"Amount": "₹2,000 to ₹2,300 crore, in talks",
+"May lead": "ADIA or Vitruvian Partners",
+"Valuation": "Flat",
+"Status": "Not signed, per ET sources"
+},
+"what": "The meat and seafood seller is discussing a round that mixes new money and share sales. Temasek may join.",
+"why": "A former unicorn-era star accepting a flat price to get a large round done.",
+"src": []
+},
+{
+"id": "mosaic",
+"match": "Mosaic Wellness",
+"from": "2026-12-02",
+"to": "2026-12-08",
+"facts": {
+"Company": "Mosaic Wellness",
+"Amount": "About ₹550 crore, per ET sources",
+"Investor": "Kedaara Capital",
+"Valuation": "About ₹7,000 crore, nearly double",
+"Revenue": "₹1,259 crore, up 71%"
+},
+"what": "Kedaara, a private equity firm, bought into the owner of Man Matters, Be Bodywise and Little Joys.",
+"why": "Private equity is now the natural next owner for consumer brands that venture firms started.",
+"src": []
+},
+{
+"id": "cred-newtap",
+"match": "CRED Gets RBI",
+"from": "2026-12-24",
+"to": "2026-12-28",
+"facts": {
+"Company": "CRED",
+"Buying": "The remaining 74.78% of Newtap Finance",
+"Approved": "22 December, by the RBI",
+"Loans managed by Newtap": "₹4,582 crore, March 2026"
+},
+"what": "CRED will own its lending arm outright. The RBI had sent back an earlier request in August 2023.",
+"why": "A fintech that owns a lender keeps more of each loan’s income, and takes on more rules and risk.",
+"src": []
+},
+{
+"id": "curium",
+"match": "Curium",
+"from": "2026-12-08",
+"to": "2026-12-12",
+"facts": {
+"Company": "Curium",
+"Amount": "$9 million",
+"Round": "Seed",
+"Led by": "General Catalyst, Nexus Venture Partners"
+},
+"what": "Curium helps brands show up when people ask AI assistants what to buy.",
+"why": "A new category created by a change in how people search. The risk is that the AI platforms offer it themselves.",
+"src": []
+},
+{
+"id": "trackk",
+"match": "Trackk",
+"from": "2026-12-06",
+"to": "2026-12-10",
+"facts": {
+"Company": "Trackk",
+"Amount": "$8 million (about ₹74 crore)",
+"Round": "Series A",
+"Led by": "Z47",
+"Also in": "Lightspeed, Info Edge Ventures, Samay Raina, Anil Goteti"
+},
+"what": "Trackk is a stockbroking app for first-time Gen Z investors.",
+"why": "Groww already has about 30% of active clients on the NSE, so the bet is on a new age group, not on winning switchers.",
+"src": []
+},
+{
+"id": "mkt-11-9",
+"match": "11\\.9|deal(s| activity).*(contract|38)|fewer deals but bigger",
+"from": "2026-12-20",
+"to": "2026-12-27",
+"facts": {
+"Raised in 2026": "$11.9 billion, against $11.8 billion in 2025",
+"Rounds": "1,623, down 38% from 2,609",
+"World rank": "Fifth",
+"Bengaluru’s share": "About 46%",
+"Counted by": "Tracxn, to 22 December"
+},
+"what": "Indian tech companies raised almost the same money as last year in far fewer rounds.",
+"why": "The line to remember for 2026: same money, fewer companies. Trackers differ in what they count, so always name the source.",
+"src": [
+[
+"Communications Today",
+"https://www.communicationstoday.co.in/indias-tech-startups-raise-11-9b-in-2026-funding-edges-up-1/"
+]
+]
+},
+{
+"id": "mkt-vcfund",
+"match": "VC fundraising|Small VC firms",
+"from": "2026-12-10",
+"to": "2026-12-26",
+"facts": {
+"PitchBook with ET": "$3.6 billion, flat, across 20 funds (36 in 2025)",
+"Moneycontrol’s count": "$2 billion, nearly halved"
+},
+"what": "Two counts disagree on the total but agree on the direction: fewer India-focused funds are raising, and established firms take most of it.",
+"why": "Fund investors are doing to venture firms what venture firms do to startups. Quote the number with its source, because the two differ a lot.",
+"src": []
+},
+{
+"id": "mkt-37",
+"match": "37 funds",
+"from": "2026-12-20",
+"to": "2026-12-26",
+"facts": {
+"New deeptech funds in 2026": "37",
+"Combined target": "₹36,214 crore",
+"Government scheme behind it": "₹1 lakh crore"
+},
+"what": "Funds that once backed consumer or mobility startups are turning to deeptech, encouraged by the government’s research money.",
+"why": "Ask any new deeptech fund what it knows about the science. A target is also not money raised.",
+"src": []
+},
+{
+"id": "mkt-ipo",
+"match": "22 New-Age|Startup IPOs In 2027|IPO Tracker 2026|IPO Paydays",
+"from": "2026-12-20",
+"to": "2026-12-30",
+"facts": {
+"Startup IPOs in 2026": "22, against 18 in 2025",
+"Raised": "₹32,842 crore, down 20%",
+"Median size": "₹1,174 crore, down from ₹1,415 crore",
+"Largest": "Zetwerk, ₹5,012 crore",
+"Expected in 2027": "18 to 20"
+},
+"what": "More startups listed, but the offers were smaller. PhonePe, Razorpay, Navi, Acko, Battery Smart and boAt are among those preparing for 2027.",
+"why": "IPOs are now the main exit route for Indian venture, and buyers have become stricter on price.",
+"src": []
+},
+{
+"id": "mkt-week",
+"match": "\\[Dec 21- ?Dec 26\\]|From Traya To Yu|weekly funding falls to \\$141|Funding Wrap: Hocco",
+"from": "2026-12-23",
+"to": "2026-12-28",
+"facts": {
+"Entrackr’s count": "$197.6 million, 19 startups",
+"Inc42’s count": "$184.7 million, 16 rounds",
+"Tracxn with ET": "$140.7 million, 15 rounds"
+},
+"what": "The last full week before year-end was led by Traya, Hocco, Bergner and Bounce, and consumer brands took most of the money.",
+"why": "Three trackers, three totals for almost the same week. The gap mostly comes from whether share sales between investors are counted.",
+"src": []
+},
+{
+"id": "mkt-layoffs",
+"match": "AI-led layoffs",
+"from": "2026-12-22",
+"to": "2026-12-28",
+"facts": {
+"Job cuts in 2026": "Nearly 6,400 at 49 companies",
+"In 2025": "About 9,000 at over 40 companies"
+},
+"what": "More companies cut staff, but fewer people lost jobs in total. Many firms cited AI and leaner teams.",
+"why": "Useful balance to the hype: cuts are smaller but more widespread.",
+"src": []
+},
+{
+"id": "mkt-debt",
+"match": "Deeptech debt",
+"from": "2026-12-14",
+"to": "2026-12-20",
+"facts": {
+"Deeptech debt in 2026": "About $187 million, 20 startups",
+"In 2025": "About $56 million, 27 startups"
+},
+"what": "Banks and venture debt funds are lending more to deeptech, though loans for factories are still scarce.",
+"why": "Equity is an expensive way to buy machines. The missing piece in Indian deeptech is cheaper money for equipment.",
+"src": []
+},
+{
+"id": "cult-tm",
+"match": "CULT.*trademark|trademark.*CULT",
+"from": "2026-10-12",
+"to": "2026-12-31",
+"facts": {
+"Company": "Cult.fit",
+"Status": "In court; nothing decided on the merits when last reported in November",
+"Claim": "A co-founder of the original CULT gym says the papers transferring the brand were forged",
+"Company’s answer": "Denies it, and says he signed them",
+"Also filed": "A suit in the Bengaluru commercial court"
+},
+"what": "The Madras High Court issued notice on a request to cancel the CULT trademark held by a Cult.fit subsidiary. The company was given until 2 December to respond. No report of that hearing was found on 28 December.",
+"why": "A brand-ownership fight can delay a listing, and Kalaari is among the planned sellers. It shows why investors check who owns the name and the code before they invest.",
+"src": [
+[
+"Inc42",
+"https://inc42.com/buzz/ipo-bound-cult-fit-faces-fresh-legal-challenge-over-cult-trademark/"
+]
+]
+},
+{
+"id": "cult-nod",
+"match": "Cult\\.? ?fit.*(nod|approv|clear)",
+"from": "2026-10-10",
+"to": "2026-10-31",
+"facts": {
+"Company": "Cult.fit",
+"Approved": "12 October 2026, by SEBI",
+"Expected size": "₹3,500 to ₹4,000 crore, per The Economic Times",
+"New shares": "Up to ₹950 crore",
+"Kalaari’s role": "Among the shareholders selling"
+},
+"what": "SEBI finished its review of Cult.fit’s offer papers, which clears the way for the IPO. Approval is not a listing: the company still has to file final papers and set a price.",
+"why": "If it goes ahead, this is one of Kalaari’s most important exits. Most of the issue would be existing shareholders selling, not new money for the company.",
+"src": [
+[
+"Entrackr on the filing",
+"https://entrackr.com/news/cultfit-files-drhp-with-sebi-plans-rs-950-cr-fresh-issue-and-1786-cr-share-ofs-12140830"
+]
+]
+},
+{
+"id": "cult-drhp",
+"match": "Cult\\.? ?fit",
+"from": "2026-07-01",
+"to": "2026-07-31",
+"facts": {
+"Company": "Cult.fit",
+"Raising": "Up to ₹950 crore in new shares, plus 17.86 crore shares from existing holders",
+"Selling": "Temasek’s MacRitchie (largest), Fitness First, Tata Digital, Chiratae Ventures, Accel, Kalaari Capital, Schroders Capital, Mukesh Bansal, Hrithik Roshan",
+"Last valuation": "About ₹12,600 crore ($1.5 billion), March 2026",
+"Year to March 2026": "Revenue ₹1,720 crore; loss ₹252 crore, down 48%",
+"Raised so far": "Over $714 million",
+"Founders": "Mukesh Bansal, Ankit Nagori, 2016"
+},
+"what": "The fitness company filed for an IPO in July. It runs more than 700 centres and also sells Cultsport gear. About ₹218 crore is set aside for rent on existing centres and ₹120 crore for repaying debt.",
+"why": "Kalaari and Chiratae were early backers, and both plan to sell. Losses halved in the year before filing, which is what public investors now ask for.",
+"src": [
+[
+"Entrackr",
+"https://entrackr.com/news/cultfit-files-drhp-with-sebi-plans-rs-950-cr-fresh-issue-and-1786-cr-share-ofs-12140830"
+],
+[
+"Entrepreneur India",
+"https://india.entrepreneur.com/business-news/cult-fit-files-drhp-for-ipo-seeks-inr-950-cr-via-fresh-issue"
+]
+]
+},
+{
+"id": "rdi-19",
+"match": "RDI ?F?.*(cohort|19 |fund manager)|Kalaari.*RDI|UPI MDR.*RDI",
+"from": "2026-10-10",
+"to": "2026-10-20",
+"facts": {
+"Amount": "₹7,131 crore",
+"Managers chosen": "19: 14 investment funds and 5 research bodies",
+"Among them": "Kalaari Capital, Blume Ventures, Chiratae Ventures, Speciale Invest, YourNest",
+"Condition": "Each must match the money with private capital",
+"Kalaari’s share": "Not disclosed"
+},
+"what": "The government’s ₹1 lakh crore research fund picked its first private fund managers to invest in deeptech. Inc42 later reported complaints about possible links between some beneficiaries and members of the investment committee.",
+"why": "This is the biggest recent news about Kalaari itself. It brings government money and deeptech credibility, along with a duty to raise matching money and public scrutiny.",
+"src": [
+[
+"Inc42 on the row",
+"https://inc42.com/buzz/rdi-fund-row-deeptech-investors-seek-more-transparency-independent-oversight/"
+],
+[
+"Entrepreneur India",
+"https://india.entrepreneur.com/business-news/rdi-fund-names-first-19-second-level-fund-managers"
+]
+]
+},
+{
+"id": "zluri",
+"match": "Zluri",
+"from": "2026-10-10",
+"to": "2026-11-05",
+"facts": {
+"Company": "Zluri",
+"Bought by": "Infotech (formerly Info-Tech Research Group), Canada",
+"Price": "Not disclosed",
+"Raised so far": "Over $32 million",
+"Backers": "Lightspeed, MassMutual Ventures, Endiya Partners, Kalaari Capital",
+"Customers": "Over 250 companies, including Razorpay and Monday.com",
+"Founders": "Ritish Reddy, Chaithanya Yambari, Sethu Meenakshisundaram, 2020"
+},
+"what": "Zluri helps companies see and control every app their staff use. It will run as a separate division of Infotech, with its team staying in Bengaluru.",
+"why": "A Kalaari exit by sale. The price was not shared, so do not call it a win or a loss. Its last round was $20 million in 2023.",
+"src": [
+[
+"Inc42",
+"https://inc42.com/buzz/infotech-acquires-lightspeed-backed-saas-startup-zluri/"
+]
+]
+},
+{
+"id": "bytexl",
+"match": "byteXL",
+"from": "2026-10-01",
+"to": "2026-10-31",
+"facts": {
+"Company": "byteXL",
+"Amount": "$9 million (about ₹87 crore)",
+"Led by": "Elevar Equity",
+"Also in": "Kalaari Capital, Michael & Susan Dell Foundation",
+"Round before": "$5.9 million Series A led by Kalaari, July 2024",
+"Founders": "Karun Tadepalli, Sricharan Tadepalli, 2019",
+"Based in": "Hyderabad"
+},
+"what": "byteXL puts technology and AI training inside the normal courses of engineering colleges, mostly outside big cities. It wants to grow from 40 colleges to 120 in two years, and from 2 lakh students to 5 lakh.",
+"why": "Education technology fell out of favour, but selling to colleges avoids the high advertising cost that sank many consumer apps. Kalaari led the last round and invested again.",
+"src": [
+[
+"Inc42",
+"https://inc42.com/buzz/bytexl-raises-9-mn-to-take-tech-ai-skilling-to-more-engineering-colleges/"
+]
+]
+},
+{
+"id": "digantara",
+"match": "Digantara",
+"from": "2025-12-10",
+"to": "2026-07-31",
+"facts": {
+"Company": "Digantara",
+"Amount": "$50 million",
+"Round": "Series B",
+"Led by": "Reliance Industries, per company filings",
+"Also in": "360 ONE Asset, SBI Investment, Ronnie Screwvala, Peak XV Partners, Kalaari Capital (about ₹26 crore)",
+"Valuation": "About $200 million, Entrackr estimate",
+"Raised so far": "$64.5 million"
+},
+"what": "Digantara tracks objects in orbit and is moving into satellites that watch for missiles. The round was announced in December 2025; some sites wrote about it again later.",
+"why": "Kalaari backed it early and stayed in as the value nearly tripled. It is one of the best examples of Kalaari’s space and defence thinking.",
+"src": [
+[
+"TechCrunch",
+"https://techcrunch.com/2025/12/16/indias-digantara-raises-50m-for-space-based-missile-defence-tech"
+],
+[
+"Entrackr on the valuation",
+"https://entrackr.com/decoding/spacetech-startup-digantara-hits-200-mn-valuation-after-series-b-funding-11056913"
+]
+]
+},
+{
+"id": "tiecon",
+"match": "Vani Kola, Kalaari Capital|TiEcon Delhi-NCR 2026 (highlights|to convene industry leaders, investors and entrepreneurs; unveil)|advantage in physical AI|Advantage in Physical AI",
+"from": "2026-11-20",
+"to": "2026-12-10",
+"facts": {
+"Event": "TiEcon Delhi-NCR 2026",
+"Kalaari’s role": "Vani Kola gave a keynote on deeptech; the firm launched a report",
+"Report": "Beyond the Lab: Scaling India’s DeepTech Startup Ecosystem",
+"With": "TiE Delhi-NCR, Chase Advisors",
+"Delegates": "Over 2,500"
+},
+"what": "Kola argued that as intelligence gets cheap, the advantage moves to whoever solves the problems this creates, such as reliability, trust and security. The report says 95% of the deeptech startups it studied have tested or launched their technology, while 87% are unfunded or still at seed stage.",
+"why": "This is the clearest recent statement of what Kalaari wants to fund. The gap between working technology and growth money is its central argument.",
+"src": [
+[
+"CXOToday",
+"https://cxotoday.com/media-coverage/indian-startups-must-capitalise-on-indias-advantage-in-physical-ai-and-develop-indigenous-robotics-technologies-says-s-krishnan-at-tiecon-delhi-ncr-2026/"
+]
+]
+},
+{
+"id": "karnataka",
+"match": "1,?050 Cr",
+"from": "2026-11-15",
+"to": "2026-11-30",
+"facts": {
+"Committed": "About ₹1,050 crore, by 24 venture firms",
+"Year before": "₹400 crore",
+"Largest": "Accel ₹321 crore, 3one4 Capital ₹228 crore, Gaja Capital ₹200 crore"
+},
+"what": "Venture firms announced deeptech commitments at the Bengaluru Tech Summit. These are promises, not money already paid out.",
+"why": "Commitment totals at events often include deals already planned. Ask how much has been wired.",
+"src": [
+[
+"ThePrint",
+"https://theprint.in/india/bengaluru-strengthens-ai-hub-status-as-tech-summit-draws-rs-1050-crore-in-investment-commitments/3103816/"
+]
+]
+},
+{
+"id": "nexus-gupta",
+"match": "Anup Gupta",
+"from": "2026-11-10",
+"to": "2026-11-25",
+"facts": {
+"Firm": "Nexus Venture Partners",
+"Leaving": "Anup Gupta, partner",
+"When": "June 2027, after more than 16 years",
+"Known for": "Turtlemint, Uniqus, Kiwi, PaySense"
+},
+"what": "Gupta said he will leave in June 2027. Nexus had already lost Sameer Brij Verma in 2024 and venture partner Puneet Kumar in January 2026.",
+"why": "Fund investors often have a say when key partners leave. 2026 saw senior exits at Peak XV, Fireside and Nexus.",
+"src": [
+[
+"Inc42 on the year’s exits",
+"https://inc42.com/buzz/big-names-fresh-bets-inside-indias-vc-leadership-churn-in-2026/"
+]
+]
+},
+{
+"id": "fireside",
+"match": "Fireside.*(exit|quits|Vinay Singh)|Vinay Singh",
+"from": "2026-10-28",
+"to": "2026-12-05",
+"facts": {
+"Firm": "Fireside Ventures",
+"Left": "Vinay Singh, co-founder, after a decade; Prayag Mohanty, principal, after nearly seven years"
+},
+"what": "Two senior people left the consumer-brand specialist within weeks.",
+"why": "In a small partnership, one founder leaving is a big share of the firm’s judgement and contacts.",
+"src": [
+[
+"Inc42 on the year’s exits",
+"https://inc42.com/buzz/big-names-fresh-bets-inside-indias-vc-leadership-churn-in-2026/"
+]
+]
+},
+{
+"id": "meesho-board",
+"match": "Meesho.*(board|step)|Meesho’s board",
+"from": "2026-11-28",
+"to": "2026-12-05",
+"facts": {
+"Company": "Meesho",
+"Left the board": "Mohit Bhatnagar of Peak XV; Rohit Bhagat, independent director"
+},
+"what": "Peak XV’s managing director stepped down from the listed company’s board. About ten days later Peak XV and Elevation sold ₹1,866 crore of Meesho shares.",
+"why": "Directors face limits on trading in their own company’s shares, so investors often leave the board as they start to sell. The reports do not say that was the reason here.",
+"src": []
+}
+]

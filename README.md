@@ -6,6 +6,8 @@ Unofficial, searchable index of public information about Kalaari Capital. Not af
 - `data/`: one JSON file per source
 - `data/vcnews.json`: Indian VC headlines, collected automatically and kept for 120 days
 - `data/firms.json`, `data/examples.json`: written by hand on 28 December 2026; edit them directly
+- `data/briefs.json`, `data/reports.json`: written by hand on 28 December 2026. A brief attaches to any headline that matches its `match` pattern between its `from` and `to` dates
+- `scripts/stories.py`: groups headlines into stories and pulls deal facts from Entrackr, Inc42 and Economic Times articles. It stores facts only, never article text
 - `scripts/refresh.py`: collector, Python standard library only. Hourly for feeds; `--full` also crawls kalaari.com
 - `.github/workflows/refresh.yml`: runs the collector on an hourly schedule (GitHub often delays or skips slots, so expect every few hours), with a full crawl when the last one is over 23 hours old
 

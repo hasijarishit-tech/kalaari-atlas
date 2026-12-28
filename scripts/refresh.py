@@ -5,6 +5,8 @@
 Existing items are kept, new ones merged in. A source that fails leaves old data untouched."""
 import sys, re, json, html, time, os, datetime as dt, urllib.request, urllib.parse, email.utils as eu
 import concurrent.futures as cf
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import stories
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'data')
 NOW = dt.datetime.now(dt.timezone.utc)
 CH = 'UCjsqP6vANGShF_x7r7DVQQA'
@@ -107,7 +109,10 @@ def news(full=False):
         with cf.ThreadPoolExecutor(6) as ex:
             for got in ex.map(company_news, [p['name'] for p in load('portfolio', [])]):
                 for x in got: out[x['id']] = {**x, **out.get(x['id'], {})}
-    return merge('news', list(out.values()))
+    total = merge('news', list(out.values())); v = load('news', [])
+    for x in v: x['topic'] = topic(x['title'])
+    stories.enrich(v, get, 0); stories.group(v, load('briefs', [])); save('news', v)
+    return total
 
 # ---------- India VC news ----------
 VCRSS = [('The Economic Times', 'https://economictimes.indiatimes.com/tech/funding/rssfeeds/78570550.cms', 1), ('The Economic Times', 'https://economictimes.indiatimes.com/tech/startups/rssfeeds/78570540.cms', 0), ('Entrackr', 'https://entrackr.com/rss', 0), ('Inc42', 'https://inc42.com/feed/', 0), ('YourStory', 'https://yourstory.com/feed', 0), ('TechCrunch', 'https://techcrunch.com/tag/india/feed/', 0)]
@@ -115,17 +120,17 @@ VCQ = ['India venture capital fund when:7d', 'India VC firm closes fund when:14d
 # Google News mixes in low-quality sites, so keep only known publishers.
 VCPUB = re.compile(r'^(The )?(Economic Times|ET\w*( .*)?|Business Standard|Mint|Livemint|Moneycontrol.*|Inc42.*|Entrackr|YourStory.*|TechCrunch|VCCircle|Business Today|Forbes India|Fortune India|Hindu( ?BusinessLine)?|Financial Express|BW .*|Outlook Business|DealStreetAsia|Reuters|Bloomberg.*|CNBC.?TV18|NDTV.*|Hindustan Times|Times of India|Indian Express|Entrepreneur( India)?|Business ?World|AgFunderNews|The Ken)$', re.I)
 VCREL = re.compile(r'\b(rais(es|ed|ing)|funding|funds?|venture|VCs?|investors?|invests?|seed|pre-seed|series [a-h]|IPOs?|DRHP|stake|valuation|unicorns?|acqui\w+|start-?ups?|shut\w*|block deal|LPs?)\b', re.I)
-VCNOT = re.compile(r'mutual fund|hedge fund|\bETF|\bNFO\b|\bSIP\b|provident|pension fund|relief fund|horoscope|quiz|dividend|stocks? in news|stocks to (watch|buy)|share price|should you apply|stock holdings|^YourStory \|', re.I)
+VCNOT = re.compile(r'mutual fund|hedge fund|\bETF|\bNFO\b|\bSIP\b|provident|pension fund|relief fund|horoscope|quiz|dividend|stocks? in news|stocks to (watch|buy)|share price|should you apply|stock holdings|^YourStory \||company profile', re.I)
 TOPIC = [('Closures and disputes', r'shut\w*|winds? (up|down)|insolven\w*|bankrupt\w*|fraud|layoffs?|lays? off|probe|lawsuit|sues|FIR\b|troubles?|struggl\w*'),
     ('IPOs and exits', r'\bIPOs?\b|DRHP|listing|lists on|block deals?|\bexits?\b|stake sale|(sells?|offloads?|pares?) .*(stake|shares)|harvest|returning .*times|acqui(res?|red|sition|sitions)|buyback'),
-    ('New funds', r'(clos\w*|launch\w*|rais\w*|float\w*|mark\w*|target\w*|announc\w*|set up|plans?).{0,60}\b(funds?|corpus)\b|\bfund (I|II|III|IV|V|VI|VII|VIII|IX)\b|first close|final close|maiden fund|debut fund|fund of funds'),
+    ('New funds', r'(clos\w*|launch\w*|rais\w*|float\w*|mark\w*|target\w*|announc\w*|set up|plans?).{0,60}\b(funds?|corpus)\b|\bfund (I|II|III|IV|V|VI|VII|VIII|IX)\b|first close|final close|maiden fund\b|debut fund\b|fund of funds'),
     ('People', r'steps? down|quits?|appoints?|elevated|elevates|promot(es|ed)|new partner|departs?|joins? .*(as |partner|capital|ventures)'),
     ('Market view', r'this week|weekly|roundup|recap|digest|report|year in review|funding (falls|dips|drops|rises|jumps|flat)|trends?|2027|VCs\b'),
     ('Policy', r'\bRBI\b|\bSEBI\b|govt|government|scheme|\btax\b|regulat\w+|SIDBI|DPIIT|\brules?\b'),
     ('Funding rounds', r'rais(es|ed|ing)|bags|nets|secures?|funding|\bseed\b|series [a-h]|backs|\bled by\b|invests?|leads .*round|valuation')]
 def topic(t):
     # A company raising money "led by X Fund" is a round, not a new fund.
-    if re.search(r'\b(raises?|raised|bags|nets|secures?)\b.*\b(led by|from|in (a )?(seed|pre-seed|series|funding|round))\b', t, re.I) and not re.search(r'\b(maiden|debut) fund|fund (I|V|X)+\b|\bcorpus\b', t, re.I): return 'Funding rounds'
+    if re.search(r'\b(raises?|raised|bags|nets|secures?)\b.*\b(led by|from|in (a )?(seed|pre-seed|series|funding|round))\b', t, re.I) and not re.search(r'\b(maiden|debut) fund\b|fund (I|V|X)+\b|\bcorpus\b', t, re.I): return 'Funding rounds'
     return next((n for n, p in TOPIC if re.search(p, t, re.I)), 'Other startup news')
 def vcnews(full=False):
     firms = [(f['id'], f['name'], re.compile(f['match'])) for f in load('firms', [])]; out = {}
@@ -148,9 +153,10 @@ def vcnews(full=False):
     for k, x in out.items():
         if k in old and 'news.google.com' in x['url'] and 'news.google.com' not in old[k]['url']: x['url'], x['source'] = old[k]['url'], old[k]['source']
         if k in old: x['date'] = min(x['date'], old[k]['date'])
-        old[k] = x
+        old[k] = {**{f: old[k][f] for f in ('facts', 'sectors', 'read') if k in old and f in old[k]}, **x}
     cut = (NOW - dt.timedelta(days=120)).strftime('%Y-%m-%d')
-    keep = sorted((x for x in old.values() if x['date'] >= cut), key=lambda x: (x['date'], x['id']), reverse=True)[:1500]
+    keep = sorted((x for x in old.values() if x['date'] >= cut and not VCNOT.search(x['title'])), key=lambda x: (x['date'], x['id']), reverse=True)[:1500]
+    read = stories.enrich(keep, get); groups = stories.group(keep, load('briefs', [])); print(f'  {read} articles read, {groups} stories')
     save('vcnews', keep); return len(keep), n
 
 # ---------- kalaari.com ----------
