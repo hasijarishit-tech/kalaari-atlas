@@ -6,7 +6,7 @@ const out = (u, t) => `<a href="${href(u)}" target="_blank" rel="noopener">${esc
 const day = d => d ? new Date(d + 'T00:00').toLocaleDateString('en-GB', {day:'numeric', month:'short', year:'numeric'}) : 'Date not shown';
 const mins = s => s ? (s < 60 ? s + ' sec' : Math.round(s / 60) + ' min') : '';
 const row = (...a) => a.filter(Boolean).join(' · ');
-const files = ['portfolio','team','articles','videos','playlists','podcast','appearances','newsletters','social','news','notes','status'];
+const files = ['portfolio','team','articles','videos','playlists','podcast','appearances','newsletters','social','news','notes','status','vcnews','firms','examples'];
 const D = {}, PAGE = 60; let shown = PAGE, filt = {};
 
 const item = (title, meta, body = '', id = '') => `<li${id ? ` id="${esc(id)}"` : ''}><h3>${title}</h3><p class="meta">${meta}</p>${body}</li>`;
@@ -27,8 +27,24 @@ const S = {
   social: {name:'Social', facets:[['Network', x => [x.net]]], note:'A snapshot of public posts taken on 25 December 2026. LinkedIn shows only relative ages, so those dates are approximate.',
     card: x => item(out(x.url, x.net + ' post'), esc((x.approx ? 'About ' : '') + day(x.date)), para(x.text))},
   news: {name:'News', facets:[['Company', x => x.company ? [x.company] : []], ['Year', x => [x.date.slice(0,4)]], ['Publisher', x => [x.source]]], note:'Headlines from Google News searches for Kalaari, Vani Kola and each portfolio company. Some mention them only in passing.',
-    card: x => item(out(x.url, x.title), esc(row(day(x.date), x.source, x.company)))}
+    card: x => item(out(x.url, x.title), esc(row(day(x.date), x.source, x.company)))},
+  vcnews: {name:'India VC news', facets:[['Topic', x => [x.topic]], ['Firm', x => x.firms.map(firmName)], ['Publisher', x => [x.source]]], note:'Funds, rounds, exits and people across Indian venture capital, from the last four months. Topics are sorted automatically, so a few will be off.',
+    card: x => item(out(x.url, x.title), esc(row(day(x.date), x.source, x.topic)) + (x.firms.length ? ' · ' + x.firms.map(i => find('firms', firmName(i))).join(', ') : ''))},
+  firms: {name:'VC firms', two:1, facets:[['Type', x => [x.type]], ['Company', x => x.backed]], note:'Who runs each firm, what it backs, its latest fund and one line worth remembering. Pick a company to see who backed it. Written on 28 December 2026 from firm websites and press reports. The headlines under each firm update by themselves.', after: whoBacked,
+    card: x => { const n = D.vcnews.filter(v => v.firms.includes(x.id)).slice(0, 3); return item(out(x.url, x.name), esc(row(x.type, x.stage)) + (x.aka ? `<br>${esc(x.aka)}` : ''),
+      para(x.focus) + (x.say ? `<p class="say">${esc(x.say)}</p>` : '') + `<dl>${[['Founded', x.since && esc(x.since)], ['People', x.people && esc(x.people)], ['Latest fund', x.fund && esc(x.fund) + ' ' + out(x.fundUrl, 'Source')], ['Known result', x.win && esc(x.win) + ' ' + out(x.winUrl, 'Source')], ['Backed', x.backed.length ? esc(x.backed.join(', ')) : 'Nothing disclosed yet']].filter(a => a[1]).map(([a, b]) => `<dt>${a}</dt><dd>${b}</dd>`).join('')}</dl>` +
+      (n.length ? `<p class="meta">In the news</p><ul class="mini">${n.map(v => `<li>${out(v.url, v.title)} <span class="meta">${esc(day(v.date))}</span></li>`).join('')}</ul>` : ''), x.id); }},
+  examples: {name:'VC examples', two:1, facets:[['Point', x => [x.point]], ['Firm', x => (x.firms || []).map(firmName)]], note:'Real Indian deals, each filed under the point it proves. Return multiples come from press reports and usually cover only the shares sold, not the whole investment.',
+    card: x => item(esc(x.title), esc(x.point), para(x.what) + `<p class="say">${esc(x.lesson)}</p><p class="meta">${out(x.url, x.source)}${x.firms ? ' · ' + x.firms.map(i => find('firms', firmName(i))).join(', ') : ''}</p>`)}
 };
+const NAV = [...new Set(['portfolio', 'team', 'vcnews', 'firms', 'examples', ...Object.keys(S)])];
+const find = (k, t) => `<a href="#${k}" data-find="${esc(t)}">${esc(t)}</a>`;
+const firmName = i => (D.firms.find(f => f.id === i) || {}).name || i;
+function whoBacked() {
+  const m = {}; D.firms.forEach(f => f.backed.forEach(b => (m[b] ??= []).push(f)));
+  const v = Object.entries(m).filter(x => x[1].length > 1).sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]));
+  return `<h2>Companies with more than one of these backers</h2><p class="meta">Only the firms on this page are counted.</p><div class="years wide">${v.map(([b, f]) => `<div><b>${esc(b)}</b><span>${f.map(x => find('firms', x.name)).join('')}</span></div>`).join('')}</div>`;
+}
 const coName = id => (D.portfolio.find(p => p.id === id) || {}).name || id.replace(/-/g, ' ');
 const hay = x => x._h ??= JSON.stringify(x).toLowerCase();
 const match = (x, t) => t.every(w => hay(x).includes(w));
@@ -39,18 +55,21 @@ function overview() {
   const by = {}; D.portfolio.forEach(p => (by[(p.stage.match(/\d{4}/) || ['Year not stated'])[0]] ??= []).push(p));
   const yrs = Object.keys(by).sort((a, b) => (a[0] === 'Y') - (b[0] === 'Y') || b - a);
   const latest = [...D.news.slice(0, 6).map(x => [x, x.source, x.url]), ...D.newsletters.slice(0, 3).map(x => [x, x.source, x.url]), ...D.videos.slice(0, 4).map(x => [x, 'YouTube', 'https://www.youtube.com/watch?v=' + x.id])].sort((a, b) => b[0].date.localeCompare(a[0].date)).slice(0, 10);
-  return `<h1>Twenty years of Kalaari Capital, in one place</h1><p class="lead">Kalaari is an early-stage venture capital firm in Bengaluru, founded in 2006 and led by Vani Kola. This index gathers its public record.</p>
-  <ul class="nums">${Object.entries(S).map(([k, s]) => `<li><a href="#${k}"><b>${D[k].length}</b><span>${{portfolio:'companies listed', team:'team members', podcast:'podcast episodes', news:'headlines', social:'social posts'}[k] || s.name.toLowerCase()}</span></a></li>`).join('')}</ul>
+  return `<h1>Twenty years of Kalaari Capital, in one place</h1><p class="lead">Kalaari is an early-stage venture capital firm in Bengaluru, founded in 2006 and led by Vani Kola. This index gathers its public record, with a study guide to the wider Indian venture market.</p>
+  <ul class="nums">${Object.entries(S).map(([k, s]) => `<li><a href="#${k}"><b>${D[k].length}</b><span>${{portfolio:'companies listed', team:'team members', podcast:'podcast episodes', news:'headlines', social:'social posts', vcnews:'India VC headlines', firms:'Indian VC firms', examples:'deals to quote'}[k] || s.name.toLowerCase()}</span></a></li>`).join('')}</ul>
   <h2>Portfolio by year of first investment</h2><p class="meta">Italic names are full exits.</p>
   <div class="years">${yrs.map(y => `<div><b>${esc(y === 'Year not stated' ? 'Undated' : y)}</b><span>${by[y].map(p => `<a class="${p.status === 'Exited' ? 'x' : ''}" href="#portfolio" data-find="${esc(p.name)}">${esc(p.name)}</a>`).join('')}</span></div>`).join('')}</div>
-  <div class="cols"><section><h2>Latest</h2><ul class="list">${latest.map(([x, s, u]) => item(out(u, x.title), esc(row(day(x.date), s)))).join('')}</ul></section>
+  <div class="cols"><section><h2>Indian VC today</h2><ul class="list">${D.vcnews.filter(x => !/Other|Market/.test(x.topic)).slice(0, 6).map(S.vcnews.card).join('')}</ul><p><a href="#vcnews">All India VC news</a></p></section>
+  <section><h2>Deals to quote</h2><ul class="list">${D.examples.filter((x, i, a) => a.findIndex(y => y.point === x.point) === i).slice(0, 4).map(x => item(esc(x.title), esc(x.point), para(x.lesson))).join('')}</ul><p><a href="#examples">All examples</a> · <a href="#firms">VC firms</a></p></section></div>
+  <div class="cols"><section><h2>Latest from Kalaari</h2><ul class="list">${latest.map(([x, s, u]) => item(out(u, x.title), esc(row(day(x.date), s)))).join('')}</ul></section>
   <section><h2>Follow at the source</h2><ul class="list">${D.notes.profiles.map(p => item(out(p[2], p[0]), esc(p[1] + ', ' + day(D.notes.profiles_as_of)))).join('')}${item(out('https://kalaari.com', 'kalaari.com'), 'Official website')}${item(out('https://cxxo.kalaari.com', 'CXXO'), 'Seed initiative for women founder-CEOs')}${item(out('https://k20.kalaari.com', 'Kalaari at 20'), 'Anniversary site')}</ul></section></div>`;
 }
 function section(k) {
   const s = S[k], t = terms(); let v = D[k].filter(x => match(x, t));
   for (const [n, f] of s.facets) if (filt[n]) v = v.filter(x => f(x).includes(filt[n]));
+  if (k === 'firms' && t.length) v = [...v].sort((a, b) => match({name: b.name}, t) - match({name: a.name}, t));
   if (filt.sort === 'views') v = [...v].sort((a, b) => (b.views || 0) - (a.views || 0));
-  const sel = s.facets.map(([n, f]) => { const c = {}; D[k].forEach(x => f(x).forEach(y => c[y] = (c[y] || 0) + 1)); const o = Object.entries(c).sort((a, b) => n === 'Year' ? b[0].localeCompare(a[0]) : b[1] - a[1]); return `<select aria-label="${n}" data-f="${n}"><option value="">${n}: all</option>${o.map(([y, m]) => `<option value="${esc(y)}"${filt[n] === y ? ' selected' : ''}>${esc(y)} (${m})</option>`).join('')}</select>`; }).join('');
+  const sel = s.facets.map(([n, f]) => { const c = {}; D[k].forEach(x => f(x).forEach(y => c[y] = (c[y] || 0) + 1)); const o = Object.entries(c).sort((a, b) => n === 'Year' ? b[0].localeCompare(a[0]) : b[1] - a[1] || a[0].localeCompare(b[0])); return `<select aria-label="${n}" data-f="${n}"><option value="">${n}: all</option>${o.map(([y, m]) => `<option value="${esc(y)}"${filt[n] === y ? ' selected' : ''}>${esc(y)} (${m})</option>`).join('')}</select>`; }).join('');
   return `<h1>${s.name}</h1>${s.note ? `<p class="lead">${s.note}</p>` : ''}<div class="bar">${sel}${s.sorts ? `<select aria-label="Sort" data-f="sort"><option value="">Newest first</option><option value="views"${filt.sort ? ' selected' : ''}>Most viewed</option></select>` : ''}<span class="count" role="status">${v.length} of ${D[k].length}</span></div>
   ${v.length ? `<ul class="list ${s.two ? 'two' : ''}">${v.slice(0, shown).map(s.card).join('')}</ul>` : '<p class="empty">Nothing matches. Clear the search or a filter.</p>'}${v.length > shown ? '<button id="more">Show more</button>' : ''}${s.after && !t.length ? s.after() : ''}`;
 }
@@ -59,13 +78,14 @@ function results() {
   return `<h1>${n} result${n === 1 ? '' : 's'}</h1>${n ? '' : '<p class="empty">Nothing matches. Try fewer words.</p>'}${g.map(([k, v]) => `<h2>${S[k].name} (${v.length})</h2><ul class="list ${S[k].two ? 'two' : ''}">${v.slice(0, 6).map(S[k].card).join('')}</ul>${v.length > 6 ? `<p><a href="#${k}" data-keep="1">See all ${v.length} in ${S[k].name}</a></p>` : ''}`).join('')}`;
 }
 function render() {
-  const r = route(); $('#nav').innerHTML = [['overview', 'Overview'], ...Object.entries(S).map(([k, s]) => [k, s.name])].map(([k, n]) => `<a href="#${k}"${k === r ? ' aria-current="page"' : ''}>${n}</a>`).join('');
+  const r = route(); $('#nav').innerHTML = [['overview', 'Overview'], ...NAV.map(k => [k, S[k].name])].map(([k, n]) => `<a href="#${k}"${k === r ? ' aria-current="page"' : ''}>${n}</a>`).join('');
+  const cur = $('#nav [aria-current]'); if (cur) $('#nav').scrollLeft = cur.offsetLeft - $('#nav').offsetLeft - 16;
   main.innerHTML = r === 'overview' ? (terms().length ? results() : overview()) : section(r); document.title = (r === 'overview' ? '' : S[r].name + ' · ') + 'Kalaari atlas';
 }
 let keep = false;
 document.addEventListener('click', e => {
   const a = e.target.closest('a'); if (e.target.id === 'more') { shown += PAGE; render(); return; }
-  if (!a) return; if (a.dataset.keep) keep = true; if (a.dataset.find) { q.value = a.dataset.find; keep = true; if (route() === 'portfolio') { shown = PAGE; filt = {}; render(); } }
+  if (!a) return; if (a.dataset.keep) keep = true; if (a.dataset.find) { q.value = a.dataset.find; keep = true; if ('#' + route() === a.getAttribute('href')) { shown = PAGE; filt = {}; render(); scrollTo(0, 0); } }
   if (a.getAttribute('href') === '#' + route() && !a.dataset.find) { q.value = ''; filt = {}; render(); }
 });
 document.addEventListener('change', e => { const f = e.target.dataset.f; if (f) { filt[f] = e.target.value; shown = PAGE; render(); main.querySelector(`[data-f="${f}"]`)?.focus(); } });

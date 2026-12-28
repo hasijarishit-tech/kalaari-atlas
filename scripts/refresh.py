@@ -104,6 +104,50 @@ def news(full=False):
                 for x in got: out[x['id']] = {**x, **out.get(x['id'], {})}
     return merge('news', list(out.values()))
 
+# ---------- India VC news ----------
+VCRSS = [('The Economic Times', 'https://economictimes.indiatimes.com/tech/funding/rssfeeds/78570550.cms', 1), ('The Economic Times', 'https://economictimes.indiatimes.com/tech/startups/rssfeeds/78570540.cms', 0), ('Entrackr', 'https://entrackr.com/rss', 0), ('Inc42', 'https://inc42.com/feed/', 0), ('YourStory', 'https://yourstory.com/feed', 0), ('TechCrunch', 'https://techcrunch.com/tag/india/feed/', 0)]
+VCQ = ['India venture capital fund when:7d', 'India VC firm closes fund when:14d', 'Indian startup raises Series when:7d', 'India startup IPO DRHP when:7d', 'India startup funding week when:7d', 'site:inc42.com funding when:7d', 'site:entrackr.com when:7d', 'site:yourstory.com funding when:7d']
+# Google News mixes in low-quality sites, so keep only known publishers.
+VCPUB = re.compile(r'^(The )?(Economic Times|ET\w*( .*)?|Business Standard|Mint|Livemint|Moneycontrol.*|Inc42.*|Entrackr|YourStory.*|TechCrunch|VCCircle|Business Today|Forbes India|Fortune India|Hindu( ?BusinessLine)?|Financial Express|BW .*|Outlook Business|DealStreetAsia|Reuters|Bloomberg.*|CNBC.?TV18|NDTV.*|Hindustan Times|Times of India|Indian Express|Entrepreneur( India)?|Business ?World|AgFunderNews|The Ken)$', re.I)
+VCREL = re.compile(r'\b(rais(es|ed|ing)|funding|funds?|venture|VCs?|investors?|invests?|seed|pre-seed|series [a-h]|IPOs?|DRHP|stake|valuation|unicorns?|acqui\w+|start-?ups?|shut\w*|block deal|LPs?)\b', re.I)
+VCNOT = re.compile(r'mutual fund|hedge fund|\bETF|\bNFO\b|\bSIP\b|provident|pension fund|relief fund|horoscope|quiz|dividend|stocks? in news|stocks to (watch|buy)|share price|should you apply|stock holdings|^YourStory \|', re.I)
+TOPIC = [('Closures and disputes', r'shut\w*|winds? (up|down)|insolven\w*|bankrupt\w*|fraud|layoffs?|lays? off|probe|lawsuit|sues|FIR\b|troubles?|struggl\w*'),
+    ('IPOs and exits', r'\bIPOs?\b|DRHP|listing|lists on|block deals?|\bexits?\b|stake sale|(sells?|offloads?|pares?) .*(stake|shares)|harvest|returning .*times|acqui(res?|red|sition|sitions)|buyback'),
+    ('New funds', r'(clos\w*|launch\w*|rais\w*|float\w*|mark\w*|target\w*|announc\w*|set up|plans?).{0,60}\b(funds?|corpus)\b|\bfund (I|II|III|IV|V|VI|VII|VIII|IX)\b|first close|final close|maiden fund|debut fund|fund of funds'),
+    ('People', r'steps? down|quits?|appoints?|elevated|elevates|promot(es|ed)|new partner|departs?|joins? .*(as |partner|capital|ventures)'),
+    ('Market view', r'this week|weekly|roundup|recap|digest|report|year in review|funding (falls|dips|drops|rises|jumps|flat)|trends?|2027|VCs\b'),
+    ('Policy', r'\bRBI\b|\bSEBI\b|govt|government|scheme|\btax\b|regulat\w+|SIDBI|DPIIT|\brules?\b'),
+    ('Funding rounds', r'rais(es|ed|ing)|bags|nets|secures?|funding|\bseed\b|series [a-h]|backs|\bled by\b|invests?|leads .*round|valuation')]
+def topic(t):
+    # A company raising money "led by X Fund" is a round, not a new fund.
+    if re.search(r'\b(raises?|raised|bags|nets|secures?)\b.*\b(led by|from|in (a )?(seed|pre-seed|series|funding|round))\b', t, re.I) and not re.search(r'\b(maiden|debut) fund|fund (I|V|X)+\b|\bcorpus\b', t, re.I): return 'Funding rounds'
+    return next((n for n, p in TOPIC if re.search(p, t, re.I)), 'Other startup news')
+def vcnews(full=False):
+    firms = [(f['id'], f['name'], re.compile(f['match'])) for f in load('firms', [])]; out = {}
+    def g(q): return 'https://news.google.com/rss/search?' + urllib.parse.urlencode(dict(q=q, hl='en-IN', gl='IN', ceid='IN:en'))
+    jobs = [(None, g(q), 0) for q in VCQ + ([f'"{n}" when:60d' for _, n, _ in firms] if full else [])] + VCRSS
+    def pull(j):
+        try: return j, items(get(j[1]))
+        except Exception as e: print('  vc feed failed', j[0] or urllib.parse.unquote_plus(j[1])[40:100], repr(e)[:80]); return j, []
+    with cf.ThreadPoolExecutor(5) as ex: got = list(ex.map(pull, jobs))
+    if not any(x for _, x in got): raise RuntimeError('every feed failed')
+    for (src0, _, every), its in got:      # direct feeds come last, so their links win
+        for it in its:
+            src = src0 or text(tag(it, 'source')); t = text(tag(it, 'title')); t = t[:-len(src) - 3] if t.endswith(' - ' + src) else t
+            hit = [i for i, _, p in firms if p.search(t)]; d = day(tag(it, 'pubDate'))
+            if not (src0 or VCPUB.match(src)) or VCNOT.search(t) or not d or len(t) < 20: continue
+            if not (every or hit or VCREL.search(t)): continue
+            if not src0 and re.match(r'Reuters|Bloomberg|TechCrunch|DealStreet', src) and not (hit or re.search(r'India|Bengaluru|Mumbai|Delhi', t)): continue
+            out[re.sub(r'\W+', '', t.lower())[:90]] = dict(id=re.sub(r'\W+', '', t.lower())[:90], title=t, source=src, date=d, url=tag(it, 'link') or tag(it, 'guid'), topic=topic(t), firms=hit)
+    old = {x['id']: x for x in load('vcnews', [])}; n = len([k for k in out if k not in old])
+    for k, x in out.items():
+        if k in old and 'news.google.com' in x['url'] and 'news.google.com' not in old[k]['url']: x['url'], x['source'] = old[k]['url'], old[k]['source']
+        if k in old: x['date'] = min(x['date'], old[k]['date'])
+        old[k] = x
+    cut = (NOW - dt.timedelta(days=120)).strftime('%Y-%m-%d')
+    keep = sorted((x for x in old.values() if x['date'] >= cut), key=lambda x: (x['date'], x['id']), reverse=True)[:1500]
+    save('vcnews', keep); return len(keep), n
+
 # ---------- kalaari.com ----------
 def lines(t):
     t = re.sub(r'(?s)<(script|style|svg|noscript)[^>]*>.*?</\1>', '', t); t = t[max(0, t.find('<body')):]
@@ -183,7 +227,7 @@ def main():
     last = st['sources'].get('kalaari.com', {}).get('ok', '')
     full = '--full' in sys.argv or last < (NOW - dt.timedelta(hours=23)).strftime('%Y-%m-%dT%H:%MZ')
     print('Full crawl' if full else 'Feeds only')
-    jobs = [('Kalaari Podcast', podcast), ('Podcast guest spots', appearances), ('YouTube', youtube), ('Kalaari Perspective', lambda: substack('kalaari', 'The Kalaari Perspective')), ('DeepTech Dispatch', lambda: substack('kalaarideeptech', 'DeepTech Dispatch')), ('Medium', medium), ('News', lambda: news(full))] + ([('kalaari.com', site)] if full else [])
+    jobs = [('Kalaari Podcast', podcast), ('Podcast guest spots', appearances), ('YouTube', youtube), ('Kalaari Perspective', lambda: substack('kalaari', 'The Kalaari Perspective')), ('DeepTech Dispatch', lambda: substack('kalaarideeptech', 'DeepTech Dispatch')), ('Medium', medium), ('News', lambda: news(full)), ('India VC news', lambda: vcnews(full))] + ([('kalaari.com', site)] if full else [])
     ok = 0
     for n, f in jobs:
         s = st['sources'].setdefault(n, {})
