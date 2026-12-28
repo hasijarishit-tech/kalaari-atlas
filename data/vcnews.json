@@ -70,6 +70,23 @@
 },
 {
 "date": "2026-12-28",
+"facts": {
+"Amount": "$2.4 million",
+"Company": "KleeNest"
+},
+"firms": [],
+"g": "homecarebrandkleenestraises24millionfromsharrpventuressauce",
+"id": "kleenestraised24mntoexpandhomecareportfolio",
+"sectors": [
+"Consumer brands"
+],
+"source": "Inc42",
+"title": "KleeNest Raised $2.4 Mn To Expand Homecare Portfolio",
+"topic": "Funding rounds",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN3Q5OFpGcm5pQVRRcG9DVlVZMklJSlFlVG1BVmhMbG9jaDZRZ2FsSHA0Z3hKNmlrN0pfdklHU0RzS2pjRGEzTTdlXzRHMVllNkgtVHliV2RSQUxIVGZOazVnODFZWk16VUxCOTFvTFpiOEFUbkVpdnItc1NqTm9wMw?oc=5"
+},
+{
+"date": "2026-12-28",
 "facts": {},
 "firms": [
 "infoedge"
@@ -2723,7 +2740,7 @@
 ],
 "source": "Entrackr",
 "title": "Kharesiya Brands raises Rs 20 Cr in maiden funding round",
-"topic": "New funds",
+"topic": "Funding rounds",
 "url": "https://entrackr.com/snippets/kharesiya-brands-raises-rs-20-cr-in-maiden-funding-round-12932119"
 },
 {
