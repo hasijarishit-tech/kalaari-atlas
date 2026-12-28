@@ -6,7 +6,7 @@ const out = (u, t) => `<a href="${href(u)}" target="_blank" rel="noopener">${esc
 const day = d => d ? new Date(d + 'T00:00').toLocaleDateString('en-GB', {day:'numeric', month:'short', year:'numeric'}) : 'Date not shown';
 const mins = s => s ? (s < 60 ? s + ' sec' : Math.round(s / 60) + ' min') : '';
 const row = (...a) => a.filter(Boolean).join(' · ');
-const files = ['portfolio','team','articles','videos','playlists','podcast','appearances','newsletters','social','news','notes','status','vcnews','firms','examples','briefs','reports'];
+const files = ['portfolio','team','articles','videos','playlists','podcast','appearances','newsletters','social','news','notes','status','vcnews','firms','examples','briefs','reports','quotes'];
 const D = {}, PAGE = 60; let shown = PAGE, filt = {};
 
 const item = (title, meta, body = '', id = '') => `<li${id ? ` id="${esc(id)}"` : ''}><h3>${title}</h3><p class="meta">${meta}</p>${body}</li>`;
@@ -69,10 +69,12 @@ const S = {
       (n.length ? `<p class="meta">In the news</p><ul class="mini">${n.map(v => `<li>${out(v.url, v.title)} <span class="meta">${esc(day(v.date))}</span></li>`).join('')}</ul>` : ''), x.id); }},
   reports: {name:'Reports', two:1, facets:[['Subject', x => [x.kind]], ['Publisher type', x => [x.size]], ['Covers', x => [x.region]]], note:'Venture and fintech reports published in 2026, from large and small consulting firms, plus a few from funds, industry bodies and data companies. Checked on 28 December 2026.',
     card: x => item(out(x.url, x.title), esc(row(x.by, x.when, x.region)), para(x.what) + `<p class="say why">${esc(x.use)}</p><p class="meta">${esc(x.access)}${x.alt ? ' · ' + out(x.alt[1], x.alt[0]) : ''}</p>`)},
+  quotes: {name:'VC quotes', two:1, facets:[['Topic', x => [x.topic]], ['Investor', x => [x.who]], ['From', x => [x.region]]], note:'Well-known lines and ideas from Indian and global investors, with what each one means and when to use it. Lines in quotation marks are the investor’s exact words. The rest put the idea in our words, so open the source before quoting them. Written on 28 December 2026.',
+    card: x => item(x.form.startsWith('Exact') ? `“${esc(x.line)}”` : esc(x.line), esc(row(x.who, x.firm)) + `<br>${esc(x.form)}`, para(x.means) + `<p class="say why">${esc(x.use)}</p><p class="meta">${out(x.url, x.source)}</p>`)},
   examples: {name:'VC examples', two:1, facets:[['Point', x => [x.point]], ['Firm', x => (x.firms || []).map(firmName)]], note:'Real Indian deals, each filed under the point it proves. Return multiples come from press reports and usually cover only the shares sold, not the whole investment.',
     card: x => item(esc(x.title), esc(x.point), para(x.what) + `<p class="say">${esc(x.lesson)}</p><p class="meta">${out(x.url, x.source)}${x.firms ? ' · ' + x.firms.map(i => find('firms', firmName(i))).join(', ') : ''}</p>`)}
 };
-const NAV = [...new Set(['portfolio', 'team', 'news', 'vcnews', 'firms', 'examples', 'reports', ...Object.keys(S)])];
+const NAV = [...new Set(['portfolio', 'team', 'news', 'vcnews', 'firms', 'examples', 'quotes', 'reports', ...Object.keys(S)])];
 const find = (k, t) => `<a href="#${k}" data-find="${esc(t)}">${esc(t)}</a>`;
 const firmName = i => (D.firms.find(f => f.id === i) || {}).name || i;
 function whoBacked() {
@@ -91,11 +93,11 @@ function overview() {
   const yrs = Object.keys(by).sort((a, b) => (a[0] === 'Y') - (b[0] === 'Y') || b - a);
   const latest = [...D.news.slice(0, 6).map(x => [x, x.source, x.url]), ...D.newsletters.slice(0, 3).map(x => [x, x.source, x.url]), ...D.videos.slice(0, 4).map(x => [x, 'YouTube', 'https://www.youtube.com/watch?v=' + x.id])].sort((a, b) => b[0].date.localeCompare(a[0].date)).slice(0, 10);
   return `<h1>Twenty years of Kalaari Capital, in one place</h1><p class="lead">Kalaari is an early-stage venture capital firm in Bengaluru, founded in 2006 and led by Vani Kola. This index gathers its public record, with a study guide to the wider Indian venture market.</p>
-  <ul class="nums">${Object.entries(S).map(([k, s]) => `<li><a href="#${k}"><b>${D[k].length}</b><span>${{portfolio:'companies listed', team:'team members', podcast:'podcast episodes', news:'news stories', social:'social posts', vcnews:'India VC stories', reports:'2026 reports', firms:'Indian VC firms', examples:'deals to quote'}[k] || s.name.toLowerCase()}</span></a></li>`).join('')}</ul>
+  <ul class="nums">${Object.entries(S).map(([k, s]) => `<li><a href="#${k}"><b>${D[k].length}</b><span>${{portfolio:'companies listed', team:'team members', podcast:'podcast episodes', news:'news stories', social:'social posts', vcnews:'India VC stories', reports:'2026 reports', firms:'Indian VC firms', examples:'deals to quote', quotes:'VC quotes'}[k] || s.name.toLowerCase()}</span></a></li>`).join('')}</ul>
   <h2>Portfolio by year of first investment</h2><p class="meta">Italic names are full exits.</p>
   <div class="years">${yrs.map(y => `<div><b>${esc(y === 'Year not stated' ? 'Undated' : y)}</b><span>${by[y].map(p => `<a class="${p.status === 'Exited' ? 'x' : ''}" href="#portfolio" data-find="${esc(p.name)}">${esc(p.name)}</a>`).join('')}</span></div>`).join('')}</div>
   <div class="cols"><section><h2>Indian VC today</h2><ul class="list">${D.vcnews.filter(x => x.b && x.b.id.slice(0, 3) !== 'mkt').slice(0, 6).map(x => item(out(x.url, x.title), esc(row(day(x.date), x.source)), para(x.b.why))).join('')}</ul><p><a href="#vcnews">All India VC news</a></p></section>
-  <section><h2>Deals to quote</h2><ul class="list">${D.examples.filter((x, i, a) => a.findIndex(y => y.point === x.point) === i).slice(0, 4).map(x => item(esc(x.title), esc(x.point), para(x.lesson))).join('')}</ul><p><a href="#examples">All examples</a> · <a href="#firms">VC firms</a> · <a href="#reports">Reports</a></p></section></div>
+  <section><h2>Deals to quote</h2><ul class="list">${D.examples.filter((x, i, a) => a.findIndex(y => y.point === x.point) === i).slice(0, 4).map(x => item(esc(x.title), esc(x.point), para(x.lesson))).join('')}</ul><p><a href="#examples">All examples</a> · <a href="#quotes">VC quotes</a> · <a href="#firms">VC firms</a> · <a href="#reports">Reports</a></p></section></div>
   <div class="cols"><section><h2>Latest from Kalaari</h2><ul class="list">${latest.map(([x, s, u]) => item(out(u, x.title), esc(row(day(x.date), s)))).join('')}</ul></section>
   <section><h2>Follow at the source</h2><ul class="list">${D.notes.profiles.map(p => item(out(p[2], p[0]), esc(p[1] + ', ' + day(D.notes.profiles_as_of)))).join('')}${item(out('https://kalaari.com', 'kalaari.com'), 'Official website')}${item(out('https://cxxo.kalaari.com', 'CXXO'), 'Seed initiative for women founder-CEOs')}${item(out('https://k20.kalaari.com', 'Kalaari at 20'), 'Anniversary site')}</ul></section></div>`;
 }
