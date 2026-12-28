@@ -14,9 +14,9 @@ def get(u, tries=2):
         try:
             r = urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0 (compatible; research-reader)', 'Accept-Language': 'en'})
             return urllib.request.urlopen(r, timeout=25).read().decode('utf-8', 'replace')
-        except Exception:
+        except Exception as e:
             if i == tries - 1: raise
-            time.sleep(2)
+            time.sleep(12 if getattr(e, 'code', 0) == 429 else 2)
 def load(n, d):
     p = os.path.join(ROOT, n + '.json')
     return json.load(open(p, encoding='utf-8')) if os.path.exists(p) else d
@@ -91,9 +91,14 @@ def company_news(name):
         out.append(x)
     return out
 def news(full=False):
-    out = {}
-    for q in (NEWSALL if full else NEWSQ):
-        for it in items(get('https://news.google.com/rss/search?' + urllib.parse.urlencode(dict(q=q, hl='en-IN', gl='IN', ceid='IN:en')))):
+    out, bad, qs = {}, 0, NEWSALL if full else NEWSQ
+    for q in qs:
+        try: found = items(get('https://news.google.com/rss/search?' + urllib.parse.urlencode(dict(q=q, hl='en-IN', gl='IN', ceid='IN:en'))))
+        except Exception as e:
+            bad += 1; print('  news query failed', q[:50], repr(e)[:60])
+            if bad == len(qs): raise
+            continue
+        for it in found:
             src = text(tag(it, 'source')); t = text(tag(it, 'title')); t = t[:-len(src) - 3] if src and t.endswith(' - ' + src) else t
             if src in ('Tracxn', 'Kalaari Capital'): continue
             k = re.sub(r'\W+', '', t.lower())[:90] + '|' + src
