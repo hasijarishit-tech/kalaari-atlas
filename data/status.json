@@ -1,38 +1,36 @@
 {
-"checked": "2026-12-28T16:31Z",
+"checked": "2026-12-29T01:04Z",
 "sources": {
 "DeepTech Dispatch": {
-"error": "<HTTPError 403: 'Forbidden'>",
-"ok": "2026-12-28T12:46Z",
+"ok": "2026-12-29T01:04Z",
 "total": 47
 },
 "India VC news": {
-"ok": "2026-12-28T16:31Z",
-"total": 672
+"ok": "2026-12-29T01:04Z",
+"total": 676
 },
 "Kalaari Perspective": {
-"error": "<HTTPError 403: 'Forbidden'>",
-"ok": "2026-12-28T12:46Z",
+"ok": "2026-12-29T01:04Z",
 "total": 47
 },
 "Kalaari Podcast": {
-"ok": "2026-12-28T16:31Z",
+"ok": "2026-12-29T01:04Z",
 "total": 68
 },
 "Medium": {
-"ok": "2026-12-28T16:31Z",
+"ok": "2026-12-29T01:04Z",
 "total": 47
 },
 "News": {
-"ok": "2026-12-28T16:31Z",
-"total": 966
+"ok": "2026-12-29T01:04Z",
+"total": 967
 },
 "Podcast guest spots": {
-"ok": "2026-12-28T16:31Z",
+"ok": "2026-12-29T01:04Z",
 "total": 13
 },
 "YouTube": {
-"ok": "2026-12-28T16:31Z",
+"ok": "2026-12-29T01:04Z",
 "total": 537
 },
 "kalaari.com": {
