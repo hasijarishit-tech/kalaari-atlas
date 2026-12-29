@@ -1,6 +1,72 @@
 [
 {
 "date": "2026-12-29",
+"facts": {
+"Company": "FarEye"
+},
+"firms": [],
+"g": "fareyefilesdrhpforofsonlyipomicrosoftelevationanddhlamongsellers",
+"id": "microsoftbackedfareyefilesdrhpforofsonlyipo",
+"read": 1,
+"sectors": [
+"Commerce and logistics",
+"Software"
+],
+"source": "Inc42",
+"title": "Microsoft-Backed FarEye Files DRHP For OFS-Only IPO",
+"topic": "IPOs and exits",
+"url": "https://inc42.com/buzz/microsoft-backed-fareye-files-drhp-for-ofs-only-ipo/"
+},
+{
+"date": "2026-12-29",
+"facts": {},
+"firms": [],
+"g": "indiasbiggeststartupfundingdealsof2026aifintechandevsleadinvestments",
+"id": "indiasbiggeststartupfundingdealsof2026aifintechandevsleadinvestments",
+"sectors": [
+"Fintech",
+"AI",
+"EV and energy"
+],
+"source": "BW Disrupt",
+"title": "India's Biggest Startup Funding Deals of 2026: AI, Fintech and EVs Lead Investments",
+"topic": "Funding rounds",
+"url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbUZYR2xEUnlhRGdsdDBlSllrMnpud1JVVlQ2aUFsRzU3TWtfU2V3S3JPXzZCR050MEJZbFItX0FkTVFXWkFfZE5EeTdaMk5Fbmh1Qy02dFFoYlFaMkltMFc1REx2S3hOVjZzMWxKT3ZkZ29GdU1Fb3ZXTm94UExyOE1CTmN0MUlYcjJ3akdadUJ6dGEzbDduSGlhbWdOZU1Cano1SEtjaFhvaWl5cjQ5SktDbzAzamZyYzlQcF9Ibw?oc=5"
+},
+{
+"date": "2026-12-29",
+"facts": {
+"Company": "FarEye"
+},
+"firms": [],
+"g": "fareyefilesdrhpforofsonlyipomicrosoftelevationanddhlamongsellers",
+"id": "fareyefilesdrhpforofsonlyipomicrosoftelevationanddhlamongsellers",
+"read": 1,
+"sectors": [
+"Software"
+],
+"source": "Entrackr",
+"title": "FarEye files DRHP for OFS-only IPO; Microsoft, Elevation and DHL among sellers",
+"topic": "IPOs and exits",
+"url": "https://entrackr.com/news/fareye-files-drhp-for-ofs-only-ipo-microsoft-elevation-and-dhl-among-sellers-12959467"
+},
+{
+"date": "2026-12-29",
+"facts": {},
+"firms": [],
+"g": "exclusivemoveinsynctoacquiremtaptechnologiesplanspubliccompanyconversion",
+"id": "exclusivemoveinsynctoacquiremtaptechnologiesplanspubliccompanyconversion",
+"read": 1,
+"sectors": [
+"Software"
+],
+"source": "Entrackr",
+"title": "Exclusive: MoveInSync to acquire MTAP Technologies, plans public company conversion",
+"topic": "IPOs and exits",
+"url": "https://entrackr.com/exclusive/exclusive-moveinsync-to-acquire-mtap-technologies-plans-public-company-conversion-12959276"
+},
+{
+"date": "2026-12-29",
 "facts": {},
 "firms": [],
 "g": "ettechstateofstartupssurveyfoundersinvestorsbetonstrongeripomarkethomegrownaiin2027",
@@ -13,6 +79,22 @@
 "title": "ETtech State of Startups Survey: Founders, investors bet on stronger IPO market, homegrown AI in 2027",
 "topic": "IPOs and exits",
 "url": "https://economictimes.indiatimes.com/tech/startups/ettech-state-of-startups-survey-founders-investors-bet-on-stronger-ipo-market-homegrown-ai-in-2027/articleshow/137120421.cms"
+},
+{
+"date": "2026-12-29",
+"facts": {
+"Amount": "$840 million",
+"Company": "Robbyant",
+"Round": "Series A"
+},
+"firms": [],
+"g": "antgroupbackedrobbyantraises840mnseriesafunding",
+"id": "antgroupbackedrobbyantraises840mnseriesafunding",
+"sectors": [],
+"source": "ET Entrepreneur",
+"title": "Ant Group-backed Robbyant raises $840 mn series A funding",
+"topic": "Funding rounds",
+"url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeThfamlCR0ZLN3VYVF9ScVM0czc2c0RnaTFuMmQ1Qlp5LVhBWEQ0UFpnbVBNdjQ1V0RGc0lYQ2FEalJxakFKZE5zbENjWXM5OW1uN19tamlKZWFYUzNyaXlHT0t4c0c2b3hxX1lkZWt0VDRBRFBkTGZCWml6RTIxa1E2RHBNcGZINTktQ1B0RzFtN09MY0FEcThSc3EySjY0QkdIMUl5QkJUcXROLUFQRDRVVXZLby1ZSzBxT19tZTBqWUU2WU5GcNIBzgFBVV95cUxQOGNLZTQxWlJwbDZQQkRRQmYyQ3pWcnd4enRjY2tCYnZIaTJJUUQtRkU1anBtM0UyeWZnSUVBbnBrZXA5djhUWXNEdTJjMlhoN3dwdjlKbFJjdUd3R3oxRnlEQS1Rd1BwblhIY2dsXzV1QkUxVG93ZXlNNkk2blhGeWlxSURXcXVrdjRhTVpzWGNnMzBxVlZYUHVxX0p0Q19VdkZRQlAzMDBHRi16NmFPTzdwZHBrT0dlN3JxYmZaVVBkVGVNeDhrZW9HdlFEZw?oc=5"
 },
 {
 "date": "2026-12-28",
@@ -594,10 +676,10 @@
 "sectors": [
 "Fintech"
 ],
-"source": "Inc42",
-"title": "CRED Gets RBI Nod To Acquire Remaining 74.78% Stake In Newtap Finance",
+"source": "Entrackr",
+"title": "CRED gets RBI nod to acquire remaining 74.78% stake in Newtap Finance",
 "topic": "IPOs and exits",
-"url": "https://inc42.com/buzz/cred-gets-rbi-nod-to-acquire-remaining-74-78-stake-in-newtap-finance/"
+"url": "https://entrackr.com/news/cred-gets-rbi-nod-to-acquire-remaining-7478-stake-in-newtap-finance-12950083"
 },
 {
 "date": "2026-12-26",
@@ -718,6 +800,22 @@
 "title": "Govt’s spending bill, tech startup funding, Pernod Ricard IPO: This week’s news in numbers",
 "topic": "IPOs and exits",
 "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQVhrdkxpTmtldUd5amNyc1E2cDJ5d0tCd2pmOVU0SERyUVhPcklqUG5PTnF6V0RXS1VnS1AzeXd0Rm1ObHgtVDBTMGNrS3Z3RDdyc0R5UWlDakxRY2ppdFFlQ0FId21lTnhjSnZJMGpCQ1pDYmF2bHdDbGQwaFVINlpWN3BJcEozZmRoOVoyNTVKWnYyN0lXbUplX1MyRTZsQ2ttd1dpWURjcXdQaUE2UmRFT3pqS2dSSHlXVkF3dTl6VjFRZGxLTkxyQ3k0Z2ZZeFHSAdcBQVVfeXFMUDI1TVdrWUlsRWduZzZ2OXExcXUyZHV5N0tkQ0swN0VCRWFjU3BEdFhObHFVZVZZeFJSSUZmbXluQW92WjNFUGZERmF5cnUyVVRoUkJpWU5OTThWVUl3M3RKb1F0V3FwekVObU1JUlZSc1d2VHM3cTZ2SFJUNjlHLVUtZDh5LTNqbDBuVzNFZHN0dm5hTmVLMnBNMHhrZ0dFWGk3UG5pTFhva2pMcDdLRzFxRmo3b1NsRHpuVFEyeUhoeHpUOTZoUGdHZ2d2QU1UUTltQ1NzUTg?oc=5"
+},
+{
+"date": "2026-12-25",
+"facts": {
+"Amount": "₹20 crore",
+"Company": "Five Lasercut",
+"Led by": "Negen Capital"
+},
+"firms": [],
+"g": "fivelasercutraisesrs20crledbynegencapital",
+"id": "fivelasercutraisesrs20crinfundingroundledbynegencapital",
+"sectors": [],
+"source": "BW Disrupt",
+"title": "Five Lasercut Raises Rs 20 Cr In Funding Round Led By Negen Capital",
+"topic": "Funding rounds",
+"url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSjFFWlFxcW9kWXFGQXdkOUVZZ3VoUkgzSkFqT3VWenctNlZjeHhoeVFMUW9nZXZGLTJuTDdwRjZMcXpCQTZ4QjBSc2lxb0lQVy00azhXX3RWdjdtd2ItQTJDNDJDeVFwM3RBcnRaYTFKaFRuM3Yycy02YmFkWDdKZHNpTC1pVDhncnJsek9SUUJGcnUtMmZKVUhWbVNhd0ZVOXBjTHVFMjBJSC1f?oc=5"
 },
 {
 "date": "2026-12-25",
@@ -2042,18 +2140,6 @@
 "date": "2026-12-22",
 "facts": {},
 "firms": [],
-"g": "theengineerwhobecameanaccidentalvc",
-"id": "theengineerwhobecameanaccidentalvc",
-"sectors": [],
-"source": "ET Entrepreneur",
-"title": "The engineer who became an accidental VC",
-"topic": "Other startup news",
-"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRnYyS0gtZS1ibGt5ZnBPcUJHVTZ0Z0laZ3FNamRYemU4a1VlNFU3ZHYycC1TUUlmWV9laGpTQjVCbUdkM3FVamJFYWVfRWVmck1JTm5YeDNHMmU3eWlDaTJ4NzMxVVc2NUt0ejM4WTFpSExpRjVDcXRoOVZMUFpvYlV5eURFYTNNT2NSWTRodTVtUzlJZWx3Z2xmZjNXN19hWHY4TlZ0TDFuVEhvVnIyTnJFYVDSAboBQVVfeXFMUGJyV3d0M0VYWUU4RG5WYTk4Q0hXRVZqWEZlWUtiVkdZOENKUm15NGhzdVVsR2RKWnBHWXVwRmZJcFhGMGIwUDhGX1FJWHR5dVFWUVFkNk03Ty1WQngxT1JQS2h6RW40OUJaM3FHQnZ2b3F5ZXdlYWhtSUFyNTNxZ1lYY0FoUG5GZl9oV3NrZGFMNmhfZkpGV253T25KZEdRbnZwMDhkNm1MUDA0TEpDYnRLMjVKcXY3SFpn?oc=5"
-},
-{
-"date": "2026-12-22",
-"facts": {},
-"firms": [],
 "g": "startupnewsandupdatesdailyroundupdecember222026",
 "id": "startupnewsandupdatesdailyroundupdecember222026",
 "sectors": [],
@@ -2157,6 +2243,20 @@
 "title": "PagarBook backer Triton Investment closes second fund",
 "topic": "New funds",
 "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZzdaRXMtaUdJZFIzNUt0WF9TeG52bTlJX0UxLXJPcDQ2N2JxSThhLXR0NVptZnBPNFNNZnVmMldaX2ZxMjFjRlVfN3ZKRVdDMDhERFdoSTZDQWpiTTRSbFBkTG9JZGFiZU54Sy1qSVRRYkk0N0pLbmxGdHJLY3VLcHJYaXBUczRNNkx2Qk9KUdIBlwFBVV95cUxQWXJiM3ZDTXZrVHp2OEZjMHl1N1N6OVl3aTJlclEwMXdPR1hXN3VUVmZHN19zOWhRUU5hSmpROHU2TXlYYW1rNXA5dkNldlp0YW1SX0RjY3JBVVRFRjNVT3hUNnlXeXh6R0ZWTXg4WmstRnNlNTlmNldFOUtYRkIxT0JoeVlQam5QQWUxQ29NVm5xanN5Q0pF?oc=5"
+},
+{
+"date": "2026-12-22",
+"facts": {
+"Company": "Nitish Mittersain"
+},
+"firms": [],
+"g": "nazarafoundernitishmittersainoffloads242stakeworthrs350crafterexitingboard",
+"id": "nazarasnitishmittersainsellsstakeworth350crafterboardexit",
+"sectors": [],
+"source": "Inc42",
+"title": "Nazara’s Nitish Mittersain Sells Stake Worth ₹350 Cr After Board Exit",
+"topic": "IPOs and exits",
+"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTGVHUF8tLWhsSERUZXVFY0EzeHJzRkR5cVRrOUJTaHo3LU9XaHVIVXdNZDk0aUhVaGxNZnNYbUhHQlJIWV9kMTducXJQMGFKZ01XUUhOT1FzaGpmLTNUbnZDTU8wVUluRmNKSk9Sb05DbGstcU9ZMk84dkdPaXA5cldQV2prZVV3b2lyYTRtZnVZbHVUZWdEd0lKYTJvZGQtanc?oc=5"
 },
 {
 "brief": "nazara",
@@ -2278,6 +2378,18 @@
 "title": "Indian AI’s 2027 Frontier, Flash AI To Shut Down & More",
 "topic": "Closures and disputes",
 "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQk4tZGZObjlkekpVWG1ZdFdjcVkteEFmSlFPYzZmQjB0cVB2R0RWU24wWHNCa05hSEVDdGMyY0VrSjNXdVlyRkpwMjNMeG94cFFaQmtQVHpST3VrNE9kMFlsTzlTT1RMN2ZCbU8wek9PSGdtSUhNZFFvOXdkMzlpQg?oc=5"
+},
+{
+"date": "2026-12-22",
+"facts": {},
+"firms": [],
+"g": "indiajapanpartnershipsetsup450millionfundforaffordablehousingprojects",
+"id": "indiajapanpartnershipsetsup450millionfundforaffordablehousingprojects",
+"sectors": [],
+"source": "CNBC TV18",
+"title": "India-Japan partnership sets up $450 million fund for affordable housing projects",
+"topic": "Other startup news",
+"url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPVDJ6Xzg2VVd3bzZkOGpDSzhfZ2ZBUldib2ZfUXNDazIzTzRTRVBYNHZCclBlZlNicmlzcFpMdDZOd2JsNTlweVJMQXhPeDF5eUt1alNDY3VlODJPUlF3SjlGWGpLMjVDMGdNUEJuTlRiWEU3bHVoNnYyY0toZm9BaS1OMFVZVzlTa0xMRGtzS3p3cmhnZ1NEd2FkRWhsaEI3dlFKX0R4aVNHRjZtQmJLeXpiclZXMVFSZHhaOXMzMFNUNEFxRnkwSWVB0gHPAUFVX3lxTE5qV0hzYkkyWkhfWC1STEx5VmJpeGF5UlpubjJFYml1V1dxc2RiWlhRNDAxTDdMZUJtMmNEWFluOVh4ZTNENkVqcWZTelN0UWFnYndpRzRJclh5ZndxeE1pVlAwZjlJRDRMV1pCNlFWRUJGUjhjVHBPY0FCMkdTUFNSbE9ra1dCVnVuUTZnRXFlNWRsS1lYaDBIM2NYNkE0b1B1ZWJpMWY2Z3E0aDFfYU04dUZXNkhncjNxYXpRQkdfX0VLU3RZczYxM0lwT1FMQQ?oc=5"
 },
 {
 "date": "2026-12-22",
@@ -2765,6 +2877,18 @@
 "date": "2026-12-21",
 "facts": {},
 "firms": [],
+"g": "theengineerwhobecameanaccidentalvc",
+"id": "theengineerwhobecameanaccidentalvc",
+"sectors": [],
+"source": "ET Entrepreneur",
+"title": "The engineer who became an accidental VC",
+"topic": "Other startup news",
+"url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRnYyS0gtZS1ibGt5ZnBPcUJHVTZ0Z0laZ3FNamRYemU4a1VlNFU3ZHYycC1TUUlmWV9laGpTQjVCbUdkM3FVamJFYWVfRWVmck1JTm5YeDNHMmU3eWlDaTJ4NzMxVVc2NUt0ejM4WTFpSExpRjVDcXRoOVZMUFpvYlV5eURFYTNNT2NSWTRodTVtUzlJZWx3Z2xmZjNXN19hWHY4TlZ0TDFuVEhvVnIyTnJFYVDSAboBQVVfeXFMUGJyV3d0M0VYWUU4RG5WYTk4Q0hXRVZqWEZlWUtiVkdZOENKUm15NGhzdVVsR2RKWnBHWXVwRmZJcFhGMGIwUDhGX1FJWHR5dVFWUVFkNk03Ty1WQngxT1JQS2h6RW40OUJaM3FHQnZ2b3F5ZXdlYWhtSUFyNTNxZ1lYY0FoUG5GZl9oV3NrZGFMNmhfZkpGV253T25KZEdRbnZwMDhkNm1MUDA0TEpDYnRLMjVKcXY3SFpn?oc=5"
+},
+{
+"date": "2026-12-21",
+"facts": {},
+"firms": [],
 "g": "tech3aisyearendfundingfrenzyjunglelinesup100millionforindiadeeptechbetsandmore",
 "id": "tech3aisyearendfundingfrenzyjunglelinesup100millionforindiadeeptechbetsandmore",
 "sectors": [
@@ -2844,6 +2968,20 @@
 "title": "Pet care brand Nootie raises Rs 11.3 Cr led by Kairon Capital",
 "topic": "Funding rounds",
 "url": "https://entrackr.com/snippets/pet-care-brand-nootie-raises-rs-113-cr-led-by-kairon-capital-12931691"
+},
+{
+"date": "2026-12-21",
+"facts": {},
+"firms": [],
+"g": "orioncapitalsprivatecreditfundwithindiamandatedrawsoffshorelpinterest",
+"id": "orioncapitalsprivatecreditfundwithindiamandatedrawsoffshorelpinterest",
+"sectors": [
+"Fintech"
+],
+"source": "VCCircle",
+"title": "Orion Capital’s private credit fund with India mandate draws offshore LP interest",
+"topic": "Other startup news",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRExzdVhERS11NWt4NXdheTVUQmhpaUNpMXc1cTBzOW1XQUVBeWVxYk81aFNtYUZudXRsdE1wVzR6M1FoY1h0YVNHYVRzOThsS19ScVQ2TXdEbUVSY0VadmVMWlFuQ3BDejJUQkJjQzFwRDViZ3R0UkJxU0RoSDU1NDUwTHJRVTMtMTdNTjh6eDAtamk2LTdXQ3lPdC0tRDhaRDRFY0k3QlrSAbABQVVfeXFMT2Z0cVRNTGNTQjl1dHYzRThwb3NITkRZaG12ZW9ENm95Y0hvUXJXOE9fdXpzT24tOGJPYWdtaTY0Qlc5Q3F1NExZMjc1dU0xNFJ2WkRyT0VrWm96Z0JoWTJyM0VLS1V1ZnZEVC1QNUdudVZSRTY0bmpSc3d3cllOMGJVbGV5Ymhsd0dseW1oTU5jcm5xU0I0MmRsbk9yY3dHQVhBaWVUMnNxT2pab1VMbWk?oc=5"
 },
 {
 "date": "2026-12-21",
@@ -3828,6 +3966,24 @@
 "title": "Spacetech startup VyomIC raises $11.5 million to build GPS-independent satellite navigation",
 "topic": "Funding rounds",
 "url": "https://economictimes.indiatimes.com/tech/funding/spacetech-startup-vyomic-raises-11-5-million-to-build-gps-independent-satellite-navigation/articleshow/136788273.cms"
+},
+{
+"date": "2026-12-16",
+"facts": {
+"Company": "Mettle Capital"
+},
+"firms": [
+"mettle"
+],
+"g": "formerpeakxvtriolaunchesmettlecapitalwith335millioncorpusamongthelargestforadebutvcfund",
+"id": "mettlecapitalcloses335milliondebutfundtobackaistartups",
+"sectors": [
+"AI"
+],
+"source": "Business Standard",
+"title": "Mettle Capital closes $335 million debut fund to back AI startups",
+"topic": "New funds",
+"url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSEFQNFZDcm1UY2prazYyeWtjLTFyV0pvMC1pSDY1a0oxak1NOC1rRE9oSnVLTGtrVXZRalhIVzIwdVlyUjU0MEhNcDNUUWFBMWFyVFhTTzNybDF4RDh2eXFOcVpKSmNlYlJ3ZXZIdkxDT2FXcm9mZ29uRl9kYVhMcDdaRUVQcFAxS3NBeG44Y2dFSUFRQVgxdXZQd2lVcGRiMjNIVmxxMHVxbkJ4OExJblR1UmN3ZjVFcWZLVjc5SWYtaUhmdFE3emVZMl80LW9lZzZvStIB2gFBVV95cUxNMlFSUmFENHlUWkY3akktTENpeGxIVVFHQWRRWmVFNFlzZmV2RnhXcjJPdjRTamxyN21zLWdxczRhRXp0LTJybTFOSUp2TU5KRlVteG5rVjJrVjQyRGVyNzJFd2pkdHEzem8ybnRXM2FoZmdRc3l5Z3kwbDVQM1hsVUNaMGRMQUY4NzBKUUVfWWxOOXM3c05SSlJfOUNXTlFnVDRQRDJ3VzRSWGNuNjdmOTFNVjRkRllLcGE2ZTM3YUFTNDVyenRFUXVNb0dPZEc2SjVQdXhwZG8zdw?oc=5"
 },
 {
 "date": "2026-12-16",
