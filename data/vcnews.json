@@ -52,6 +52,20 @@
 {
 "date": "2026-12-31",
 "facts": {},
+"firms": [
+"infoedge"
+],
+"g": "infoedgetraderanalysisstockiq",
+"id": "infoedgetraderanalysisstockiq",
+"sectors": [],
+"source": "The Economic Times",
+"title": "Info Edge Trader Analysis | StockIQ",
+"topic": "Other startup news",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdW14aEEyaE9LMjBVVXpaU1ZXZVVQRXZqd2FiX2sxV0VEUVMzYmhjLWdqRTNFT2VuY2NLemNqdGxpTUVJY0hFU0s3d2F0dkVOclhad2ttUU5DZThpTUotVXA4NUpmaTF3enNDVW1iV00xMm1Ya0FBcThyQXVQbDgtd3c3a2lkMnRKdVpWTFRn?oc=5"
+},
+{
+"date": "2026-12-31",
+"facts": {},
 "firms": [],
 "g": "indiaschipstartupsgearupformoretapeoutsforeigncapitalin2027",
 "id": "indiaschipstartupsgearupformoretapeoutsforeigncapitalin2027",
@@ -167,6 +181,19 @@
 "title": "Exclusive: Drivers4Me Raises $2 Mn To Scale Driver Booking Platform",
 "topic": "Funding rounds",
 "url": "https://inc42.com/buzz/exclusive-drivers4me-raises-2-mn-to-scale-driver-booking-platform/"
+},
+{
+"date": "2026-12-31",
+"facts": {},
+"firms": [],
+"g": "ettechdealsdigestnaviconstlleaddecemberfundingat828milliondown17onyear",
+"id": "ettechdealsdigestnaviconstlleaddecemberfundingat828milliondown17onyear",
+"read": 1,
+"sectors": [],
+"source": "The Economic Times",
+"title": "ETtech Deals Digest: Navi, Constl lead December funding at $828 million, down 17% on-year",
+"topic": "Market view",
+"url": "https://economictimes.indiatimes.com/tech/startups/ettech-deals-digest-navi-constl-lead-december-funding-at-828-million-down-17-on-year/articleshow/137205784.cms"
 },
 {
 "date": "2026-12-31",
@@ -942,6 +969,22 @@
 "elevation"
 ],
 "g": "fareyefilesdrhpforofsonlyipomicrosoftelevationanddhlamongsellers",
+"id": "microsoftelevationcapitalbackedfareyefilesipopaperswithsebi",
+"sectors": [],
+"source": "ET Telecom",
+"title": "Microsoft & Elevation Capital-backed FarEye files IPO papers with Sebi",
+"topic": "IPOs and exits",
+"url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZXIzbTFYNW5PcC10TlNUR3MzWHdNQmxrZ0VLcmxYYXhVZkNQVVBuRDR5dGRGeUc4RDRSdFdNdnVDWXZUZGdqTU1uVGs4aEdOekZ6Z3V3T0RPYnJERk9jQjRueTVrVjV3SkdjdzFTd2NHOTl6V0I2eE9oS1B5bXdQRFhwM1lDWVpfLVVtVEZJc3BDcDdBNDM1TDdfVmphREJfc05JcWp1bnVndDRsZDRiSXZtQWt4R2F5TTRrcG9nYXdaSUFiTGNodHFpNFVjNVZfUnQwTkhXOHJ2WDUzN3ZManhR0gHnAUFVX3lxTFB6Ry11bGlBc01LX1g5cTVQUXJhZXdyQlVKdEZZQk9pcUJmSTBNT2R4RzFMZzZwc0xWWTROckI1d1hJcFpHb2l3YlVCVFFlQ21aV04tVmk0NGNuMlhXRDBNWXNJWE5pV1EyeHJaOGNoZkxabVgxR21tRk9lRW1tazhtajJZSFNJTVU0eXJBUkVWVVItMFlZV1ZMajZaYjMyNk1mcGR5a09mVUdXa2lnR2R6bzRfSDVQZVJLdlJzOEprTFNmU0Ztb2tEXzloekxvRm4xNm9UZElyd0ZPenYzTHpLeFllbF9oSQ?oc=5"
+},
+{
+"date": "2026-12-29",
+"facts": {
+"Company": "FarEye"
+},
+"firms": [
+"elevation"
+],
+"g": "fareyefilesdrhpforofsonlyipomicrosoftelevationanddhlamongsellers",
 "id": "microsoftelevationcapitalbackedfareyefilesdraftpapersforipo",
 "sectors": [],
 "source": "ET Manufacturing",
@@ -1154,6 +1197,20 @@
 "title": "India's Biggest Startup Funding Deals of 2026: AI, Fintech and EVs Lead Investments",
 "topic": "Funding rounds",
 "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbUZYR2xEUnlhRGdsdDBlSllrMnpud1JVVlQ2aUFsRzU3TWtfU2V3S3JPXzZCR050MEJZbFItX0FkTVFXWkFfZE5EeTdaMk5Fbmh1Qy02dFFoYlFaMkltMFc1REx2S3hOVjZzMWxKT3ZkZ29GdU1Fb3ZXTm94UExyOE1CTmN0MUlYcjJ3akdadUJ6dGEzbDduSGlhbWdOZU1Cano1SEtjaFhvaWl5cjQ5SktDbzAzamZyYzlQcF9Ibw?oc=5"
+},
+{
+"date": "2026-12-29",
+"facts": {},
+"firms": [],
+"g": "oyoswindinglistingjourneyendswithinvestorsfacingsharplydividedfortunes",
+"id": "indianstartupipos2026oyoparentprismrentomojoshiprocketandatomberglist",
+"sectors": [
+"Defence and space"
+],
+"source": "BW Disrupt",
+"title": "Indian Startup IPOs 2026: OYO Parent PRISM, Rentomojo, Shiprocket and Atomberg List",
+"topic": "IPOs and exits",
+"url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSWNSUzNKdjVwclRaTW5YbWdKRG84VmRZckNqdGt4Z2RNTW9BSkxuQmNIYmFGcEZFbW5malBWclM0LUM1S0xqUVE0Z2ZRd1N4RHNxSUhZYmYxbzd1MmdYZFY0YlJnei1sYTI3XzFMZmw0NkxtVDVwbUtMYWNMQjdSSEpXaWxMQTk0Q0NLdzJKWVBES0xya0lXYUVwbzBkaDl5U01yYU5EUjJ6RjcyMDdMSEdJOTNJU3h6QUdHZE9R?oc=5"
 },
 {
 "date": "2026-12-29",
@@ -5210,6 +5267,20 @@
 "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcFAxX2pPYmZpT05YMkRJWGVaSThJQzB6eTgzNHNMNVVvTFRHbXpwWUkzSENVVnJ4bWVqVmFOQVFlOWFJMmszcU9WUXV4TUVkMUYwZ2Q5WlItM0NCNzBUdjNrVV9yaG9fUy15dVNvMDcza0FucUNyY1hxd1hWNVVuVnRPUkFrMl9OaUoxb3BtNU82WmlnaWdOdVFfdURDSG9OVWRyeUJ0NHRvYjVScW82ZjkwcHRFVHM4aGk1MEo1eE1oNGN5cFpGNDNsYk5ZZGFRNktCT19jbU1NVnd3QnE00gHnAUFVX3lxTE1CclExTDkxbGJEampsYWFNV3FuVkNsVlBQVTFhcldQVjJ1a0htaGNDOGlmR012eFhhbUxWcVdURWpYNDB0bTFVYXhqWkJxTWY4andEdnQtcGVVZml6OXVXdTBKQ1I5TTh2dy00czVfSWJSVjM4OTNENEF6MUtSa0xMdlJEbk5ySkxLTEtjMXFFdmxWZ1g1dmU0c3M0N1p0eHVzRGZ4TmY1Vi1fMXZqYlBGa0xVSC1zQzlkYUYwMnc1Tms4U01FdkY1czBwTHRocUtyQ1h6bWZ5QlFTSV83VHNyNm9kX2hBSQ?oc=5"
 },
 {
+"date": "2026-12-17",
+"facts": {},
+"firms": [
+"peakxv"
+],
+"g": "peakxvsequoiasellrs1636croreworthofhonasashareshsbcmfmorganstanleynorgesbankamongbuyers",
+"id": "peakxvpartnersoffloadshonasaconsumerssharesworth1636cr",
+"sectors": [],
+"source": "Inc42",
+"title": "Peak XV Partners Offloads Honasa Consumers Shares Worth ₹1,636 Cr",
+"topic": "IPOs and exits",
+"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNa25VZWtadnlsdzVmU2tjZHBQemJfaDMzZWNqNzQzSEtNalZ6ZFVQQXA5RU4yWVY5MXpLOElDclN2VktocWFkaFFyYWhtRUN1WHdYOGdROU9MdXd4aWJ1Q3k5SE1VV2FrYnNlaHJVSmc3WEpTa2N6cEE2NXRaS3JSSHp3bHQ3eDdvZWwzS1pRVkxPam5mNGktNi10SVI?oc=5"
+},
+{
 "brief": "cashfree",
 "date": "2026-12-17",
 "facts": {},
@@ -5602,6 +5673,21 @@
 "mettle"
 ],
 "g": "formerpeakxvtriolaunchesmettlecapitalwith335millioncorpusamongthelargestforadebutvcfund",
+"id": "formerpeakxvtriosetsupmettlecapitalwith335mnfundacrosskeysectors",
+"sectors": [],
+"source": "BW Businessworld",
+"title": "Former Peak XV Trio Sets Up Mettle Capital With $335 Mn Fund Across Key Sectors",
+"topic": "Other startup news",
+"url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObWdoR2xGVVRoVHdqQW1rSEM2Y1htYjlNemMwR3VKRmFVcWlEVUp2V0hXd1A2bEZyN3FKdkczY01vb1pWWEMzdHJ0SjBsR1RaVk1TeGdPME5zbGNCWmx6dW92OWlnMHh4WW0wOXAxZGtCYWpOZ3E4V0xndnVmWG04VzhWY3E5VHhIVWZEOEM4NVREbVhxM3p6bWNVVzRlVU02RElPMUQ2TkZEbExSX0hGZnJaVFNvWkV3a2R6d0dTWQ?oc=5"
+},
+{
+"date": "2026-12-16",
+"facts": {},
+"firms": [
+"peakxv",
+"mettle"
+],
+"g": "formerpeakxvtriolaunchesmettlecapitalwith335millioncorpusamongthelargestforadebutvcfund",
 "id": "formerpeakxvtriolaunchmettlecapitalwith335mfund",
 "sectors": [],
 "source": "YourStory.com",
@@ -5640,6 +5726,21 @@
 "title": "Former Peak XV trio launches Mettle Capital with $335 million corpus, among the largest for a debut VC fun",
 "topic": "New funds",
 "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWGNYVEpCYi1uOXdqaWxEMHVBWl9NdWprT2RxNlNPS2dERTRFUG5nSFRkQ242N2phQng0TGVyYkVhdmNOc3Y3aU5aUi0yNDhSUmRtZTkzZ1k2NGptZXN1VU0tMUJoa2hGbGlOVlZkQnVtTFhyYXZRUExMYnBMdUdJdWJsSW5pOXNRYW0zYjBvWTNfRVd1dk1idDg1R0hLaWtmTUMzOXE3Uk5YeE9sX3pWZzlOdndvWU1NQWdqbDJzWS1fVEYyUVZ4N2pXV0JpNUwtV25EaFk0dUUxbEpTazVka3l2WUJob09RMWdUOTJhakJNZEc3NklyNGdNcXJKd9IBgwJBVV95cUxNZWoyV1EtNWZHLVBGSUI1QWwzV2c2bmlCMmJtMGNSSkN3MzR3elZTaFp1RVJUalM3b2JFOS1jRllqd0ZZakQyTjAwX2g0TEZvZHhvZzNXaHZMMksySV9wTGNDYktxQjB2Q194RTAyWXZRNzg1eWdCOXdIaTlPaGNZZTVVRlZOaUNsdnUzYzIyaWhsMkZidXNJbUpsRnEtOUk4NElNcFRsdjZ5MkM4S0FyWmtRTHZMNm9FTmJNZVBmNFZOX0lBLVRXclhPSzBNUzE1MFpXUlJvMnQ0ZU9hYV9jcVBKR05rRnhqVW9SWW9Pa3cwYkpwakZTaF9fYmdsdFR5X2tz?oc=5"
+},
+{
+"date": "2026-12-16",
+"facts": {},
+"firms": [
+"peakxv",
+"mettle"
+],
+"g": "formerpeakxvtriolaunchesmettlecapitalwith335millioncorpusamongthelargestforadebutvcfund",
+"id": "expeakxvmdsmettlecapitallaunches335mnmaidenfund",
+"sectors": [],
+"source": "Inc42",
+"title": "Ex-Peak XV MDs’ Mettle Capital Launches $335 Mn Maiden Fund",
+"topic": "New funds",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORzF5djIxSXlCTk1aVjMwdks1ZkM0RUxJZFpQV3FzY2hBdGF5akpzdTRja0EyZDVUOUw2THplWVJPS1RmNDB3TzBVQXVuNjJxZF9icGFvbjUwOEdYa1RmaW5jNlBSTUVELTNDTzU2V2ZHVHZKRjZSbzVwVFlEWTVzaUtXZmttckpY?oc=5"
 },
 {
 "date": "2026-12-16",
@@ -5683,6 +5784,18 @@
 "title": "Deeptech debt funding rises, but capex financing lags",
 "topic": "Market view",
 "url": "https://economictimes.indiatimes.com/tech/funding/deeptech-debt-funding-rises-but-capex-financing-lags/articleshow/136768191.cms"
+},
+{
+"date": "2026-12-16",
+"facts": {},
+"firms": [],
+"g": "decodinggreenaerosvaluationsurgesnearly6xtors575crinseriesafounderstakefallsbelow50",
+"id": "decodinggreenaerosvaluationsurgesnearly6xtors575crinseriesafounderstakefallsbelow50",
+"sectors": [],
+"source": "Entrackr",
+"title": "Decoding: Green Aero’s valuation surges nearly 6X to Rs 575 Cr in Series A; founder stake falls below 50%",
+"topic": "Funding rounds",
+"url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVnBDY2JKZ1FEaE9BZ1k2RV8yMWtLWWVOWjBjZ0JNN2FYeGRZbUlZQmF4V1pRN2pES09SQ2paZ3hFdVAyR1BoenZWQ1hiQmkyVEFuOEhSX0tiUHRNSmhYN3QyTFBaRlV2WDFnZTk0WjdZSTh6SU9VMHhYa2ljUmg5REZZVUR1aU02c0M3VVpUWnp0OW82ZWp6TmVNWmFZSVV4SzI3c0ZRend4MDNzSmtidFBIOHlPMEVVS0t6UG9jOUU4aUhHTy15b3c0UHEtRGo4clNiV1YyVdIB1wFBVV95cUxNVnBDY2JKZ1FEaE9BZ1k2RV8yMWtLWWVOWjBjZ0JNN2FYeGRZbUlZQmF4V1pRN2pES09SQ2paZ3hFdVAyR1BoenZWQ1hiQmkyVEFuOEhSX0tiUHRNSmhYN3QyTFBaRlV2WDFnZTk0WjdZSTh6SU9VMHhYa2ljUmg5REZZVUR1aU02c0M3VVpUWnp0OW82ZWp6TmVNWmFZSVV4SzI3c0ZRend4MDNzSmtidFBIOHlPMEVVS0t6UG9jOUU4aUhHTy15b3c0UHEtRGo4clNiV1YyVQ?oc=5"
 },
 {
 "date": "2026-12-16",
@@ -5747,6 +5860,48 @@
 "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRHpmcFRqZ2NFbjVQZmMzU1RTRENGR3U4ZmgxQkxSQTdTU2QyaFl5T01FVEczU2FjN09nMnRycGpQYVA3dTljV08yejhldWo5b2JPSXloT295aE5PSF9jUGRRQnpab3ZySXd2UlZNMVhoVS1KYkZEdzlWZ1lpeFBWdTVSMnB1UzB6Zm5UWlEtc21seXRsbTZ6RnlTZ245R1VCc0lwRy0xV0hBYW9Na1BWVUNMalVXNlFldVgwTk51OWlGb2oyaU50UzFYYm1fdDZYb3Q4S0w4SDJnY3VRUTVod2ktR2JfN1lEZG85LUwzb3E3cks1dHfSAfsBQVVfeXFMTnpQSDRLZ0toUXV2UEJBdHJaRkxlaTlXQnc4TWhQa0pGLXg0dDB1MlZab1JpbEwzRzREcFcwRjlqMEx5RE1pNzlXWTYzdjJ3Smk4dkVRUzhGcjFURkNnZXFlLV8wWmI1R3N6MUkya0t1ZE9xaFJzalRWMzdhdTlfT1dJdlJ1S1NwaHZUYXlDWFB5aVhtZDRRVFNocHAwQy1nUGFhUDd1QlBWZWJPSDJnQ1hDbGZUYU0tY29FMENtNnZmR3A2b2RiNjhpVnNxRDFDRXlobUM4T2Q5SUl4bUY2emtkbVpyY2ZpUWtTYmRtUG5DUDR5SHhBWkJpdWc?oc=5"
 },
 {
+"date": "2026-12-16",
+"facts": {
+"Amount": "$6 million",
+"Company": "Aktoria Robotics",
+"Led by": "Accel",
+"Round": "Seed"
+},
+"firms": [
+"accel"
+],
+"g": "deeptechstartupaktoriaroboticsraises6millioninseedroundledbyaccel",
+"id": "aktoriaroboticsraises6mnseedfundingledbyaccel",
+"sectors": [
+"Deeptech"
+],
+"source": "ET Entrepreneur",
+"title": "Aktoria Robotics raises $6mn seed funding led by Accel",
+"topic": "Funding rounds",
+"url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORU41ZTloMHRobFl4elgxRFduSnBnUWRBb3VySEN6QUxEeHlrM0JxZDZuUHBLTWJrV19wdGRSRENJdHJwdU9FU29BbkFBQ2wxRURHQmszbkxoZnYzTzg3VzA3R1pLc1BySEhqNTRHNTA0dGgtSkJZV1ppWGxQeXI3Q3d5MEN5cmpuUkY0WnZEUGF0U21jeWxlVTJheGJSTzBJakZKQ2REbjRNTDdQN1E4N3FqQ3VvRGU5enMxcmk3M1IxUGZL0gHKAUFVX3lxTE5uU2dFdmdFSXVFX1NaX1lCLWM1eGE0aHBIcVI2YjE2NWUxVjREVWhiVnBObE1oVl9fRm1RQUVicGp4ZXRaSTN5N0k4NmxlY3pyY2pXMDhWSU9xOURYb2NPN25SUnFQaVZndEw4T2MzMEtqX0NIRk91STRsQUZiZ3I1dlFHZFBnckUtRHR5ZzczSF8wQU1fYXNqbDI1a3F1c3FaN21WLTFXWTQxMnpLQ2dyRHhpSWxiQjZyODk3NW5EWmo5U0t6RjBqbkE?oc=5"
+},
+{
+"date": "2026-12-16",
+"facts": {
+"Amount": "$6 million",
+"Company": "Aktoria Robotics",
+"Led by": "Accel",
+"Round": "Seed"
+},
+"firms": [
+"accel"
+],
+"g": "deeptechstartupaktoriaroboticsraises6millioninseedroundledbyaccel",
+"id": "aktoriaroboticsraises6minseedroundledbyaccel",
+"sectors": [
+"Deeptech"
+],
+"source": "YourStory.com",
+"title": "Aktoria Robotics raises $6M in seed round led by Accel",
+"topic": "Funding rounds",
+"url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUENSaXlJVFBUZHlMdWtaMVpvMWtFV2dzQ0wwQktveEtydUtqaHYtUmt2ZU9KQzFUNXBMSEV5YWtsbTZ1YzY5T2Q4a0JBR3VSQ01qU2NtZEZhbGNVTF9MS2tGZnBqaDNuNmpOb0Z2VEMxajFReFc0TGlVWndxRmZ4NlU5d0MwVU90VXc1WA?oc=5"
+},
+{
 "brief": "kello",
 "date": "2026-12-16",
 "facts": {
@@ -5791,6 +5946,18 @@
 "title": "AI recruitment platform Kello raises $3.7 million led by Peak XV",
 "topic": "Funding rounds",
 "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZ3F1bUZhbDN1dFUtaXBocU1rTzhhSk9SdEpyUzVXdlVCUktVUDMyM24xOXk2VVBhcmFSSmJiM3RlNFpocUJXZFVDOXNpZDVzOVlzNkt4VkhlbkN6V2FRUjlvWE9sV3cyR2VXWXJrU24wTUNFR21leXc0LTlqRTR3bEljQWtQRXczaDMyaFQxWTRORXRoNWFCLXdMRVNkX1RFQTI4bFdxdml5T1p2aFN3TEtYZGNtd3FVQVRBLUpleWdoTUZVdEFtdGpB0gHPAUFVX3lxTE1tRHVBdEtzR3g4QkhjNkoxZjBydnJ3NDN0LVhCdk1aN2pXTVhjbHV2bmpnaDc2MUZOemRnLVRpYnprNUhUZ0pZcG5rSUNsY0dOZ0o5NDdDVEpZMEVzR3lLNVRlSnc0cWpKUkxKQ0dtOEUxZ3lqcWUycHZIZmFQdGhvMFdVRFc2SEthU3lnOGhsNVBRZlU0RXp2SDRQbEpFTmlwZ3VpX1FXMGlab1pWMmNhTmVWb2NCUFdnZDBwek9JUVpaeEJmZnQ3ZFh4amQ0TQ?oc=5"
+},
+{
+"date": "2026-12-16",
+"facts": {},
+"firms": [],
+"g": "10womenshapinghowindiainvests",
+"id": "10womenshapinghowindiainvests",
+"sectors": [],
+"source": "YourStory.com",
+"title": "10 women shaping how India invests",
+"topic": "Funding rounds",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1way13azE4ZWFIeHJsemZnWkJUeWpYUzdqUWFyek5Pbk9jY0pfclh3R25wd1Z5TVlaNXI2VmtFQU9yVGY2eDlxRVFMSGVEb3VkSllET1cwd3ZsZXFjam4xbVJnbWtFaWRlQUJLakZsYnpoWWRVT1Vkdkx6Q01LUQ?oc=5"
 },
 {
 "date": "2026-12-15",
@@ -5842,12 +6009,28 @@
 {
 "date": "2026-12-15",
 "facts": {
+"Company": "Nexus Ventures"
+},
+"firms": [
+"nexus"
+],
+"g": "nexusventuressellsdelhiverysharesworthrs254crinbulkdeal",
+"id": "nexusventuressellsdelhiverysharesworthrs254crinbulkdeal",
+"sectors": [],
+"source": "Entrackr",
+"title": "Nexus Ventures sells Delhivery shares worth Rs 254 Cr in bulk deal",
+"topic": "IPOs and exits",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd0NzbkJQdTJfU3p6M191emJ6SzA2Q3BCVThyU3I5RmFydnd6NUtkMHE4aEU2UWZGSHBIWU9vYjFTTkI3TzREUER4RHRzaUo4eGw0Z1pMblc5aDhtMFVNbGpWT29xWS14Y0QzUmlscTdUeVoyaWtNaVh2MTFLYnpQc2owWWNTbm5XTndqT2lsMW1FZEFMNnBCNl9mampqZVR6TVdN0gGjAUFVX3lxTE53Q3NuQlB1Ml9TenozX3V6YnpLMDZDcEJVOHJTcjlGYXJ2d3o1S2QwcThoRTZRZkZIcEhZT29iMVNOQjdPNERQRHhEdHNpSjh4bDRnWkxuVzloOG0wVU1salZPb3FZLXhjRDNSaWxxN1R5WjJpa01pWHYxMUtielBzajBZY1NubldOd2pPaWwxbUVkQUw2cEI2X2ZqamplVHpNV00?oc=5"
+},
+{
+"date": "2026-12-15",
+"facts": {
 "Company": "Nexus Venture Partners"
 },
 "firms": [
 "nexus"
 ],
-"g": "nexusventurepartnerssells071stakeindelhiveryforrs2539cr",
+"g": "nexusventurepartnerssellsdelhiverysharesworth254cr",
 "id": "nexusventurepartnerssells071stakeindelhiveryforrs2539cr",
 "sectors": [],
 "source": "BW Disrupt",
@@ -6018,6 +6201,27 @@
 "title": "Country Delight raises $25 million from existing backer Temasek",
 "topic": "Funding rounds",
 "url": "https://economictimes.indiatimes.com/tech/funding/country-delight-raises-25-million-from-existing-backer-temasek/articleshow/136749458.cms"
+},
+{
+"date": "2026-12-15",
+"facts": {
+"Amount": "$8.3 million",
+"Company": "ASTRM",
+"Led by": "Elevation Capital"
+},
+"firms": [
+"elevation"
+],
+"g": "deftechstartupastrmraises83millionledbyelevationcapital",
+"id": "astrmraises83mnledbyelevationcapitaltobuilddefenceai",
+"sectors": [
+"AI",
+"Defence and space"
+],
+"source": "BW Disrupt",
+"title": "ASTRM Raises $8.3 Mn Led By Elevation Capital To Build Defence AI",
+"topic": "Funding rounds",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM0wxdUV3YWtGSlRoLTdjaEQ5cWstdUtmeXV3QlBfWUtHa2VuUWpfVE5FOFJicnE4MU9IYVhMV3NiVlRPVmp5bjVZbzZZUWExNnZIWjRyMkVwU05xLTF2cGNtb3NPcU1sWmszVFlrODR5RUw5VTkzQ1ctLTV0d19OUXVpanU4ZkJFdGhJUEhMYmI1anloOGhsYjdwdzVlak4xUDZNeDU3UjI?oc=5"
 },
 {
 "brief": "licious",
@@ -6249,6 +6453,22 @@
 "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQM1hHV0hhZXI3OEpBZ19ubVFidHdzR2M3T014R0gzZlNqeURMRm94aWJCcXJuLXRSTjRVWEd6cHZTckxtb2h6eHBzMUxkUkg1bUU0UEdNeHdFd0dhb3otMEg3dXZ4aTJQUUJBd2xOZ09haEtOTUZIX0lXQWlNOUw5RnY5VWRHdWwySzVsVGtDNzN3clByV2FYcmludjIxZjktUkM0LVZXb29uLUFSbk14THZQVDdEV1JuYlHSAb8BQVVfeXFMTkpZS3BpVE1wNnUybWIteGJBeFpKR2tnbjhiRmxEVEllR0ZyR3BWWVNicnRUUnJZcEthTHZDVTUySS0xcElpR05kMVoybl91TVY4STM5OTZIanFkOTc3bXdsQ0xRZFMtNGQtZUxybTQ5REVLQktrdmY0cVNCSjJhRWkyaE9BVnl5RHJuVHlNVDJ5WUNOTEx6dTF6QXdTelQzTEFyRDdndXNXbFBzS241a2twUHhRRHNBbVNiWU5aVHM?oc=5"
 },
 {
+"date": "2026-12-14",
+"facts": {
+"Company": "Nexus Venture Partners"
+},
+"firms": [
+"nexus"
+],
+"g": "nexusventurepartnerssellsdelhiverysharesworth254cr",
+"id": "nexusventurepartnerssellsdelhiverysharesworth254cr",
+"sectors": [],
+"source": "Inc42",
+"title": "Nexus Venture Partners Sells Delhivery Shares Worth ₹254 Cr",
+"topic": "IPOs and exits",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcWdXMTQ2R0VjQnhKUU5tN1VmNm5YNVdYTXJIb1p6TTBLd0hJYUd3TFBWRV9tVE1VT1RWQzI2OXZmQ0c2aDNMNkNwYW9sSU9ZUnFyUFVQT3M5dHZ3YjVENHhTTWR6dUx3cmlLYVc4elFXWkZBOHh5bHdxVncxajUtNzhQWkQxRFhGM0pYeFZlUFRYbGtMZVE?oc=5"
+},
+{
 "brief": "nabh",
 "date": "2026-12-14",
 "facts": {
@@ -6449,6 +6669,18 @@
 "title": "Indian Unicorn Tracker: Funding, Investors, Revenue And More",
 "topic": "Funding rounds",
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUGlucWtaMDZGQkxrME5jMVZuY0E2UDYtc2F5Y3pYc2RKcjVXdm4zSVYwN1VaRFhGS2dVUjJiakNscEtOOGZqTmJEbWlRM3dTTnhYM09HY2Jub2pRZnA0OHgwNmw0MFlJQnphSEJLNTZHV05vMkVJbFMzWTJkSFlvR1dJM2xLT0lIc3JFQm9n?oc=5"
+},
+{
+"date": "2026-12-12",
+"facts": {},
+"firms": [],
+"g": "fromnavitoraphemphibrindianstartupsraisedabout410mnthisweek",
+"id": "fromnavitoraphemphibrindianstartupsraisedabout410mnthisweek",
+"sectors": [],
+"source": "Inc42",
+"title": "From Navi To Raphe mPhibr — Indian Startups Raised About $410 Mn This Week",
+"topic": "Market view",
+"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeU5kaXdlWWR6cFBDUF9DOUtqcElUNnBPTDB6SXRXVFB4Mmd0eEJXM01xd0ozcUs1Z0VGVkRHeXIyT3ZVa2NfcGwteXZWTTVLMGs3NGlYM0VuNWM1V214c3Robm1KSWliempQZHNueEFtN3hYZUhwZllGbGtDRHdFTTQxMlRNb0EtS2FaSkFINFcwLUhmQU1RUWVOUQ?oc=5"
 },
 {
 "date": "2026-12-11",
@@ -7087,6 +7319,20 @@
 "date": "2026-12-09",
 "facts": {},
 "firms": [
+"premji"
+],
+"g": "tkkurientoexitpremjiinvesthofieyesfreshfunding",
+"id": "premjiinvestnamesvadapallysuccessorastkkurienpreparestostepdown",
+"sectors": [],
+"source": "BW Businessworld",
+"title": "Premji Invest Names Vadapally Successor As TK Kurien Prepares To Step Down",
+"topic": "People",
+"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb3FDT041aS03M1BoaTh5aWFSSWVBSThvTGdIR0hMWkNnWnVaMG90WVFLUVM5bmdKMTItaEJNUGdiNWlPUElPY3RQZ0Y2SnprNlFLWUJaU3h2aV9vdEhiUlpic0x1c25uMDIzSy1DSnRxSFlWUkZKTVc2cVRXaVU3TjVMLUIzXzdIdGpQX3U5VE5JcDZMRldyM3oyVUxBOV9nSjRaUWVpTW9lZVlXQTNOYVl5a0VfU3dRZnc?oc=5"
+},
+{
+"date": "2026-12-09",
+"facts": {},
+"firms": [
 "elevation"
 ],
 "g": "elevationcapitalagainsellspaytmsharesworthnearly2000cr",
@@ -7373,6 +7619,18 @@
 "title": "slice announces $100 Mn funding at $570 Mn valuation",
 "topic": "Funding rounds",
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdUJXcTlnMFJzUmZ0Mk82dWFaOTBTLVNjUTg2Vnd6TXJMUllJVy0wekpleTVpM3hIM0o1cVlNT2lkaHcxU1I4UzU0LVMyWWd4TWhjY0M2VkJ1RkU0ZXBJQjd0Zm5MVkxxZVBnQi0ycURDZ0FCOWI2bDBvQm1BMFVWLXRMVHpXRVlySmtfVUpB0gGOAUFVX3lxTFB1QldxOWcwUnNSZnQyTzZ1YVo5MFMtU2NRODZWd3pNckxSWUlXLTB6SmV5NWkzeEgzSjVxWU1PaWRodzFTUjhTNTQtUzJZZ3hNaGNjQzZWQnVGRTRlcElCN3RmbkxWTHFlUGdCLTJxRENnQUI5YjZsMG9CbUEwVVYtdExUeldFWXJKa19VSkE?oc=5"
+},
+{
+"date": "2026-12-08",
+"facts": {},
+"firms": [],
+"g": "slicevaluationrisesto570millionasgoodwaterjoins100millionround",
+"id": "sliceannounces100millionfundingroundata570millionvaluation",
+"sectors": [],
+"source": "Business Standard",
+"title": "slice announces $100 million funding round at a $570 million valuation",
+"topic": "Funding rounds",
+"url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWngyamNyYkhKRjJkMHBaUlpaWmF3eEJ2djdhOHV2Ul9iSTVOdXR2OEFONV9Yd3ZDOWxheE9CZWdiaWxoQjBLZGNxMFNOc1k5aDdPRHRUclc1QUtZMzVLU0JaQjVtQnNhVENmMksxb2tTaUJBM2FVWFppV1dTZFJGVG9MZW5lSlVwZGdta2lpZk9hdzQwUzdOSzR4bEVSb3FXRjZ3ZjZwaXZnSFVTXzFpbWY1UHliRV9sVF94NndndHV2UFl4Q05kdEk5SVpFZ1ZwMDR30gHYAUFVX3lxTE9LMFhjSGd3WU1ZZHZFd3lMU0F1V0VHSm85YlRMSHNHUWkzZlpnT3FfZXQySUh2d0JteUNycjdfbElmVTBsaVdBeGZ0b0tlVkQzUXdJa2pueFA3bF9oTU9ZY1RNeXNuWmxVUklrWVBpRkV5Qzh1Um5uZDgtOG5tSXI4VTZQeS1Sc3JIaklQNUVnYXJ5WHR3QTQwVWV3eWFvYm80WHppSUdidmVla3EwU2pwckR0ZExsclpiOHBiRkszLWc4S3JZZDJjeFdQenJlMWtKQ1VhT0dBMg?oc=5"
 },
 {
 "brief": "navi-round",
@@ -7733,6 +7991,18 @@
 "title": "Mela Ventures raises Rs 440 crore in first close; targets Rs 1,000 crore corpus",
 "topic": "New funds",
 "url": "https://economictimes.indiatimes.com/tech/funding/mela-ventures-raises-rs-440-crore-in-first-close-targets-rs-1000-crore-corpus/articleshow/136540252.cms"
+},
+{
+"date": "2026-12-08",
+"facts": {},
+"firms": [],
+"g": "meetvedantguptethecollegedropoutwhosetradingappraised8millionbysayingnotofo",
+"id": "meetvedantguptethecollegedropoutwhosetradingappraised8millionbysayingnotofo",
+"sectors": [],
+"source": "NDTV Profit",
+"title": "Meet Vedant Gupte, The College Dropout Whose Trading App Raised $8 Million By Saying No To F&O",
+"topic": "Funding rounds",
+"url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRFJVQUh3T29sOUFHWi1RaGF5YTREaF81bDVxTEg2c21qdFJzMkdzNHRPbUM2UTdMVkd1X2xYYkI1NFVRalhWNm5jTXNkdkRMWVpDYTVGLVlHbm1YQTZubFpMamp0SUUyNnBTa2FEM2VzVDdTbmVpZ3FvbTlDWGtlTkpYV3dsTm52Vzh4UThmeUFTMnFVLVdGZDUxQUw2RjB3bjZrdy00ZUo2VkN2aWo1YWNRM29wZ0d3SW1BZ2c4MnhMSDhFUU9IX0xNQkJNeHRiTlZYcEJhX29tOUxFbVHSAeYBQVVfeXFMTXpBcDJzU2ExejhTWThJd1ZWZ2F5SGpRNjNRQVhXZWtUWFpvNXZxRGdvMElGWnRPQThaY1RLYWZGVGVncmFmWDUzSUVJOExOQkZOSU1velJ1SVM1dDBlb2ZFaFM4TUtEN0k1U1p1bHdHTl80QWJjeWtJT1RyeGhWMXFCaEpQYUQ3WjJOOENjeElWRnB0YS1ZUDVBSkNPUmI3YllBTXhQSTBzRmt5NXI4MUxZejFPbFhycVN3NUVlRlhpVzJPQ1l1bVJYSFRFWUEyWWxGLXF3WXlNbUZwU25EOV90TEFyMWc?oc=5"
 },
 {
 "date": "2026-12-08",
@@ -8398,6 +8668,18 @@
 "title": "Kedaara Capital invests in Mosaic Wellness; revenue rises 71 pc to Rs 1,259 crore in FY26",
 "topic": "Funding rounds",
 "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNYlhFWGNjNFl4WXFaRWZVdl9CbkVmQmIySnVENElPMVdlVXFUZmdzcmZvUVZEaEdPREF0cUZyUENObl9fNlpqc1pYYXRMRFV0alpkZ0dnQXdRQXQxeFYwUDlzSlBrelF1ZXZoSFdMNHZpdXhXUlZvSGFaeU81SWljN1VRZUg0RVpGTEg1cjJ2MWxLTVNnWlBxeW45MXFhcWp3TWlCRmJyR2w1V042QTlTN3VHQkhxdThHTFJKNW5nTEp3cGpsSk1CcEhtLXpQVi1ZdjczYVE4OXA2VVFaRUthU0xiWW16XzJaX2Q4UUE4eFZaSDRrTzFj0gH8AUFVX3lxTE1SU3ZIUG1BUUZ6Q1pwcEVBSF8wZmVNQWVLRXRXbHEzbmJqcE45QlV2RW4yWGdrcGRxZGxjMHp1ekpmU2ZDczVUamZYSzN0cXNVZ0pHNDZyR2dUanUzRlV5R05iTW5sNVRQQzVBNUFnYkc1bjZOeGtUdEJJemhydHhISFl4a3N4QTdLYzl4RVFUWmduLUhIQjAxaXNKNE9XT2JYQjRHSDh5ek16bHRZT180RWJGQkVvWW9LV25PRkVub1JBS2x5dlY3NDQyNmJJeFpqb3pxeTZELWhGWmZHQ3MyLTJjYWdBNDdKbDR0MTVUQXphT1NVai1nRE9yQw?oc=5"
+},
+{
+"date": "2026-12-05",
+"facts": {},
+"firms": [],
+"g": "itcinadvancedtalkstoacquirevahdamfor1200croreheresallyouneedtoknowaboutthepremiumteabrand",
+"id": "itcinadvancedtalkstoacquirevahdamfor1200croreheresallyouneedtoknowaboutthepremiumteabrand",
+"sectors": [],
+"source": "Livemint",
+"title": "ITC in advanced talks to acquire Vahdam for ₹1,200 crore: Here’s all you need to know about the premium tea brand",
+"topic": "IPOs and exits",
+"url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPZlhPUVIyUmF5RC1EOWFuSl9SQk5zMUtmdHAtTDdjcUEwdzJ2aHcweDNZQjM2TmNWV1pzX3FOa0ZnRFU3WDd3ejZad2s3YkQyVWE3NUdsMFNmQ3g2RnRONW5zZ1pESTUxZElxQ0tfYnhseGE2cHhZbTlNT3c4N21XQnBtY2F6TXE3WkdCc05ma1hqMl9JTVJOcDY1bWNnc19KQ0cxM3NRT0hkMTVxRWJZWkk4NldlZUU1YmZ6U0Q4UF9GNFpVcGdld1RmMG41SWpCMVpwa21pVVdsUnJGMlMtU3U4ZmlEc0g1eEVZWjFvRGp6bTJyTnl4MkVTYWhMbng2VGR3bdIBigJBVV95cUxQbnlRVzExQmlVU3paWEh3My12YlVCQ0VzM2dQcmVPWlJfYWZBcVdhYnRtUk03N2VwUGxHTUtLTThGOWYyMXBmY0NYaTVSSVlURWY1ckRiUE92OHBmTHd6djR2aW9FMjhVS0Jwbm9HU3FRVXh4Nm56bjczanNjaHhpSHRkLVJEWE9oaldEQzAxTmdYUUJ1UHNjZXRmUFNVU29vLTlwWHEycnBMZ0o1Rk5PWWJhaE8xZ0I2X3hUUGxsSjZjNm1FWFJDY1BTOHZIeVptaUdEYnpPYUp0dEFGd3ZCZHVEQl9EQjRMdjliYTktNWFJM3I4QkJZSDZvLXZUY1JUcnBZcmEwTUFzZw?oc=5"
 },
 {
 "date": "2026-12-05",
@@ -9594,6 +9876,20 @@
 "peakxv"
 ],
 "g": "meeshoboardexitsrohitbhagatandpeakxvmdmohitbhatnagarstepdown",
+"id": "peakxvsmohitbhatnagarstepsdownfrommeeshosboard",
+"sectors": [],
+"source": "The Economic Times",
+"title": "Peak XV’s Mohit Bhatnagar steps down from Meesho’s board",
+"topic": "People",
+"url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWE83NE5FYWNobkdYOHZlWjgxNGNJdmxOVzNWZFNnWHhsQTB6Q1d1RmtpWHE0anA2YUdQcV8yM0lydFFxaUt5ODRnREdhRF9YalFHWk1iWm42N1FoZWM3RGFudkVzSVlpWmJRWnR4THZfa1ZhYTVCNWFhNEQtVGFRVHVmcTJUVVhiYkhwN2ZYQ25leF9LVGdZSm02RlpJY1VjZGthRnNkSkV1Sm94U0gzVVMteVpaR0VSUzRaNDNEb1BnbkM0aDhRYnBJZjh6OEVaTkQ00gHYAUFVX3lxTE9hcDU3bS1jRDR0WGZxYjk1Z01nZC1pQnAzMXBQX0RlVTZGVC12N0hUaDN1VGU2bXhfYTR1X0hJN2NWMFdzb05kSkR6dDJad0NhUHpVOGdhTFNYZjYyQUxhaTV4ZGNibWZNaEstSnNkUkltVGtFSVlGUjJzWnJzUHNMQTFrTWpSUU84TGh2eWNBVDJjbTdqSFRmU3g0blZyMEsxb2JZSGF5RHBrNHN0Rm9SVGJuNndpMm1acGZmUENIeFFfc3NFdzA1c0tTOUlNUDVaZ2lDNTJHaw?oc=5"
+},
+{
+"date": "2026-11-30",
+"facts": {},
+"firms": [
+"peakxv"
+],
+"g": "meeshoboardexitsrohitbhagatandpeakxvmdmohitbhatnagarstepdown",
 "id": "peakxvsmohitbhatnagarrohitbhagatexitmeeshosboard",
 "sectors": [],
 "source": "Entrackr",
@@ -10234,6 +10530,20 @@
 {
 "date": "2026-11-25",
 "facts": {},
+"firms": [
+"premji"
+],
+"g": "bottomlinepremjiinvestbackedstreaxmakerhrisrevenuerisesprofitstraggles",
+"id": "bottomlinepremjiinvestbackedstreaxmakerhrisrevenuerisesprofitstraggles",
+"sectors": [],
+"source": "VCCircle",
+"title": "Bottomline: Premji Invest-backed Streax maker HRI’s revenue rises, profit straggles",
+"topic": "Funding rounds",
+"url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcko1Nnd3NnlwVVBMc1VMczR1aVlwMko1RjNNYzJ1SC12T3NXS2N6aEpQNHZxbVVUTHNfSWw2dmRiUUpyNkRvai13UncyaFlURkNHaVB4LXdhVFQzX0R5Ty1zeTN4Q180blAzTkFaOW0wc0lJMWhxQVRoX1gtdEtWSkNma2N5Z1ZSOUdTZTBDajl5M3pTN2dTOTlVOEpyRWxMdXg4OWhGTdIBrwFBVV95cUxQb01FQ243OVFWUVVSTE1yaVRkM1dObWUzZDZCZUpkYVlKbW8zR0w2V1p3d1Fsdlg1UVJpaEtkckNkejhPQ3B4Vk0yNGhzTnhOc01hdUVXQ05TV1lsSVFORzVMOVV5VG1hT1VyLXc1a3BDVHhtRjlOOHFpRkc0TjlwdW4zdmtod3ZvX3N0SldzaFNDak9ldUpMUWxXVTBkdWstQ3ozcE1PeXZUU1lJellR?oc=5"
+},
+{
+"date": "2026-11-25",
+"facts": {},
 "firms": [],
 "g": "bobabhaisrs3cresopbuybackgivesearlyemployeesashareofstartupsgrowth",
 "id": "bobabhaisrs3cresopbuybackgivesearlyemployeesashareofstartupsgrowth",
@@ -10626,6 +10936,25 @@
 {
 "date": "2026-11-19",
 "facts": {
+"Amount": "$47 million",
+"Company": "Humyn Labs",
+"Led by": "Accel",
+"Round": "Series A"
+},
+"firms": [
+"accel"
+],
+"g": "humynlabsraisesusd47mninseriesaledbyaccel",
+"id": "humynlabsraisesusd47mninseriesaledbyaccel",
+"sectors": [],
+"source": "Entrepreneur India",
+"title": "Humyn Labs Raises USD 47 Mn in Series A Led by Accel",
+"topic": "Funding rounds",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNckxhMWtFOExmZGFyS0NLeGJxdlhvZHlsellhbmtjQ1FRZDUxZTd3LW5BU2hfR1cyUXRpWXZqNW9LbEN0azU4SkstWTYyWHVjc1JxSHd0OHF4aDVRcUxCcktzY1RQZWE3NjItV2xNdnVIZ0h0ZW1rVy1fX3RKaE9xVUFTUl9tUWJIeVBSczhlT2dxdi1yVmNFcTA1LW5kS3dyaWVxekI3aGI?oc=5"
+},
+{
+"date": "2026-11-19",
+"facts": {
 "Company": "Boba Bhai",
 "Led by": "Left Lane Capital, Big Capital",
 "Round": "Series B"
@@ -10758,7 +11087,7 @@
 "firms": [
 "accel"
 ],
-"g": "humynlabsraises47millionledbyacceltoscalephysicalairesearchandrealworlddeployment",
+"g": "humynlabsraisesusd47mninseriesaledbyaccel",
 "id": "physicalaistartuphumynraises47millionfromaccelprosus",
 "sectors": [
 "AI"
@@ -10794,7 +11123,7 @@
 "Company": "Humyn Labs"
 },
 "firms": [],
-"g": "humynlabsraises47millionledbyacceltoscalephysicalairesearchandrealworlddeployment",
+"g": "humynlabsraisesusd47mninseriesaledbyaccel",
 "id": "indiashumynlabsraises47mtofeedusroboticscompaniesthedatatheyneed",
 "sectors": [
 "Deeptech"
@@ -10814,7 +11143,7 @@
 "firms": [
 "accel"
 ],
-"g": "humynlabsraises47millionledbyacceltoscalephysicalairesearchandrealworlddeployment",
+"g": "humynlabsraisesusd47mninseriesaledbyaccel",
 "id": "humynlabsraises47millionledbyacceltoscalephysicalairesearchandrealworlddeployment",
 "sectors": [
 "AI"
@@ -11820,7 +12149,7 @@
 "source": "The Economic Times",
 "title": "Energy infra startups see bigger cheques as investors bet on sovereign play",
 "topic": "Funding rounds",
-"url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeHJ5bmdaX01RVHR1ZktWSzc0MDNaZDA4X0hHRUNHYlYwLS1rNXJFemliN0xPUGNHc05oOE0yeVdXUENPc1Q4UmlRaWVXT1hIVk9MeGU1QllkRy1KNEtLZk9ZT3JfUVAzQV9NUGlMMGNqX3BHRURFYkpSUHhiS0dIcG1teV9sTEhoc0NMZmZQOXplNTNaR1o2aEVqX0ZPVDNNMjIyWFd2VmR3MU9EV0laNU5FS29PRmVSOHVvOW94YU5MZUlobnA0R3hpTEZSNm90ME9iOXFVbk5FbjQ?oc=5"
+"url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeHJ5bmdaX01RVHR1ZktWSzc0MDNaZDA4X0hHRUNHYlYwLS1rNXJFemliN0xPUGNHc05oOE0yeVdXUENPc1Q4UmlRaWVXT1hIVk9MeGU1QllkRy1KNEtLZk9ZT3JfUVAzQV9NUGlMMGNqX3BHRURFYkpSUHhiS0dIcG1teV9sTEhoc0NMZmZQOXplNTNaR1o2aEVqX0ZPVDNNMjIyWFd2VmR3MU9EV0laNU5FS29PRmVSOHVvOW94YU5MZUlobnA0R3hpTEZSNm90ME9iOXFVbk5FbjTSAeABQVVfeXFMTXlRVkF1aXpBWDU5bVJvVUtXR3J4a2FWT2RDV2pDM1lHQVhrd2JwNkhPNkJBUVdNMmhUakZZb254YXpLZXVGUDFLVm9pMlhtRTFGVHdFOFg1Zzc5SnR2WEtoRVZYZVZTb2t5bDlmYW84cjV1OG1USlFaSnRWZnBuRUlOclJ3YzBfTWliY2RlMlBYWGtJS2VTbjVIT0x5YURsMk5vZUI0aDQ2NTJaRzU4bjhWc0RzenphMXhkUDd2SktLVVBZTzQ5UXh2bTJyeHBZLUgwQkFHdmlHRjhMd2dabk8?oc=5"
 },
 {
 "date": "2026-11-11",
@@ -12268,6 +12597,21 @@
 },
 {
 "date": "2026-11-04",
+"facts": {
+"Amount": "$80 million",
+"Company": "Eloelo"
+},
+"firms": [],
+"g": "eloelogroupraises80minseriescledbyhornbillcapitalandnbcuniversal",
+"id": "storytvparenteloeloraises80millionfromhornbillnbcuniversal",
+"sectors": [],
+"source": "The Economic Times",
+"title": "Story TV parent Eloelo raises $80 million from Hornbill, NBCUniversal",
+"topic": "Funding rounds",
+"url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOG8taEVnQWFMTHVZZzhoYzJremh1LTlvMUpOeFdxZmhYQXJhZlotbmdJOHY0NWFiZExqcVgwU2hDWGhtd2E4R3VTb2RCdW9NMVdiZU1PQ0tKZ3VSNXJLZWRfRXJpRXRjd1BTQ1hpZDBOVmZyNGVHWlQ3UEVFTU9WelZWWVJTWW8ySWd5Y0VBQzBnTFRqNV9pUVNyZjU3V0U1Z1gtaFdxNUN0djI5ZlhlODN2RXNPR1NBa1NlRExzVjRrTGNnNUJOV3UzT0J0SGxvMmxIeFgwRlYwRnhDRmFpRU1n0gHnAUFVX3lxTE5xQTJadDRjUWdkTzVXZkRzTW8xT2tZOXE5aHFVR1pHMzlCdzVaSjhqT2lRazloYnlEZGJuOWlWR0dmY0l3SFNjNDV5dmstdm8yazhoMnBSOHgtYWxNdHBHMWZYeXhvNWVYME5nNEczSXFkUlA2ZTZmc2hyeWpnQ3EtTUx5MGpXck5VSTN6Y19JM2RsN25hbGhZMExWOEhsVC1uT2gzWVdnSE5vUE5SR3RwWkFkalgzU2dmZmRCU0VqX1J2d1lTTW4wQnBoMEJfUmNwNlpCZHFqVDZtcUZMaHg0WUoxcUJENA?oc=5"
+},
+{
+"date": "2026-11-04",
 "facts": {},
 "firms": [
 "premji"
@@ -12531,6 +12875,24 @@
 },
 "firms": [],
 "g": "indiawealthtechplatformpowerupmoneyraises10mledbyflourishventures",
+"id": "wealthtechstartuppowerupmoneyraises10mnledbyflourishventures",
+"sectors": [
+"Fintech"
+],
+"source": "Entrackr",
+"title": "Wealthtech startup PowerUp Money raises $10 Mn led by Flourish Ventures",
+"topic": "Funding rounds",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNejhFVzI5YmY3cXlEa19PUHl2MzNvZEdLWHVSdWZ1Q2tRNHZhUUw1TGpSdjAtWFZvYVZablQ0dXNzZFVzUFJBVXVYMTJnRVRMUkE5Y3JmN29wNzFYRzloc1JLSUpySUNtSElRSlZORTFfQ0hVMGdiekN5VUJGWWMySjNlQ054bXVOejl0a0pmbGZuWmdPQjlYT2Rnb3E5V0RMWl90Z3J3b3nSAagBQVVfeXFMTXo4RVcyOWJmN3F5RGtfT1B5djMzb2RHS1h1UnVmdUNrUTR2YVFMNUxqUnYwLVhWb2FWWm5UNHVzc2RVc1BSQVV1WDEyZ0VUTFJBOWNyZjdvcDcxWEc5aHNSS0lKcklDbUhJUUpWTkUxX0NIVTBnYnpDeVVCRlljMkozZUNOeG11Tno5dGtKZmxmblpnT0I5WE9kZ29xOVdETFpfdGdyd295?oc=5"
+},
+{
+"date": "2026-11-03",
+"facts": {
+"Amount": "$10 million",
+"Company": "PowerUp Money",
+"Led by": "Flourish Ventures"
+},
+"firms": [],
+"g": "indiawealthtechplatformpowerupmoneyraises10mledbyflourishventures",
 "id": "wealthtechfirmpowerupmoneyraises10millionledbyflourishventures",
 "sectors": [
 "Fintech"
@@ -12538,7 +12900,7 @@
 "source": "The Economic Times",
 "title": "Wealthtech firm PowerUp Money raises $10 million led by Flourish Ventures",
 "topic": "Funding rounds",
-"url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLXM1QkZXNkM2ZGJWRWV2ZVlpbm50X1FvVFN0UTJUWXhxUGp1M0t6YXNzYlBXRVhNSWNBVXI4V3BLcHdueGNCczBVOXhPWnVveFVlejJKWnduX2Z2a1dveWNjcHVTM3U2NXQzM3h0bGRuUl9fR3ZJQUp6LWMzbWQzV0V0UnMwZFNwRGdhVm9vSm9qSWhNWFJtWHlmVDJVeERMczdNdjhnQmFTNW5VbjNoTnhxbnNpalNuamlpQThlb3gwMzRvR05fcnZXejZKM29uNDAxX29B0gHbAUFVX3lxTFB0TTd2cjVCeXlFajR4VUI3cjN0bEtCcUZLRFUxd1pab05XM2FTME1XdDdJTjFlTUl5bklHM1NFanNIclMzd1ptUUlkWklDQ1Vlb1A5QVZfV0NCWUtZZmpBcXB5NmszQXV2NGlxdU5qYUFSNGJuYnlqMnFjRDZFa0lwMnR1cFlJYWtTNndVM3VpTl9MVGRPUFlFMDdPZGV6S0dIVGV5aDllQnN3WlpTTG9LVnNRMXJESEZLUjdwVFJHMFo5R01DV0FPTVdFOFdGd3R4cGdIRmlXYUFMRQ?oc=5"
+"url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNLXM1QkZXNkM2ZGJWRWV2ZVlpbm50X1FvVFN0UTJUWXhxUGp1M0t6YXNzYlBXRVhNSWNBVXI4V3BLcHdueGNCczBVOXhPWnVveFVlejJKWnduX2Z2a1dveWNjcHVTM3U2NXQzM3h0bGRuUl9fR3ZJQUp6LWMzbWQzV0V0UnMwZFNwRGdhVm9vSm9qSWhNWFJtWHlmVDJVeERMczdNdjhnQmFTNW5VbjNoTnhxbnNpalNuamlpQThlb3gwMzRvR05fcnZXejZKM29uNDAxX29B?oc=5"
 },
 {
 "date": "2026-11-03",
@@ -12674,6 +13036,24 @@
 "title": "PowerUp Money raises $10 mn from Flourish Ventures",
 "topic": "Funding rounds",
 "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLVh4cDZ3RmlNeE1LNS1hVGlyanFnMHFfRzI3RVdvQ2xjazhZazRJQ2F2S3ZVZ2lBcFVOMW90a0JBNUZwUTNYRk01V01sS2xkMFFXaGlUcS1XejZneUdmYXBMSUNIV0U0b0R1Z1podFdHa2gzYi1sSGp1QmFLUlE1VU9DMnBaejRCOFBwdERUX0RGXzlxNUdHSFdFZE9iRFdnT0tVOXhGQ2tuVmZzZzh3RngxbEFxWVpjRFVzTXFaUdIBxAFBVV95cUxOTVF5bm9OTlVsSXE3T1Y5SWMteXFzRkRmUG1ya2o5SGt4bDBHa2lNYTB0X3ZKUHNsU1R3a0k1Y2Nlem5FeTNvWWlQbVEzSEo3RjRINzZiaUg2ZHludGpzTm13UVlnYXN6T0p6cUg0R1VaSktuN3VrTVJmRUFia2NBVnhiR2NpaFVFMFlZZm94b2R3TV9WTVFuWjdXZU93U0NlVEIxUW1JX0dfa0VZTnJ1LVBQV0g1NXZ3RFBhN0U3b2t5aDRI?oc=5"
+},
+{
+"date": "2026-11-03",
+"facts": {
+"Amount": "$10 million",
+"Company": "PowerUp Money"
+},
+"firms": [],
+"g": "indiawealthtechplatformpowerupmoneyraises10mledbyflourishventures",
+"id": "powerupmoneyraises10millionasitlookstoscaleailedwealthmanagement",
+"sectors": [
+"Fintech",
+"AI"
+],
+"source": "Moneycontrol.com",
+"title": "PowerUp Money raises $10 million as it looks to scale AI-led wealth management",
+"topic": "Funding rounds",
+"url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZVlzWmkxV3NuWWZHUUtDZWNGX1ZVMDdsN1FkZUgzdDBrWjM0QVR4M2JGcEdtOWFmZ3JpREw4eXhVeUJiSFdCelVRbS0tWTJtXzdwMXJUOF9wVzBIVVpMZ3ZHYmZ5YjBLYUMwSGowLU1TbnJvN3IxV294NWlDWUNSUm9lVTZMOUFLUVQwMC1DSFhlVUYwVEFudC1ibVBpaG9UdkxwYlpUbkdKVER2eDJGUlViY3lSbFZueUNqUDl1RnhqMFVLS0JVSUVZN052V1RFR0pCeUNn0gHbAUFVX3lxTFAzYTY0cGh1blppQm4zNEc5TWRiMzF4ZW00S0hYbEotQXhISjFIWEZXNE5PaWpnRExVMkhKTEZuMXNDQ3pNTlJoRFFjb2dfTVRNWHMwa09LWDNDNVdpY2tEeWtQa2Z3Y3RCdmF4X2pUYXpzWmVqdm5DbE1QODNHVW93eW1xcUJ6ZDJoREhxZmh3ejZvOWQ5WTFvN3pUS2ZzMlFGTTRERC00N1pCaVRfS08xUnpfcTdrMklpSDVYVE1nMFpENjhVbUhBZGt1alZmakN0RUdlNDNSQkJBYw?oc=5"
 },
 {
 "date": "2026-11-03",
