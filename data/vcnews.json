@@ -1,5 +1,35 @@
 [
 {
+"date": "2027-01-02",
+"facts": {},
+"firms": [],
+"g": "usspacestrategyopensopportunitiesforindianstartupsbutraisescompliancebar",
+"id": "usspacestrategyopensopportunitiesforindianstartupsbutraisescompliancebar",
+"read": 1,
+"sectors": [
+"Defence and space"
+],
+"source": "The Economic Times",
+"title": "US space strategy opens opportunities for Indian startups, but raises compliance bar",
+"topic": "Funding rounds",
+"url": "https://economictimes.indiatimes.com/tech/startups/us-space-strategy-opens-opportunities-for-indian-startups-but-raises-compliance-bar/articleshow/137230135.cms"
+},
+{
+"date": "2027-01-02",
+"facts": {},
+"firms": [],
+"g": "upicapreprieveeasesconcernsaheadofphonepeipomdrcouldbolstervaluation",
+"id": "upicapreprieveeasesconcernsaheadofphonepeipomdrcouldbolstervaluation",
+"read": 1,
+"sectors": [
+"Fintech"
+],
+"source": "The Economic Times",
+"title": "UPI cap reprieve eases concerns ahead of PhonePe IPO; MDR could bolster valuation",
+"topic": "IPOs and exits",
+"url": "https://economictimes.indiatimes.com/tech/startups/upi-cap-reprieve-eases-concerns-ahead-of-phonepe-ipo-mdr-could-bolster-valuation/articleshow/137230407.cms"
+},
+{
 "date": "2027-01-01",
 "facts": {
 "Company": "Zepto"
@@ -5109,6 +5139,22 @@
 "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcENJbERKckRlS2piUlNFWjRoZVRXMml3OW1CcmhXRV9DcWVvTGl5aXliekhxQ2ZzWjNFbUJ5OWFoeDAwMlNmdkprMzMwUXFMMWZNUFZOYmdmRkc0ZW4tUTUzOURkTXJPRklWSXl2bE5ZZVVUaWdZdXFMQzVhSWp3bG1fSXZBQUtwM2pfcWFIY1NMckJJRE52a1d4cEh3QVhYTkU5RzUtQ3hRWTI0VV9xMGJwbk1hWmhRVXRN?oc=5"
 },
 {
+"date": "2026-12-19",
+"facts": {
+"Company": "Battery Smart"
+},
+"firms": [],
+"g": "ipoaheadtigerglobalbackedbatterysmartfilesdrhpwithsebiforrs1650croreoffering",
+"id": "batterysmartfilesdrhptoraisers1650crthroughipo",
+"sectors": [
+"EV and energy"
+],
+"source": "Entrackr",
+"title": "Battery Smart files DRHP to raise Rs 1,650 Cr through IPO",
+"topic": "IPOs and exits",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUWlaSWlOUVRJUjdpLWt3dWlMRDJ6MXNfaG5xd0JQb29DSElBMDBacGlCT2M5bHduUzItOUVYVGtHLXJXc3ZBa29qc1I4LWxKWDRVX1Nic215YzBKclVuaWRaNW1Qd19iaV9UNmp6UHZWdGZOVjBQR2c3V1UxWGdqX1JVSzVRTE9GYjk2RGpjcWt1anNMdmfSAZYBQVVfeXFMUFFpWklpTlFUSVI3aS1rd3VpTEQyejFzX2hucXdCUG9vQ0hJQTAwWnBpQk9jOWx3blMyLTlFWFRrRy1yV3N2QWtvanNSOC1sSlg0VV9TYnNteWMwSnJVbmlkWjVtUHdfYmlfVDZqelB2VnRmTlYwUEdnN1dVMVhnal9SVUs1UUxPRmI5NkRqY3FrdWpzTHZn?oc=5"
+},
+{
 "date": "2026-12-18",
 "facts": {},
 "firms": [],
@@ -5176,6 +5222,22 @@
 "title": "SaaS company Savitar Enterprises raises $45 million from RMB Capitalworks",
 "topic": "Funding rounds",
 "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZ1JVY2daOFlMVGs0bEZYSVZCNk5MalJFdjZWMzlXb1RyYkh2VjU0a01CMzRSQ3BnLWt6RXhtNFlKM0d3bTl4ZHp4Yi1fX0ZtTm84WFMwdGZQN191QzlubWlPMTFKc0hOajJLbnFyLWFNZ3dEdUNINnFKZzYwYm5LbFB3ZU5UcWRfXzl5cjhSVmxlTWFVdnBvVjFpX1E3MHJqaWx6dF8wYmhHekR3VDVUcUlHdXVyYWdQQlk3Y211cFpfYjdINy1QZ1IyaXh2S0JZN0tJ?oc=5"
+},
+{
+"date": "2026-12-18",
+"facts": {
+"Company": "Peak XV Partners"
+},
+"firms": [
+"peakxv"
+],
+"g": "peakxvsequoiasellrs1636croreworthofhonasashareshsbcmfmorganstanleynorgesbankamongbuyers",
+"id": "peakxvpartnerssellshonasaconsumersharesworthrs1636crinbulkdeals",
+"sectors": [],
+"source": "BW Disrupt",
+"title": "Peak XV Partners Sells Honasa Consumer Shares Worth Rs 1,636 Cr In Bulk Deals",
+"topic": "IPOs and exits",
+"url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcWVxLWVhTTRfYnlmTWVMeUFZbE5jUjdaRXVoSzdWd0xwaFpycTZkblhzZHoxZTNXZlUxN0RUaFVHS0pXaXFtbDhLMm5iUm05ZkF2bHRmVE5mMHo0bm1Qcm56RFZ4UEtrZ2NlQW96ek1uRE9aT0JlYjhudFh6SDJzU1JDX1d3REFFQ3d0dXdCdnMwWlZ3eW5WZHVnelhYVThJbmNzQmVRYXk5ZmFnWnA4Wnk3ZGZyM2N5Z2c?oc=5"
 },
 {
 "brief": "oyo",
@@ -5675,6 +5737,25 @@
 },
 {
 "date": "2026-12-17",
+"facts": {
+"Amount": "$3.7 million",
+"Company": "Kello",
+"Led by": "Peak XV",
+"Round": "Seed"
+},
+"firms": [
+"peakxv"
+],
+"g": "airecruitmentplatformkelloraises37millionledbypeakxvpartners",
+"id": "kelloraisesusd37mnseedledbypeakxv",
+"sectors": [],
+"source": "Entrepreneur India",
+"title": "Kello Raises USD 3.7 Mn Seed Led by Peak XV",
+"topic": "Funding rounds",
+"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWWk2OGZremprZWt5QWQwajZseFVsZHpRZ3dETEpvcTEybnRELVZ1eWNIeUVqdDNsTnlIS0J5c1h3dlNNcXhlR0lTS0NsU20wREZCMTNlaDBSbE4xRlo0N2ZLN2xvLVlVUkZmb2laQmhmZ2RCbG45VUt5NjFFQUEyRUFYVDNyWEZxNDdjSk42Q3VQMkFWS3B0SFRyaw?oc=5"
+},
+{
+"date": "2026-12-17",
 "facts": {},
 "firms": [],
 "g": "indiasdeeptechambitionscollidewithitsvcsriskappetite",
@@ -5696,6 +5777,18 @@
 "title": "How 'high-pitched' tax assessments and tax notice risks are pushing Indian funds offshore",
 "topic": "Policy",
 "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMmJwWmRqQTB1NmFxMk5jaDR0Q0RhNkhjMFh0dWZwZVlKdHp3bjNIMnUwdlY4RlY4NmNiME44azRIcHdPSHNsTEtjYkFsUGNOdjJzYUdjMFRLN1ZqV3ZQbUxRTk1oWUlidUIxd1pJakt3ckhfLUJyTThhOVBaV24wQlc2TEUtLTdKVF9oSmNfLXNIdmJnSllvM1g0cmZvMWFHZTg2RzBSUnVwWEFNd3JNOG9YS1NWd2Y5Z1NTNHRwRHFnbzdleC1KQ19tTlY0MkVFZnZaRnZkcnpLMTdwQU8ySXJpTGlNUmvSAewBQVVfeXFMT1BEZmRFTWlTNWNHdldyUVBjRk56b0hMUWJ1SHN6d0g1eV9kTy1Pa1ZjR3diRXM3V1ZJempiWkRCbkFwMFZHN3JUYktXTXd4VmVPdzBNMzlPVU9uZ3c3YkIwRGNzTWlOOE5sUW14dlUxd0EwMFRkTjE0RXpWcGtMQmpVNkR4cDhxd3pvbzZySGVGQnhobG1XY0dTYllRMDVJMmplSng4b2lHRk82NkYxZk94NmtzdnVPcWtSSk1BclJ3STQyd1NxT3FXaGs3bndub0NYcjZfTThVaFNEWF9ReVo3UFpQckdGYmtHaHM?oc=5"
+},
+{
+"date": "2026-12-17",
+"facts": {},
+"firms": [],
+"g": "fiberaisesrs424crfromanchorinvestors",
+"id": "fibeshareslistatdiscounttoipopriceonnseandbse",
+"sectors": [],
+"source": "Entrackr",
+"title": "Fibe shares list at discount to IPO price on NSE and BSE",
+"topic": "IPOs and exits",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVkhScS11VWdWQ0ZNWWRQSG9ESHlDcTI1dWZObUlFVXEwQjhnX093b0UzSlZqSWhkZnJWT1N4Q2w3TWQ0NEY4SHlWQU93MXdWQVhmdE9Bak9lR0pfVzViV3U5WlNERjd2ZjhLbFRDWHRMczgteTdvOV9WQjl6eDV3SWt1WUZKeFgyY1ZnVzdlY2h1dlBaemfSAZYBQVVfeXFMTVZIUnEtdVVnVkNGTVlkUEhvREh5Q3EyNXVmTm1JRVVxMEI4Z19Pd29FM0pWakloZGZyVk9TeENsN01kNDRGOEh5VkFPdzF3VkFYZnRPQWpPZUdKX1c1Yld1OVpTREY3dmY4S2xUQ1h0THM4LXk3bzlfVkI5eng1d0lrdVlGSnhYMmNWZ1c3ZWNodXZQWnpn?oc=5"
 },
 {
 "date": "2026-12-17",
@@ -5725,6 +5818,20 @@
 "title": "DSG Consumer, two other VCs hit a bonanza as Kwality Wall’s scoops up Go Zero",
 "topic": "Market view",
 "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOY25BcEcyeUpDUkw5ZnFPcndNRThxT2ZWTWJVZHh4eHFLTG1MZTVySzY1NF9odXlrdVp4V3ItSG4xYVdQbnJGZk1wN2NWeU1PUDRBUkdvazM2VjFVMEYySjZrVG56Mnp1dldObHI3THY1V0IyX2JtU1h0R1h3UUhkZGJnVVZuUkZ4OGctQkttaDBza3BWdEREbGUxQjJIbmRQdXfSAaoBQVVfeXFMT0ZfSTJQMktXc3Z0c01WWTJjMjk4ZkRZSXlDRlYxdHh6WV8yUUE1QlBGVXJseDNDR3BGczZWeEhKdE9yQUxqNktFUTItZkNfRWlqTU5KZEtFeWNzYm9MYnpsYXFJZWFpSEdQQVRfalRxdEstQlhXVVJCS3NJSXZYTWhoaktKWnE5RW5WT1pEZ09Qa3drbG96bjh5VTg3aVcyWnp1TXhhWXFzcXc?oc=5"
+},
+{
+"date": "2026-12-17",
+"facts": {},
+"firms": [
+"a91"
+],
+"g": "a91partnerstomake14xreturnsasatomberginvestorslineuprs905criposelloff",
+"id": "atombergipoinvestorsmintbigreturnsa91partnerspockets442cr",
+"sectors": [],
+"source": "Inc42",
+"title": "Atomberg IPO: Investors Mint Big Returns, A91 Partners Pockets ₹442 Cr",
+"topic": "IPOs and exits",
+"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUEJWX3RzZjJzR3FtTEJCOVo5eWVBWlluQ2IyUkR3ZXlmcHR5N3g3TVNSSmxHZm14TjBhRFFsS0F4RkttWjc5RElXdUdHSTZ2cjctQ2U2YUhBSXoxeXVrSzRMbE03MjVvbkgtM25sT3lDSzJyZjBPOG96LTZFbElnOEFZREtBUE9WdHplLWtmSHVyTUQwR3VsX2FORkdkWWdNWUE?oc=5"
 },
 {
 "brief": "artha",
@@ -6049,6 +6156,36 @@
 "mettle"
 ],
 "g": "formerpeakxvtriolaunchesmettlecapitalwith335millioncorpusamongthelargestforadebutvcfund",
+"id": "formerpeakxvpartnerslaunchmettlecapitalwith335mnfund",
+"sectors": [],
+"source": "Entrackr",
+"title": "Former Peak XV partners launch Mettle Capital with $335 Mn fund",
+"topic": "New funds",
+"url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSjVDa19MUjhUZ2E1UTZyM2dOOWlRWnozNjlxTG9aVlVDM2t0OFpfZFNSUW9DWXJTRk1KZlprN2h6b2owVE55a09RY254aHU0b25kTkI4UGZvWUFoVDZJWXJ6eXdVU25zMDQ5N2VERmFmUlV6X1VwUzBpSkpvbmVtTWdvSXNtTEZkTzJibndiZEJUbi0tcmk1b0hHN1ZJd9IBngFBVV95cUxNSjVDa19MUjhUZ2E1UTZyM2dOOWlRWnozNjlxTG9aVlVDM2t0OFpfZFNSUW9DWXJTRk1KZlprN2h6b2owVE55a09RY254aHU0b25kTkI4UGZvWUFoVDZJWXJ6eXdVU25zMDQ5N2VERmFmUlV6X1VwUzBpSkpvbmVtTWdvSXNtTEZkTzJibndiZEJUbi0tcmk1b0hHN1ZJdw?oc=5"
+},
+{
+"date": "2026-12-16",
+"facts": {},
+"firms": [
+"peakxv",
+"mettle"
+],
+"g": "formerpeakxvtriolaunchesmettlecapitalwith335millioncorpusamongthelargestforadebutvcfund",
+"id": "formerpeakxvexecsvcfirmmettlecapitalfloats335mnmaidenfund",
+"sectors": [],
+"source": "VCCircle",
+"title": "Former Peak XV execs’ VC firm Mettle Capital floats $335-mn maiden fund",
+"topic": "New funds",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQYjd1TzluaXdPVENUX2p4Q1FHZTQ3STVqeS1nWDU3d1ktN24zeTdEWTdQa3Fxa2lKbmhsUnVzQTFfSXFfMWJyZ0NJU3Y3d0VQSTZHMFVEZDZ0c1BDeW4tWm1WU2tSYUtUZVBoQ3pqT1FsTXZTbG41Y0Zma2p5SDNEZWszLURoRlFrdWVkNzU4TEJlMUp2RHpadtIBoAFBVV95cUxNZDZjSzJwT2xuSnNvdDhFOWstcGpEOTFXUFZQZFdlMFdfSXVWbEdRcjZnWDRVeWdYTXk2SGVlbUgzTjFaMmpxa0twdXJraVNKU1FWQWxEcUJUZ19uS2NOTWxYRXc5RkJ3eEowLTk4Qi1XNHZ5Vk1XQS1mUHAydTNsSFN0UzJiSjFUX1UyYUJ5WFFyb1Z4eVg2RWVWWDdHaGhF?oc=5"
+},
+{
+"date": "2026-12-16",
+"facts": {},
+"firms": [
+"peakxv",
+"mettle"
+],
+"g": "formerpeakxvtriolaunchesmettlecapitalwith335millioncorpusamongthelargestforadebutvcfund",
 "id": "expeakxvmdsmettlecapitallaunches335mnmaidenfund",
 "sectors": [],
 "source": "Inc42",
@@ -6172,6 +6309,27 @@
 "title": "Ashish Agrawal, Ishaan Mittal and Tejeshwi Sharma raise $335 million for Mettle Capital’s maiden fund",
 "topic": "New funds",
 "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQRHpmcFRqZ2NFbjVQZmMzU1RTRENGR3U4ZmgxQkxSQTdTU2QyaFl5T01FVEczU2FjN09nMnRycGpQYVA3dTljV08yejhldWo5b2JPSXloT295aE5PSF9jUGRRQnpab3ZySXd2UlZNMVhoVS1KYkZEdzlWZ1lpeFBWdTVSMnB1UzB6Zm5UWlEtc21seXRsbTZ6RnlTZ245R1VCc0lwRy0xV0hBYW9Na1BWVUNMalVXNlFldVgwTk51OWlGb2oyaU50UzFYYm1fdDZYb3Q4S0w4SDJnY3VRUTVod2ktR2JfN1lEZG85LUwzb3E3cks1dHfSAfsBQVVfeXFMTnpQSDRLZ0toUXV2UEJBdHJaRkxlaTlXQnc4TWhQa0pGLXg0dDB1MlZab1JpbEwzRzREcFcwRjlqMEx5RE1pNzlXWTYzdjJ3Smk4dkVRUzhGcjFURkNnZXFlLV8wWmI1R3N6MUkya0t1ZE9xaFJzalRWMzdhdTlfT1dJdlJ1S1NwaHZUYXlDWFB5aVhtZDRRVFNocHAwQy1nUGFhUDd1QlBWZWJPSDJnQ1hDbGZUYU0tY29FMENtNnZmR3A2b2RiNjhpVnNxRDFDRXlobUM4T2Q5SUl4bUY2emtkbVpyY2ZpUWtTYmRtUG5DUDR5SHhBWkJpdWc?oc=5"
+},
+{
+"date": "2026-12-16",
+"facts": {
+"Amount": "$6 million",
+"Company": "Aktoria Robotics",
+"Led by": "Accel",
+"Round": "Seed"
+},
+"firms": [
+"accel"
+],
+"g": "deeptechstartupaktoriaroboticsraises6millioninseedroundledbyaccel",
+"id": "aktoriaroboticsraises6mnseedroundledbyaccel",
+"sectors": [
+"Deeptech"
+],
+"source": "Entrackr",
+"title": "Aktoria Robotics raises $6 Mn seed round led by Accel",
+"topic": "Funding rounds",
+"url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYlRldW1uVVVXR2UyeWtFZThMcW1BWWFZZVRkcUFnUTZxZ2pmSUxYNTNuemNNSlVEd1NjZ0MxVjllZlc2elBTZWJvb0RYR3ZzOHhkeGFyOEdEN3hWMkN5dVRlTXVBWWtVLWtDZUNrVmZvampnV3RuaVlNMWZ1MnpPWmhlVFo4aEZUeEtEcVZ6bGFud18wNWfSAZYBQVVfeXFMT2JUZXVtblVVV0dlMnlrRWU4THFtQVlhWWVUZHFBZ1E2cWdqZklMWDUzbnpjTUpVRHdTY2dDMVY5ZWZXNnpQU2Vib29EWEd2czh4ZHhhcjhHRDd4VjJDeXVUZU11QVlrVS1rQ2VDa1Zmb2pqZ1d0bmlZTTFmdTJ6T1poZVRaOGhGVHhLRHFWemxhbndfMDVn?oc=5"
 },
 {
 "date": "2026-12-16",
@@ -6354,6 +6512,20 @@
 },
 {
 "date": "2026-12-15",
+"facts": {},
+"firms": [
+"nexus"
+],
+"g": "nexusventurepartnersextendsgainsfrommultibaggerbet",
+"id": "nexusventurepartnersextendsgainsfrommultibaggerbet",
+"sectors": [],
+"source": "VCCircle",
+"title": "Nexus Venture Partners extends gains from multibagger bet",
+"topic": "Other startup news",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUlBHOXY4QUZYSW41Z3B2dk9IZUlUclZkZEMtQmpkT09WZGkwalRHbm5CWFU4WVNQU3N1WERWVFJPM0daYXlTU0pYeDlzWmtRbko2NkwybElBd0dPdGR6WXlLdWRlSFNLX1pJenpCZHc0bE1jX2pDSktwQW02NGFjUGZDcWRyOVVG0gGQAUFVX3lxTE51VDRPV1VFY0FFY2VudEVxUTc2QjR3N18wZ2pudDB0YzVPZUV6cThGaUo5TE5wSWlQZEpiVWJZUkE0dWEwalRvZlpNNWZ2dlNZWHI2ZEt4Tng0WlNuMkd6SlZEWTItVnY2aWlmR191cm4waDdkc0pweVFnV29XajhyRnc1OU9BcEY2Tzl0TWhBOQ?oc=5"
+},
+{
+"date": "2026-12-15",
 "facts": {
 "Company": "Mettle"
 },
@@ -6363,7 +6535,7 @@
 "sectors": [
 "AI"
 ],
-"source": "Bloomberg",
+"source": "Bloomberg.com",
 "title": "Mettle Closes $335 Million Debut Fund to Back India AI Startups",
 "topic": "New funds",
 "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZXhSVkd4OTJvbnFxS0lRMktKMXR1WUE1RU15OVgtOU1XM2Nrck83cUk4RlpRQ3Y5UDl4UXZERllFUXZVdzd1MnA1LXcxcUtMUlhoLTJIV2Yzb21aSG56UDZ6SVpGMWNrNm9KVjczWElZTDliRkZ5YkdQUHd2RmdadzRLV1p6OFZlVEYta1dOTWw2ZWhBYVZHNkxQcTBlVU91a05XVzBGZVc0bFphRVJQbFA1WQ?oc=5"
@@ -6411,7 +6583,7 @@
 "source": "Fortune India",
 "title": "Former Sequoia investors launch Mettle Capital with $335 million debut fund to back Indian startups",
 "topic": "New funds",
-"url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxORjJHOWNfbDhaTHJGaHppT0h6RXp2Nmxld214MEp4eFNIRWhSbmVVYTYtYkhMOXFLQmxjdXZjcHZlb05TbjVoVnVMQUJUV0ZBWjNVYnVFWEZHeTJ5MnFabnBYd1pBR1lIWjNpS0l3b2d5ZTJPSk5GOHRoNndWbUtFemthVV85blJHUUxtUVZXblpRaGJpbFgzYkNPUjlRS0VGakE3RVQ0Q1I3bnZMVFZ2NmZNaUIyT0Q1dXBOREZsNlVQbnpoSTJMWHVfRzF2T0xMa1ZDbFRqRkZYQTJjT1hNUUlOTU9EVjFMaVZyRzRHN0tTUXVMb2xz?oc=5"
+"url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbkRYTl9GUDhGenBJZW9vTWlqUHdsSmJZQ0x4Y2M0N2RLS0VuYThuQW9RWDlRaFhrUF9ZeklnSmxjVXZwcW1Reml0TW45QTZSZk9GWXNEOGJUS2E2MHJPNWd3UkxHbHI3RjVmZnB2aG1zLTZUMUZlaDBVcFlvN05CRkRwcTJDSURfSjNoZ05WOGpLUkpISFdSdk9pRzRlNVBkNXFCc21XVERZdHg4a0NvXzJ5OXBoOEZkWWhTaHNLQk1xaC1oNGNZS3VGZVNTeEtIWkFBbnZoMC1ZT1dDSTFlSjVR0gHvAUFVX3lxTE9NdmlHTHZPVmtNRHotTWx3M243QjJfSzA2aWlCRFpKa25STUtSWm9UeE1CRGw1c3YyNXBId18xZVhkd0Q0Mk4yR1R1MjJtcnhrMm1Hekdfcjhab1FmWGp0VDRaYjltSFR6aWZYbWs2dWs5TzFqUWsySDZQV1NzR3VTVEFXN3NVby1uU0FzWDdIWkRqZU9Jd1VLTGY1LWZ1RDh2ZV93OTFSekdBYWZLWGpoalk1SnRrbjAzT19NWDFidU54NHRiNkQzY3gwNEppQ3I5a0lEUEVXSWVlWVF1QktrOFFhRzRXVlRncXdSMlBz?oc=5"
 },
 {
 "date": "2026-12-15",
@@ -6536,6 +6708,24 @@
 "title": "ASTRM Raises $8.3 Mn Led By Elevation Capital To Build Defence AI",
 "topic": "Funding rounds",
 "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM0wxdUV3YWtGSlRoLTdjaEQ5cWstdUtmeXV3QlBfWUtHa2VuUWpfVE5FOFJicnE4MU9IYVhMV3NiVlRPVmp5bjVZbzZZUWExNnZIWjRyMkVwU05xLTF2cGNtb3NPcU1sWmszVFlrODR5RUw5VTkzQ1ctLTV0d19OUXVpanU4ZkJFdGhJUEhMYmI1anloOGhsYjdwdzVlak4xUDZNeDU3UjI?oc=5"
+},
+{
+"date": "2026-12-15",
+"facts": {
+"Amount": "$8.3 million",
+"Company": "ASTRM Intelligence Labs",
+"Led by": "Elevation Capital"
+},
+"firms": [
+"elevation"
+],
+"g": "deftechstartupastrmraises83millionledbyelevationcapital",
+"id": "astrmintelligencelabsraises83mnledbyelevationcapital",
+"sectors": [],
+"source": "Entrackr",
+"title": "ASTRM Intelligence Labs raises $8.3 Mn led by Elevation Capital",
+"topic": "Funding rounds",
+"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdko5dTFiX3dDUmI5cUs2ejdJaUg5MktoaTJ0cFpkZzBPVGZJMVNGR29xM01uckZaS3BVUGlvMEFGTDhpUEtiQTE4R2d2dXppb3Z4SDB5NWhhMjJ0Vmo1NWFXTTVjUWYycExDbEZDRi1MN01UTjNYLTFoV05pT2YwTEZwUG10VGtIWDNYNTkwTVBNbkh4U2Z1YnEtOTJMajF6MGfSAaIBQVVfeXFMUHZKOXUxYl93Q1JiOXFLNno3SWlIOTJLaGkydHBaZGcwT1RmSTFTRkdvcTNNbnJGWktwVVBpbzBBRkw4aVBLYkExOEdndnV6aW92eEgweTVoYTIydFZqNTVhV001Y1FmMnBMQ2xGQ0YtTDdNVE4zWC0xaFdOaU9mMExGcFBtdFRrSFgzWDU5ME1QTW5IeFNmdWJxLTkyTGoxejBn?oc=5"
 },
 {
 "brief": "licious",
@@ -6732,6 +6922,25 @@
 "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdV9pQ2NsYVFETWlUN3FLQkdNMUYyRkNsSWNOMGNBSTFqVGhRU0pZVHhxNzUybHNwWWVubjFvN25TUVlIUDAycjVkZ205QVZ6NXdVRHRRbXNCc1dpLXc1cjhSRklpNGdmRnFDbHhIbTB2T1dlOVB0TjZoN0VNOGtDdUdPLWY4eWVwY3ZPbWVFcDdzQlVB0gGUAUFVX3lxTFB1X2lDY2xhUURNaVQ3cUtCR00xRjJGQ2xJY04wY0FJMWpUaFFTSllUeHE3NTJsc3BZZW5uMW83blNRWUhQMDJyNWRnbTlBVno1d1VEdFFtc0JzV2ktdzVyOFJGSWk0Z2ZGcUNseEhtMHZPV2U5UHRONmg3RU04a0N1R08tZjh5ZXBjdk9tZUVwN3NCVUE?oc=5"
 },
 {
+"date": "2026-12-14",
+"facts": {
+"Company": "Skillmatics",
+"Investor": "Premji Invest"
+},
+"firms": [
+"premji"
+],
+"g": "premjiinvestleads600crinvestmentintoysandgamesbrandskillmatics",
+"id": "premjiinvestleadsfundingineducationalgamesmakerskillmatics",
+"sectors": [
+"Education"
+],
+"source": "VCCircle",
+"title": "Premji Invest leads funding in educational games maker Skillmatics",
+"topic": "Funding rounds",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSWFFa0R3VW4tTkZUUTlzcUNFOUdyaFlvM19ncHFtc0pOYVBfXy1PVEFlUnpvcnZjUlEtODR4NVRHM1FkaWVXYXdOWkU5U3NQWUczYW40NVFMOE81b05EcllETVQwaVJIUmdNam9VenZraUVMMkZjdlNDZWZJMjJVeFloWkI2WmdSMks2YVU5STdzdmhX0gGcAUFVX3lxTE5Gb3pyR1JNRzFoWFlDYUNfTV9BTkpuVklIS3A3TjF4aFN3MFJkU2pzNEs1NTJnZW5rVzlsWG9ncFp2OVpDa0JIdkJPSXhldWRyNC1XOVRDRzhUZFFSREZ6bFZjWDZvUmlETE1EQkl3ZV9zUkVzS3NrWUl0eGtZVFBtOGRERU14cDJsZWFvLVdHREMwdnB5N1MtWTFkUw?oc=5"
+},
+{
 "brief": "skillmatics",
 "date": "2026-12-14",
 "facts": {
@@ -6870,6 +7079,20 @@
 "title": "FreeFly Raises $2.2 Mn In Pre-Seed Funding Led By OTP Ventures, Centre Court Capital",
 "topic": "Funding rounds",
 "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc2Q3T1NsazdnR2RMVHFtMVgwb1NDS1Y3Qk94VzBFeEdhT3MwdGt3bGZsY3g2dENWNkVvb0ctQlBMdVJNLTRNOHFBS01JaVQ5Smh0VzlHRDJTbWJnTVRURmdZNFRhOGY4ZnZMTkcyb2hKd1g0MlVDWFlybkw4c1ZqSGZwM1N4aG9vZHJOTUVqcHFfNUdHWjB6Zm1tVGMwVmVKb0pLM0xsQ0ZqcFhXandzS3UwM0RELUFJVExfdThHakE?oc=5"
+},
+{
+"date": "2026-12-14",
+"facts": {},
+"firms": [
+"accel"
+],
+"g": "edallegesfdiviolationsbytigerglobalaccelinmyntracase",
+"id": "edallegesfdiviolationsbytigerglobalaccelinmyntracase",
+"sectors": [],
+"source": "Inc42",
+"title": "ED Alleges FDI Violations By Tiger Global, Accel In Myntra Case",
+"topic": "Other startup news",
+"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUUllbkNLZG50Z3BmVi0tenRlaHRiWlFoNWFWLUtpZWxSR2JfaElrbXExSUdTV2htWl9EQUk3TXFpSXpFMzF1VWZNSkEtTFJua1J2YklvRkplTVpyVGZrcXAxRDZLdjFiNDlfQWhoVFVhWmFJbDUzZ1NybjZEa3lIQTVCSmNQRGI4ZGVKcks5bw?oc=5"
 },
 {
 "date": "2026-12-14",
@@ -7098,6 +7321,21 @@
 "title": "Private market investors shift from paper valuations to realised returns",
 "topic": "Funding rounds",
 "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQNlBFSFdMbFdDcUZCM3BkUzk3MWJ5VFhkYi1oSWV1Ylh4TUl0dndZQnZqRjdTNE1YQjlJQnp0c1pqeUgybHhpV0ZlRFM0M1RwVTRSTXczQ0xWOXh4MGQ1LVlmMWhheXd3YUJlUDVjWTBJMVhtSGpSQmhaTGt4Qy1WTlAtWmZFODk5Sk42aTJHeUlDUkVOWWxpZjJSTXFpNXZHeG5jUzFDQ1JiNWNvQmc0WWNnYWtfR2N5S3hxMzhWd1BEYl9JV3VSSU5wTnVmbmFFemxN0gHYAUFVX3lxTE5DY240RVowSWxyZzVseHgyLUNmV1k2NW1kaGh1RWZUMVk5aTF0aDZvVkpQZlVXRUgyaHZrN2tyRGVWWFZhYXhEZlJjZVJUNktZdFB0R2hqaXFNTDFpQ19tVWl6dXBTRlE4MEVPeWFsN1UxWGdITUhXSlRaRjU4Y1NCdTFqc090Yl9vSGY3bG43blNaUHFGQ19tWF9iS2pPMVhDb3BCcVFIZDhiSFNFYXdHb25MOTFVbTZGZllBSy1aZ1dRTlU2RnpkcFpEYkxzQkU3YTZVd1l5TA?oc=5"
+},
+{
+"date": "2026-12-11",
+"facts": {},
+"firms": [
+"peakxv",
+"elevation"
+],
+"g": "peakxvelevationcapitalreap645mnmorefromthreeportfoliofirms",
+"id": "peakxvelevationcapitalreap645mnmorefromthreeportfoliofirms",
+"sectors": [],
+"source": "VCCircle",
+"title": "Peak XV, Elevation Capital reap $645 mn more from three portfolio firms",
+"topic": "Other startup news",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMXpfSC1IT1VQNTROSUxHaTdWMkR0b1RiZG51a0JOVE4xb3FhNzZTS2lTa3RicTNxNFFqWmg3WU9TenZpWE1LV2NlVGlHR3VQNHp0TTk1dEMwTEw1V3NxS05ibzE1dUZuSk5kbjJZOURwR19fT3B6SUluYmlxMkdSbFA4b3Y1a1FyVEJKaURkRS15NzIzbTVBbdIBoAFBVV95cUxNdG9hSm9POXowbm1nODNWLWNUMGJPS21uVlVVSnEwbUllV3VjanY4dWZad21ldS1yZ2tEa0cyUU12d0dzWWxkUzBkYks5UktyVVFDTXlzU0duWktaUGcwdlczQkpLS290UWdaR01PNGF5OW5UbVBWaDc1cDR5TFB0WVNKSGpMeTg3ektGalJmN0RUaG9GTzNXR25tREtyeHlp?oc=5"
 },
 {
 "date": "2026-12-11",
@@ -7354,6 +7592,21 @@
 "title": "Oolka raises $45 million in Bessemer-led round to scale AI personal finance agent",
 "topic": "Funding rounds",
 "url": "https://economictimes.indiatimes.com/tech/funding/oolka-raises-45-million-in-bessemer-led-round-to-scale-ai-personal-finance-agent/articleshow/136600544.cms"
+},
+{
+"date": "2026-12-10",
+"facts": {},
+"firms": [
+"peakxv",
+"elevation"
+],
+"g": "meeshobulkdealselevationcapitalpeakxvpartnerssellsharesworth1866cr",
+"id": "meeshobulkdealselevationcapitalpeakxvpartnerssellsharesworth1866cr",
+"sectors": [],
+"source": "Inc42",
+"title": "Meesho Bulk Deals: Elevation Capital, Peak XV Partners Sell Shares Worth ₹1,866 Cr",
+"topic": "IPOs and exits",
+"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNclE5MWR2QzdDMHBmTkd1VjZQck5TOEhXYXROeVVjdEdOTlQtUVFpQjhHQTRIcVZKSnpFRmdSYUtaWHZPYWJsTmoybnhRUFBveWd1RWZYLUVMSWFOVG1GTWpaaUdsR29iNHNpRm1hRFIyOThFcWZMMFJpZE16UWtJRkNBMnZJekhaMFdFWjBBdmhhYnhod2poc2xGX1FKdlJFTWdKVDZHMUcwWTFTbHFWbQ?oc=5"
 },
 {
 "date": "2026-12-10",
@@ -7656,6 +7909,22 @@
 "title": "Paytm shares fall 3% after Rs 2,000 crore block deal; Elevation Capital funds likely sellers",
 "topic": "IPOs and exits",
 "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxONzhoOWU2cGFMVmJDUmpZU05KZXI4VGJ1clhHaE5QYUxMWkdLZVFXeFM2MXlETWNtaHpBSmNUNFVxNHVJZzFIcnhZTEJLNVY5OTFodEp6LUlKWVFRVThuZzZUN0ExWkVYeTU0Vk9uM3Q0RksxbHhwTktWVXFoeWtMaTdtOENDMG9FN2FER2t1N0NHSk5DY3U2c2cwamNSSk5FR2h0Zjlfdy1lV3JHSkJqbFFJcmJUVng5OFVpb3dKdVlESTRxRExuSWUyMDAwU1JDc2dtYkl2STE3bFFMTE5Bckhkd2JpX0dlTS1J0gHwAUFVX3lxTE1wYnBTdGRyc1o3a1UtNW8wZHhjVHRJcVJUeTZ4WDRkQWl4REtNYWJ6dWdWcDNGOU9KT3NfVnlqMEFiNWJ5bHlKSGNmRS1RRnBzOW42cmc4WVFIWXhsMU5xYnhGMXByektvS2EtdVFhZ3lsMEVXLUtRdWMxVHpzY1dFU2NFcnN6Q2Z0R2UwdG5PTDhFaEE3ZU5PUDZyUmFjZkVVU0o2bl9iLXJOZzlXNmdtWXBCM0kzMnFSZFhNRWV4M0h1MDNUQW95WnBVWThRSXhLdXJSNC1NWHpDWU9vdjZQMXhfOHI0aEFjZjU1d2lHVg?oc=5"
+},
+{
+"date": "2026-12-09",
+"facts": {
+"Amount": "₹60 crore",
+"Company": "Basil",
+"Led by": "Vertex Ventures"
+},
+"firms": [],
+"g": "basilraises60croreseriesaledbyvertexventuresseaindia",
+"id": "kidslifestylebrandbasilraisesrs60crledbyvertexventures",
+"sectors": [],
+"source": "Entrackr",
+"title": "Kids’ lifestyle brand Basil raises Rs 60 Cr led by Vertex Ventures",
+"topic": "Funding rounds",
+"url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeGhmb2JodTg2RVpORkY2VWotbEZaY0NlOHpZSDFpRmRNcmYyRUhVQ1hsVGVjRVVkb191WERzV0VNakp5LWtrVW9kRXBPdTF2cTF2S3NLNnI4VklZaFE5X0lkcWZ6enYyQ1BjbXZhTHFUcTFmdnN3MTdUUHI1OXI4cHFaak8wTy1NTUpfNUl6WS13dFc5ZmVsUzdLV2g4UHRzT0HSAaIBQVVfeXFMTXhoZm9iaHU4NkVaTkZGNlVqLWxGWmNDZTh6WUgxaUZkTXJmMkVIVUNYbFRlY0VVZG9fdVhEc1dFTWpKeS1ra1VvZEVwT3UxdnExdktzSzZyOFZJWWhROV9JZHFmenp2MkNQY212YUxxVHExZnZzdzE3VFByNTlyOHBxWmpPME8tTU1KXzVJelktd3RXOWZlbFM3S1doOFB0c09B?oc=5"
 },
 {
 "date": "2026-12-09",
@@ -9056,11 +9325,24 @@
 "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbXZlbVJwNHByc3Nib19MS2N2bFVNMVlKLVNDTjJuT01GZXVNc2wyRG5aSVg2bnQyeTY2X2F4MkNZd05SUVV1TVZzOWtrak9NLVc1OHlkaGs0SWV0MWcyVTJWX0Z4MEd4dWpZUjhieURSdV9vM2dQTUtDSkRyeHNRYnllcjlwaEVieE1yVXpkY1lCb3VLOGo4UTFjNDdVWDVhXzRHUTBHdjZKQW1ZQzlsdzViSjVtd21rcmg0blhMeDUzbjJUNFJGYkNFdldmWlFvbVI1eDZDRU8wRDZMSXd1QUJGVEJBY0tmS1BtZ2ln0gHzAUFVX3lxTFBLUWRSS3BjeXZJeEYxSmVkUU8xbHI5bzY2ZGlWVHY3ZWphN0J3SUJUODBwelJqX2c5THZHTjFvNjRFU0JjRVJORDJnNnN3STJIa1ozQzdKRTN1ZFlRZXpXMGhVcVVoeE92NlAyUmZkWno0STlxdTZfQ3R2OVBndG4xTWtHMXVUVENJTE11MEZURU5VMHUwMmVodldIdUtmQU1JckVERE9FcXlIejlOUmdxR3o5VDJuQTNpRWZ6cnNQUElCREtVLUlyT3BLYmVnV0hfanZNWUhKZTEybnVZakxORFA1M1R1ckZDRFRXOWM1RHJZOA?oc=5"
 },
 {
-"brief": "tiecon",
 "date": "2026-12-04",
 "facts": {},
 "firms": [],
-"g": "indianstartupsmustcapitaliseonindiasadvantageinphysicalaianddevelopindigenousroboticstechn",
+"g": "itcinadvancedtalkstoacquireteawellnessstartupvahdamindia",
+"id": "itcinadvancedtalkstoacquireteawellnessstartupvahdamindia",
+"sectors": [
+"Health"
+],
+"source": "BW Disrupt",
+"title": "ITC In Advanced Talks To Acquire Tea & Wellness Startup Vahdam India",
+"topic": "IPOs and exits",
+"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSzJpa3JSVndwendmZmRoYUtqdk9vMDBaaGxoc2xnVkhHdFo5SW5pWFVsa0pZd3V0RzZWMjlsX3VEZ3hJbmNUeFdha1pBdm9VZ0tnR3lYRXV5dFE1NU5NVFZLVDN3d3AxN1hNdVpFUElDVnNpOHdnemhMZXAybEw4Znk0R3A2MXJ0TTVjbDNWdFZJSWJkT3hBNE50d3pSZEhqTkpNM1lMV0xNY1k?oc=5"
+},
+{
+"date": "2026-12-04",
+"facts": {},
+"firms": [],
+"g": "indiaisagoodprovinggroundbuttheworldmustbeouraddressablemarketvanikolakalaaricapital",
 "id": "indianstartupsmustcapitaliseonindiasadvantageinphysicalaianddevelopindigenousroboticstechn",
 "sectors": [
 "AI",
@@ -9070,6 +9352,21 @@
 "title": "Indian startups must capitalise on India's advantage in physical AI and develop indigenous robotics techno",
 "topic": "Other startup news",
 "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPeldLdklHY19KdnU5NFEtQS1XRnc1WFkzZ0ktaXRnS216Qm9SQ0ZzbEdVSDYzRG9QUHpnQjRCUWNhVWtuQ3lvTTV0VWhYXzIzZjQ1Smg3SUhUV19uMjJUOENweXdrQ0hVbWZ6VkRoRWktM2FseVpsaGRDT1lrNjEtcXlUUTA1RjdQOG5xWW5PTkliOU9maFpjUnFQWlpOczdtNHozYURERmRFS0dUZnFLck1fMm9oVW82aHdmTndmZDJXZHpiZzZpVDZOZ2JQTVBnakE0M3FVeFRHNkM1S1E2VjNNMnVhS2lIYVZQaVhQeEVPZ2tRVEprdjNYN1E0QWpRdk02d2NxT05xSktaM2NYVTE0NEtPaHFiUU5pZlNETGZLMEZTVXNYMmt6WUpKaEcwbHlkSlZ2VGxhQ21wbFZmZmNuUEIwRWpQRWlNb9IB0gJBVV95cUxQdXdkdXZEVFB1YnpsSFM5dkh1TGZCS1g3cjdNTUc4dkdGanphNmhLeHZXMHlDUlhwalc3ZXZSRWVnSWdVak1yekhFZnVnaTdJZmFpZF9hMlFaN0VKUTl2ZVMxU3E5TlBkMzh1c241aHFwMTZmSE0tamNiNHp3cGxVTW9XSGRTTWdqVWJQOWFucURsTEpsLW1NWFZmN3RtcTg0eGI1cWFDMEQxYkJnd0dHVTRReDhtSDF0RzNrdGFhcDZaSlozY0dqVXFNczUycWxuemhCczlkTU1kRWlSaEt6WUpmVUFjMWdQc0lqbk9ZdzZPQWFIeFBPbVlxU0g0ZDFWem9vUFVFSFN6Z3haWU8wLXFINXF4ZVNNSmJIaGVQcnk0OWRPbXZQWlNjZGREWURHa29hM1dad3dORGNfUW5XOFMwdXJOVEYtUUN4Q1NjRXhTdw?oc=5"
+},
+{
+"brief": "tiecon",
+"date": "2026-12-04",
+"facts": {},
+"firms": [
+"kalaari"
+],
+"g": "indiaisagoodprovinggroundbuttheworldmustbeouraddressablemarketvanikolakalaaricapital",
+"id": "indiaisagoodprovinggroundbuttheworldmustbeouraddressablemarketvanikolakalaaricapital",
+"sectors": [],
+"source": "BW Disrupt",
+"title": "India Is A Good Proving Ground But The World Must Be Our Addressable Market: Vani Kola, Kalaari Capital",
+"topic": "Other startup news",
+"url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVm5TMHdBdXpJYjVZRjhpLWVieGJlR0h5bHZpSXVZYlZIMkNMakVBaGJKc3RHRmRJbFF6TzZYYW12OGJpclVtakx2WEdrSzBRR05rNDNHT2tSMFg2VTM0Z25XczFrUm5fWko4dmZYQVV6aEg0cWRKYkNHbGpSTVUyTklRSkw5Q1hNWlptRUFkcmlScXlYWjZJbVlYR3EtMXpZR0MxbkJKUmVWNUozNEtsQTFKSkhzVHNVWUhIeGMzOVRqV1NERkJlOV9LYjRnSk9NOXRGQWdBS1hOUQ?oc=5"
 },
 {
 "date": "2026-12-04",
@@ -9859,6 +10156,20 @@
 "title": "Actress Samantha Ruth Prabhu's perfume brand Secret Alchemist raises $6M in funding",
 "topic": "Funding rounds",
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdjZFT1k2MDBORXA1a1lqQXRBNzJPellJZ2otR3ZzZ2xOamNvTWx2UEt3R1M0LXlCb0c3d05LX3FoZEg0NzVETmlPNGdyVG1KWG5QZUV1MlF4XzNESTM3ams0N0Z5aUU1VmlzcUNvekN5Ul8ybk94cm9FMWlJLWFVOFZLT1JTWlpPb2hSc0pn?oc=5"
+},
+{
+"date": "2026-12-02",
+"facts": {},
+"firms": [
+"accel"
+],
+"g": "accelsells70lakhswiggysharescutsstaketo223",
+"id": "acceltrimsswiggystakefabhotelsparentsetsipoprice",
+"sectors": [],
+"source": "The Economic Times",
+"title": "Accel trims Swiggy stake; FabHotels parent sets IPO price",
+"topic": "IPOs and exits",
+"url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaVNlQmxnSUZqYWhGNWRjMVFyWjZtYnU4UWtDLUNBSlU2V0d2eXZwWVlxaTI0a3hNT1M2cEtsMWFhRnhPUDNZcmNjcXpPdWNNQnljOE1nSEZNbXM2SUdLM0oyRmtGdko4aXpxbUlHdXJCcGpIMWQ2Um9YNkM3YlA5S3FzT2tLd0ZrRjR1N0Q3QUVwLXhtYlkzc054dm53a0xYcGtDamRHRi1YSVUwNkxaMm9RbTVrbWJuaUwzRWNHZmZyZ2dfWTlfRVRwamQ4a284UFlkRNIB2gFBVV95cUxONlZjMzdWelpNekd1NkFILUZGUXhoYlQ3ZFRVOU5xYkFMX21HeXc2dHJRUHpkM2ZoZENEWkNHUGpZNFdDOGJDTXNwRWlpdFNvZmxaRTNyUjBYUXdGTWRGNG5yS0N4UndsSkZhLWUtUkpaSTh2Ri1nOFg3eWRRVVliUmZUek9iMThxaGRWZHVKS3VodW5FSkcyRmRaYzJBQkZXcFhZS2hsSWpzVnpqemhwd1ZGWUtCSXN4azNETlNRd09aVVlQd0wzeUhFcVlQaFdkSll2dkFWdjhGZw?oc=5"
 },
 {
 "date": "2026-12-02",
@@ -12283,7 +12594,7 @@
 "g": "hundopizzaraisesrs75crinfirstfundingroundledbytitancapitaltargetsrs60crrunrate",
 "id": "hundopizzaraisesrs75croreinfirstfundingroundledbytitancapital",
 "sectors": [],
-"source": "ET HospitalityWorld",
+"source": "ETHospitalityWorld",
 "title": "Hundo Pizza raises Rs 7.5 crore in first funding round led by Titan Capital",
 "topic": "Funding rounds",
 "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQeWk0aUF1R0RQMmhqbVVPT0pRMzRiSktDRjc4UERFSjNWYzVBQ0ZqNGppamM0QUliSkdsNTU3aTVFdWFuTUx3c0NGcnA1eWJrTlpTNjI1NkNYdlZNbWlrNWQtSk1ObndjaGtyZlFORmEtcGhlaUNRYmlqVG5Zd241ek9uSGQ3R2VtazV5R1RjUDdwczdkOXV6ZnJmeFBmTlNDdUphQXJ3akllTnBGQkVacnNidV9mVEtIamZEQVpjam9tM05nQmV2eXV0eURtYVJGN25MaVVWcDgySE8wQy1lR1N1TWdwUdIB6wFBVV95cUxORzJJaldEbFZneGhlTnBibnVVZUh5TS1xTWhjbVlLNjllTTB2akZncUdQQ21zaDRpOUZtWGpVMkw3QVZUNHlNWVJzeTQ0NEV3bEJON1cwdGlaYURsV1dyMThadUNoa3ZYNWFOOG1MN0x4QTdYRnFTcWtpN01JbUJNb252eWVER1hlSHZvRVc0WDZWWnVDeXVoX3JvX1VPMTQwYWtTdk1WVXE4NGQ4enVrbXRWclVZNl9PekFDR21iZzdMZVpwRHZvdkt3QVhPdVNNV2VSNnpiRlB5QUlBX01jSmNsM2lfdXF0aFJR?oc=5"
